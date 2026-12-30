@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lean -DwarningAsError=true TestChain.lean
+'TestChain.blockTest' does not depend on any axioms
+'TestChain.fixedSetLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.tails' depends on axioms: [propext]
+'TestChain.Chain.last' does not depend on any axioms
+'TestChain.Chain.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.Chain.unboundedFails' does not depend on any axioms
+'TestChain.Chain.exactSpectrum' does not depend on any axioms
+'TestChain.Chain.avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.readPrefix' does not depend on any axioms
+lean -DwarningAsError=true Audit.lean
+'Audit.noContinuousTest' does not depend on any axioms
+'Audit.finiteTests' does not depend on any axioms

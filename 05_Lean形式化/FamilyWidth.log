@@ -1,0 +1,3 @@
+'FamilyWidth.meetFin_mem' depends on axioms: [propext]
+'FamilyWidth.meetFin_le' depends on axioms: [propext]
+'FamilyWidth.finiteFamilyRectangle' depends on axioms: [propext]

@@ -1,0 +1,6 @@
+'SelectorWidth.concentrateFin' depends on axioms: [propext]
+'SelectorWidth.firstSide' does not depend on any axioms
+'SelectorWidth.secondSide' does not depend on any axioms
+'SelectorWidth.commonHit' does not depend on any axioms
+'SelectorWidth.candidateGlue' depends on axioms: [propext]
+'SelectorWidth.noFiniteCover' depends on axioms: [propext]

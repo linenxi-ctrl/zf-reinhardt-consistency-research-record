@@ -1,0 +1,716 @@
+0. Report GitHub Issue
+1. Content selection saved. Describe the issue below:
+2. pcf without choice Thanks: This research was supported by the United States-Israel Binational Science Foundation. I would like to thank Alice Leonhardt for the beautiful typing. References like [ Sheb , Th0.2=Ly5] means the label of Th.0.2 is y5. The reader should note that the version in my website is usually more udpated than the one in the mathematical archive. First Typed - 2004/Jan/20. Paper 835
+3. Abstract.
+4. We mainly investigate models of set theory with restricted choice, e.g., ZF + DC + the family of countable subsets of $\lambda$ is well ordered for every $\lambda$ (really local version for a given $\lambda$ ). We think that in this frame much of pcf theory, (and combinatorial set theory in general) can be generalized. We prove here, in particular, that there is a class of regular cardinals, every large enough successor of singular is not measurable and we can prove cardinal inequalities.
+5. Key words and phrases:
+6. 1991 Mathematics Subject Classification
+7. Anotated Content
+8. §0 Introduction, pg. 0
+9. §(0A) Background, aims and results, pg. 0(A)
+10. §(0B) Preliminaries, pg. 0(B)
+11. [Include quoting [ She97 ] , ( 0.1 , 0.2 ); hrtg $(Y),{\rm wlor}(Y)$ , ( 0.8 ); defining rk ${}_{D}(f)$ , ( 0.9 + 0.10 ) on $J[f,D]$ , ( 0.11 , 0.9 , 0.13 ); ${{\mathscr{H}}}_{<\kappa,\gamma}(Y)$ , ( 0.15 and observation 0.16 ); and on closure operations ( 0.17 ).]
+12. §1 Representing ${}^{\kappa}\lambda$ , pg. 1
+13. [We define Fil ${}^{\ell}_{\kappa}$ and prove a representation theorem for ${}^{\kappa}\lambda$ . Essentially under “reasonable choice” the set ${}^{\kappa}\lambda$ is the union of few well ordered sets, i.e., their number depends on $\kappa$ only”. We end by a claim on $\Pi{{\mathfrak{a}}}$ .]
+14. §2 No decreasing sequence of subalgebras, pg. 2
+15. [As suggested in the title we weaken the axioms. We deal with ${}^{\kappa}\lambda$ with $\lambda^{+}$ not measurable, existence of ladder $\bar{C}$ witnessing cofinality and prove that many $\lambda^{+}$ are regular ( 2.13 ).]
+16. §3 Concluding remarks, pg. 3
+17. [We prove that if $\mu>\kappa={\rm cf}(\mu)>\aleph_{0}$ , then from a well ordering of ${\mathscr{P}}({\mathscr{P}}(\kappa))\cup{}^{\kappa>}\mu$ we can define a well ordering of ${}^{\kappa}\mu$ , see 3.1 . If e.g. $\mu$ is strong limit singular of uncountable cofinality, using a well order of ${\mathscr{H}}(\mu)$ we can define a well ordering of ${\mathscr{P}}(\mu)$ hence of $H(\mu^{+})$ , see 3.2 . Lastly, we give sufficient conditions (in ${\rm ZF}+{\rm DC}$ ) for singular $\mu$ , that $\mu^{+}$ is regular, see 3.3 . Actually if $\mu=\mu^{\aleph_{0}}+2^{2^{\kappa}},\kappa=\kappa^{\aleph_{0}}$ and $X\subseteq\mu$ codes ${\mathscr{P}}({\mathscr{P}}(\kappa))$ and ${}^{\omega}\mu$ , then using $X$ as a parameter we can define a well ordering of ${}^{\kappa}\mu$ , see 3.4 .]
+18. 0. Introduction
+19. 0(A). Background, aims and results
+20. 
+21. The thesis of [ She97 ] was that pcf theory without full choice exists. Two theorems supporting this thesis were proved. The first ( [ She97 , 4.6,pg.117] , we shall not mention ${\rm ZF}$ ) is:
+22. Theorem 0.1 .
+23. [DC] If ${{\mathscr{H}}}(\mu)$ is well ordered, $\mu$ strong limit singular of uncountable cofinality then $\mu^{+}$ is regular not measurable (and $2^{\mu}$ is an $\aleph$ , i.e. ${\mathscr{P}}(\mu)$ can be well ordered and no $\lambda\in(\mu,2^{\mu}]$ is measurable).
+24. Note that before this Apter and Magidor [ AM95 ] had proved the consistency of “ ${{\mathscr{H}}}(\mu)$ well ordered, $\mu=\beth_{\omega},(\forall\kappa<\mu)\text{DC}_{\kappa}$ and $\mu^{+}$ is measurable” so 0.1 says that this consistency result cannot be fully lifted to uncountable cofinalities. Generally without full choice, a successor cardinal being not measurable is worthwhile information.
+25. A second theorem ( [ She97 , §5] ) was
+26. Theorem 0.2 .
+27. Assume
+28. DC + AC ${}_{\kappa}+\kappa$ regular uncountable
+29. $\langle\mu_{i}:i<\kappa\rangle$ is increasing continuous with limit $\mu,\mu>\kappa,{\mathscr{H}}(\mu)$ is well ordered, $\mu$ strong limit, (we need just a somewhat weaker version, the so-called $i<\kappa\Rightarrow Tw_{{{\mathscr{D}}}_{\kappa}}(\mu_{i})<\mu$ ).
+30. Then , we cannot have two regular cardinals $\theta$ such that for some stationary $S\subseteq\kappa$ , the sequence $\langle{\text{\rm cf\/}}(\mu^{+}_{i}):i\in S\rangle$ is constantly $\theta$ .
+31. A dream was to prove that there is a class of regular cardinals from a restricted version of choice (see more [ She97 ] and a little more in [ Shec ] ).
+32. Our original aim here is to improve those theorems. As for 0.1 we replace “ ${{\mathscr{H}}}(\mu)$ well ordered” by “ $[\mu]^{\aleph_{0}}$ is well ordered” and then by weaker statements.
+33. We know (assuming full choice) that if, e.g., $\neg\exists 0^{\#}$ or there is no inner model with a measurable cardinal then though $\langle 2^{\kappa}:\kappa$ regular $\rangle$ is quite arbitrary, the size of $[\lambda]^{\kappa},\lambda>>\kappa$ is strictly controlled (by Easton forcing [ Eas70 ] , and Jensen and Dodd [ DJ82 ] respectively). It seemed that the situation here is parallel in some sense; under the restricted choice we assume, we cannot say much on the cardinality of ${{\mathscr{P}}}(\kappa)$ but can say something on the cardinality of $[\lambda]^{\kappa}$ for $\lambda>>\kappa$ .
+34. In the proofs we fulfill a promise from [ She00 , §5] about using $J[f,D]$ from Definition 0.12 instead of the nice filters used in [ She97 ] and, to some extent, in early versions of this work which require going through inner models to prove their existence. This work is continued in Larson-Shelah [ LS09 ] and will be continued in [ She16 ] . On a different line with weak choice (say DC ${}_{\aleph_{0}}+\text{ AC}_{\mu},\mu$ fixed): see [ She12 ] , [ She14 ] and [ Shea ] . The present work fits the thesies of [ She94 ] which in particular says: it is better to look at $\langle\lambda^{\aleph_{0}}:\lambda$ a cardinality $\rangle$ then at $\langle 2^{\lambda}:\lambda$ a cardinal $\rangle$ . Here instead well ordering ${{\mathscr{P}}}(\lambda)$ we well order $[\lambda]^{\aleph_{0}}$ , this is enough for much.
+35. A simply stated conclusion is (see 3.6 )
+36. Conclusion 0.3 .
+37. [DC] Assume $[\lambda]^{\aleph_{0}}$ is well ordered for every $\lambda$ .
+38. 1) If $2^{2^{\kappa}}$ is well ordered then for every $\lambda,[\lambda]^{\kappa}$ is well ordered.
+39. 2) For any set $Y$ , there is a derived set $Y_{*}$ so called Fil ${}^{4}_{\aleph_{1}}(Y)$ of power near ${{\mathscr{P}}}({{\mathscr{P}}}(Y))$ such that $\Vdash_{\text{\rm Levy}(\aleph_{0},Y)}$ “for every $\lambda,{}^{Y}\lambda$ is well ordered”.
+40. Thesis 0.4 .
+41. 1) If $\mathbb{V}\models``\text{ZF}+\text{ DC}"$ and “every $[\lambda]^{\aleph_{0}}$ is well orderable” then $\mathbb{V}$ looks like the result of starting with a model of ZFC and using $\aleph_{1}$ -complete forcing notions like Easton forcing, Levy collapses, and more generally, iterating of $\kappa$ -complete forcing for $\kappa>\aleph_{0}$ .
+42. 2) This approach is dual to investigating $\mathbb{L}[{\mathbb{R}}]$ - here we assume $\omega$ -sequences are understood (or weaker versions) and we try to understand $\mathbb{V}$ (over this), there over the reals everything is understood.
+43. Also though our original motivation was to look at consequences of Ax 4 , this was shadowed here by the try to use weaker relatives; see more in [ She16 ] .
+44. Explanation 0.5 .
+45. How do we analyze $[\mu]^{\kappa}$ or equivalently ${}^{\kappa}\mu$ here? We use $\aleph_{1}$ -complete filters on $\kappa$ and a well ordering of $[\alpha]^{\aleph_{0}}$ for appropriate $\alpha$ or less. We will consider $f:\kappa\rightarrow\mu$ ; now for every $\aleph_{1}$ -complete filter $D$ on $\kappa$ , the ordinal ${\rm rk}_{D}(f)$ gives us some information on $\alpha$ , but if $A,\kappa\backslash A\in D^{+}$ and $f{\restriction}A=0_{A}$ , then $\alpha=0$ but we have no information on $f{\restriction}(\kappa\backslash A)$ , then $\alpha=0$ but we have no information on $f{\restriction}(\kappa\backslash A)$ . Trying to correct this we consider the ideal $J[f,D]=\{A\subseteq\kappa:A=\emptyset\mod D$ or $A\in D^{+}$ but ${\rm rk}_{D+(A)}(f)>\alpha\}$ , this is an $\aleph_{1}$ -complete ideal and so we may consider the pair $\bar{D}=(D_{1},D_{2})=(D,{\rm dual}(J[f,D]))$ . Now $\alpha$ and the pair $\bar{D}$ gives more information on $f$ ; they determine $f$ modulo $D_{2}$ . This is not enough so we use an algebra ${\mathscr{B}}$ on $\mu$ with no infinite decreasing sequence of sub-algebras built using the assumption “ $[\mu]^{\aleph_{0}}$ is well ordered”. So there is $Z\in D_{2}$ such that $A=c\ell_{{\mathscr{B}}}({\rm Rang}(f{\restriction}Z))$ is $\subseteq$ -minimal.
+46. Now the triple $(D_{1},D_{2},Z)$ and the ordinal $\alpha$ almost determines $f$ , we need one more piece of information with domain $\kappa:h(i)={\rm otp}(\alpha\cap Z)$ , hence an ordinal $<{\rm hrtg}({\rm Rang}(f))$ . So we need a bound on it which depends on the choice of ${\mathscr{B}}$ , usually it is ${\rm hrtg}([\kappa]^{\aleph_{0}})$ , natural by the construction of ${\mathscr{B}}$ .
+47. So $f{\restriction}Z$ is uniquely determined by the ordinal ${\rm rk}_{D}(f)$ and the quadruple $(D_{1},D_{2},Z,h)$ , which belongs to a set defined from $\kappa$ , independently of $\mu$ .
+48. Lastly, considering all such filters $D$ (recalling we are assuming ${\rm DC}$ ) we can find countably many quadruple $(D^{n}_{1},D^{n}_{2},Z^{n},h^{n})$ which together are enough as $\bigcup\limits_{n}Z^{n}=\kappa$ .
+49. We thank for attention and comments the audience in the advanced seminar in Rutgers 10/2004 (particularly Arthur Apter) and advanced course in logic in the Hebrew University 4,5/2005 and to Paul Larson and Shimoni Garti for many corrections.
+50. 0(B). Preliminaries
+51. 
+52. Convention 0.6 .
+53. We assume just $\mathbb{V}\models\text{ ZF}$ if not said otherwise.
+54. Notation 0.7 .
+55. Let
+56. 1) $\alpha,\beta,\gamma,\delta,{\varepsilon},\zeta,\xi,i,j$ denote ordinals.
+57. 2) $\kappa,\lambda,\mu,\chi$ denotes cardinals, infinite if not said otherwise.
+58. 3) $n,m,k,\ell$ denotes natural numbers.
+59. 4) $D$ denotes a filter (on some set), $I,J$ denote ideals on some set.
+60. Definition 0.8 .
+61. 1) hrtg $(A)=\text{ Min}\{\alpha$ : there is no function from $A$ onto $\alpha\}$ .
+62. 2) ${\rm wlor}(A)=\text{ Min}\{\alpha$ : there is no one-to-one function from $\alpha$ into $A$ or $\alpha=0\wedge A=\emptyset\}$ so ${\rm wlor}(A)\leq$ hrtg $(A)$ .
+63. Definition 0.9 .
+64. 1) For $D$ an $\aleph_{1}$ -complete filter on $Y$ and $f\in{}^{Y}\text{Ord}$ and $\alpha\in\text{ Ord }\cup\{\infty\}$ we define when rk ${}_{D}(f)=\alpha$ , by induction on $\alpha$ :
+65. For $\alpha<\infty$ , rk ${}_{D}(f)=\alpha$ iff $\beta<\alpha\Rightarrow\text{ rk}_{D}(f)\neq\beta$ and for every $g\in{}^{Y}\text{Ord}$ satisfying $g<_{D}f$ there is $\beta<\alpha$ such that rk ${}_{D}(g)=\beta$ .
+66. 2) We can replace $D$ by the dual ideal. If $f\in{}^{Z}\text{Ord}$ and $Z\in D$ then we let ${\rm rk}_{D}(f)={\rm rk}_{D+Z}(f\cup 0_{Y\backslash Z})$ .
+67. Galvin-Hajnal [ GH75 ] use the rank for the club filter on $\omega_{1}$ . This was continued in [ She80 ] where varying $D$ was extensively used.
+68. Claim 0.10 .
+69. [DC] In Definition 0.9 , rk ${}_{D}(f)$ is always an ordinal and if $\alpha\leq\text{\rm rk}_{D}(f)$ then for some $g\in\prod\limits_{y\in Y}(f(y)+1)$ we have $\alpha=\text{\rm rk}_{D}(g)$ , (if $\alpha<\text{\rm rk}_{D}(f)$ we can add $g<_{D}f$ ; if rk ${}_{D}(f)<\infty$ then DC is not necessary; if rk ${}_{D}(f)=\alpha$ this is trivial, as we can choose $g=f$ ).
+70. Claim 0.11 .
+71. 1) [DC] If $D$ is an $\aleph_{1}$ -complete filter on $Y$ and $f\in{}^{Y}$ Ord and $Y=\cup\{Y_{n}:n<\omega\}$ then rk ${}_{D}(f)={\text{\rm Min\/}}\{\text{\rm rk}_{D+Y_{n}}(f):n<\omega$ and $Y_{n}\in D^{+}\}$ , ( [ She80 ] ).
+72. 2) [ DC + AC ${}_{\alpha^{*}}$ ] If $D$ is a $\kappa$ -complete filter on $Y,\kappa$ a cardinal $>\aleph_{0}$ and $f\in{}^{Y}$ Ord and $Y=\cup\{Y_{\alpha}:\alpha<\alpha^{*}\},\alpha^{*}<\kappa$ then rk ${}_{D}(f)={\text{\rm Min\/}}\{\text{\rm rk}_{D+Y_{\alpha}}(f):\alpha<\alpha^{*}$ and $Y_{\alpha}\in D^{+}\}$ .
+73. Proof.
+74. 1) By [ She80 ] , in fact, ${\rm AC}_{\aleph_{0}}$ suffice.
+75. 2) By [ She80 ] , in fact, ${\rm DC}$ is not necessary. ∎
+76. Definition 0.12 .
+77. For $Y,D,f$ as in 0.9 let $J[f,D]=:\{Z\subseteq Y:Y\backslash Z\in D$ or $Y\backslash Z\in D^{+}$ and ${\rm rk}(f)_{D+(Y\backslash Z)}>{\rm rk}_{D}(f)\}$ .
+78. Claim 0.13 .
+79. [ DC+AC <κ ] Assume $D$ is a $\kappa$ -complete filter on $Y,\kappa>\aleph_{0}$ .
+80. 1) If $f\in{}^{Y}{\text{\rm Ord\/}}$ then $J[f,D]$ is a $\kappa$ -complete ideal on $Y$ .
+81. 2) If $f_{1},f_{2}\in{}^{Y}\text{Ord}$ and $J=J[f_{1},D]=J[f_{2},D]$ then rk ${}_{D}(f_{1})<\text{\rm rk}_{D}(f_{2})\Rightarrow f_{1}<f_{2}$ mod $J$ and rk ${}_{D}(f_{1})=\text{\rm rk}_{D}(f_{2})\Rightarrow f_{1}=f_{2}$ mod $J$ .
+82. Proof.
+83. Straightforward or see [ She00 , §5] and the reference there to [ She97 ] (and [ She80 ] ). ∎
+84. Definition 0.14 .
+85. 1) Here $Y\leq_{\text{qu}}Z$ or $|Y|\leq_{\text{qu}}|Z|$ or $|Y|\leq_{\text{qu}}Z$ or $Y\leq_{\text{qu}}|Z|$ means that $Y=\emptyset$ or there is a function from $Z$ (equivalently from a subset of $Z$ ) onto $Y$ .
+86. 2) reg $(\alpha)=\text{ Min}\{\partial:\partial\geq\alpha$ is a regular cardinal $\}$ .
+87. Definition 0.15 .
+88. For a set $Y$ , cardinal $\kappa$ and ordinal $\gamma$ we define ${{\mathscr{H}}}_{<\kappa,\gamma}(Y)$ by induction on $\gamma$ : if $\gamma=0,{{\mathscr{H}}}_{<\kappa,\gamma}(Y)=Y$ , if $\gamma=\beta+1$ then ${{\mathscr{H}}}_{<\kappa,\gamma}(Y)={{\mathscr{H}}}_{<\kappa,\beta}(Y)\cup\{u:u\subseteq{{\mathscr{H}}}_{<\kappa,\beta}(Y)$ and $|u|<\kappa\}$ and if $\gamma$ is a limit ordinal then ${{\mathscr{H}}}_{<\kappa,\gamma}(Y)=\cup\{{{\mathscr{H}}}_{<\kappa,\beta}(Y):\beta<\gamma\}$ .
+89. Observation 0.16 .
+90. 1) If $\lambda$ is the disjoint union of $\langle W_{z}:z\in Z\rangle$ and $z\in Z\Rightarrow|W_{z}|<\lambda$ and ${\rm wlor}(Z)\leq\lambda$ then $\lambda=\sup\{\text{\rm otp}(W_{z}):z\in Z\}$ hence cf $(\lambda)<$ hrtg $(Z)$ .
+91. 2) If $\lambda=\cup\{W_{z}:z\in Z\}$ and ${\rm wlor}({{\mathscr{P}}}(Z))\leq\lambda$ then $\sup\{\text{\rm otp}(W_{z}):z\in Z\}=\lambda$ .
+92. 3) If $\lambda=\cup\{W_{z}:z\in Z\}$ and $|Z|<\lambda$ then $\lambda=\text{\rm sup}\{\text{\rm otp}(W_{z}):z\in Z\}$ .
+93. 4) If $Z\subseteq{\rm Ord},\bar{W}=\langle W_{\alpha}:\alpha\in Z\rangle,W_{\alpha}\subseteq{\rm Ord}$ and $\lambda\geq\aleph_{0},|Z|,|W_{\alpha}|$ for $\alpha\in Z$ then $\cup\{W_{\alpha}:\alpha\in Z\}$ has cardinality $\leq\lambda$ .
+94. Proof.
+95. 1) Let $Z_{1}=\{z\in Z:W_{z}\neq\emptyset\}$ , so the mapping $z\mapsto\text{ Min}(W_{z})$ exemplifies that $Z_{1}$ is well ordered hence by the definition of ${\rm wlor}(Z_{1})$ the power $|Z_{1}|$ is an aleph $<{\rm wlor}(Z_{1})\leq{\rm wlor}(Z)$ and by assumption ${\rm wlor}(Z)\leq\lambda$ . Now if the desirable conclusion fails then $\gamma^{*}=\sup(\{\text{otp}(W_{z}):z\in Z_{1}\}\cup\{|Z_{1}|\})$ is an ordinal $<\lambda$ , so we can find a sequence $\langle u_{\gamma}:\gamma<\gamma^{*}\rangle$ such that otp $(u_{\gamma})\leq\gamma^{*},u_{\gamma}\subseteq\lambda$ and $\lambda=\cup\{u_{\gamma}:\gamma<\gamma^{*}\}$ , so $\gamma^{*}<\lambda\leq|\gamma^{*}\times\gamma^{*}|$ , easy contradiction.
+96. 2) For $x\subseteq Z$ let $W^{*}_{x}=\{\alpha<\lambda:(\forall z\in Z)(\alpha\in W_{z}\equiv z\in x)\}$ hence $\lambda$ is the disjoint union of $\{W^{*}_{x}:x\in{{\mathscr{P}}}(Z)\backslash\{\emptyset\}\}$ . So the result follows by part (1).
+97. 3) So let $<_{*}$ be a well ordering of $Z$ and let $W^{\prime}_{z}=\{\alpha\in W_{z}$ : if $y<_{*}z$ then $\alpha\notin W_{y}\}$ , so $\langle W^{\prime}_{z}:z\in Z\rangle$ is a well defined sequence of pairwise disjoint sets with union equal to $\cup\{W_{z}:z\in Z\}=\lambda$ and otp $(W^{\prime}_{z})\leq\text{ otp}(W_{z})$ . Hence if $|W_{z}|=\lambda$ for some $z\in Z$ the desirable conclusion is obvious, otherwise the result follows by part (1).
+98. 4) Should be clear. ∎
+99. Definition 0.17 .
+100. 1) We say that $c\ell$ is a very weak closure operation on $\lambda$ of character $(\mu,\kappa)$ when :
+101. $c\ell$ is a function from ${{\mathscr{P}}}(\lambda)$ to ${{\mathscr{P}}}(\lambda)$
+102. $u\in[\lambda]^{\leq\kappa}\Rightarrow|c\ell(u)|\leq\mu$
+103. $u\subseteq\lambda\Rightarrow u\cup\{0\}\subseteq c\ell(u)$ , the $0$ for technical reasons.
+104. 1A) We say that $c\ell$ is a weak closure 1 1 1 so by actually only $c\ell{\restriction}[\lambda]^{\leq\kappa}$ count operation on $\lambda$ of character $(\mu,\kappa)$ when (a),(b),(c) above and:
+105. $u\subseteq v\subseteq\lambda\Rightarrow u\subseteq c\ell(u)\subseteq c\ell(v)$
+106. $c\ell(u)=\cup\{c\ell(v):v\subseteq u,|v|\leq\kappa\}$ .
+107. 1B) Let “… character $(<\mu,\kappa)$ or $(\mu,<\kappa)$ , or $(<\mu,<\kappa)$ ” have the obvious meaning but if $\mu$ is an ordinal not a cardinal, then “ $<\mu$ ” means of order type $<\mu$ ; similarly for “ $<\kappa$ ”. Let “… character $(\mu,Y)"$ means “character $(<\mu^{+},<{\rm hrtg}(Y))$ ”
+108. 1C) We omit the weak when in addition:
+109. $c\ell(u)=c\ell(c\ell(u))$ for $u\subseteq\lambda$ .
+110. 2) We say $\lambda$ is $f$ -inaccessible when $\delta\in\lambda\cap\text{ Dom}(f)\Rightarrow f(\delta)<\lambda$ .
+111. 3) We say $c\ell:{{\mathscr{P}}}(\lambda)\rightarrow{{\mathscr{P}}}(\lambda)$ is well founded when for no sequence $\langle{{\mathscr{U}}}_{n}:n<\omega\rangle$ of subsets of $\lambda$ do we have $c\ell({{\mathscr{U}}}_{n+1})\subset{{\mathscr{U}}}_{n}$ for $n<\omega$ .
+112. 4) For $c\ell$ a partial function from ${{\mathscr{P}}}(\alpha)$ to ${{\mathscr{P}}}(\alpha)$ (for simplicity assume $\alpha=\cup\{u:u\in\text{ Dom}(c\ell)\})$ let $c\ell^{1}_{\varepsilon,<\kappa}$ be the function from ${{\mathscr{P}}}(\alpha)$ to ${{\mathscr{P}}}(\alpha)$ defined by induction on the ordinal $\varepsilon$ as follows:
+113. $c\ell^{1}_{0,<\kappa}(u)=u$
+114. $c\ell^{1}_{\varepsilon+1,<\kappa}(u)=\{0\}\cup c\ell^{1}_{\varepsilon,<\kappa}(u)\cup\bigcup\{c\ell(v):v\subseteq c\ell^{1}_{\varepsilon,<\kappa}(u)$ and $v\in\text{ Dom}(c\ell),|v|<\kappa\}$
+115. for limit $\varepsilon$ let $c\ell^{1}_{\varepsilon,<\kappa}(u)=\cup\{c\ell^{1}_{\zeta,<\kappa}(u):\zeta<\varepsilon\}$ .
+116. 4A) Instead “ $<\kappa$ ” we may use “ $\leq\kappa$ ”.
+117. 5) For any function $F:[\lambda]^{\aleph_{0}}\rightarrow\lambda$ and countable $u\subseteq\lambda$ we define $c\ell^{2}_{\varepsilon}(u,F)$ by induction on $\varepsilon\leq\omega_{1}$
+118. $c\ell^{2}_{0}(u,F)=u\cup\{0\}$
+119. $c\ell^{2}_{\varepsilon+1}(u,F)=c\ell^{2}_{\varepsilon}(u,F)\cup\{F(c\ell^{2}_{\varepsilon}(u,F))\}$
+120. $c\ell^{2}_{\varepsilon}(u,F)=\cup\{c\ell^{2}_{\zeta}(u,F):\zeta<\varepsilon\}\text{ when }\varepsilon\leq\omega_{1}\text{ is a limit ordinal}$ .
+121. 6) For countable $u$ and $F$ as in part (5) let $c\ell^{3}_{F}(u)=c\ell^{3}(u,F):=c\ell^{2}_{\omega_{1}}(u,F)$ and for any $u\subseteq\lambda$ let $c\ell^{4}_{F}(u):=u\cup\bigcup\{c\ell^{3}_{F}(v):v\in{\rm Dom}(F)\}$ .
+122. 7) For a cardinal $\partial$ we say that $c\ell:{{\mathscr{P}}}(\lambda)\rightarrow{{\mathscr{P}}}(\lambda)$ is $\partial$ -well founded when for no $\subseteq$ -decreasing sequence $\langle{{\mathscr{U}}}_{\varepsilon}:\varepsilon<\partial\rangle$ of subsets of $\lambda$ do we have $\varepsilon<\zeta<\partial\Rightarrow c\ell({{\mathscr{U}}}_{\zeta})\nsupseteq{{\mathscr{U}}}_{\varepsilon}$ .
+123. 8) If $F:[\lambda]^{\leq\kappa}\rightarrow\lambda$ and $u\subseteq\lambda$ then we let $c\ell_{F}(u)=c\ell^{1}_{F}(u)$ be the minimal subset $v$ of $\lambda$ such that $w\in[v]^{\leq\kappa}\Rightarrow F(w)\in v$ and $u\subseteq v$ (exists).
+124. Observation 0.18 .
+125. For $F:[\lambda]^{\aleph_{0}}\rightarrow\lambda$ , the operation $u\mapsto c\ell^{3}_{F}(u)$ is a very weak closure operation of character $(\aleph_{1},\aleph_{0})$ .
+126. Remark 0.19 .
+127. So for any very weak closure operation, $\aleph_{0}$ -well founded is a stronger property than well founded, but if $u\subseteq\lambda\Rightarrow c\ell(c\ell(u))=c\ell(u)$ which is reasonable, they are equivalent.
+128. Observation 0.20 .
+129. $[\alpha]^{\partial}$ is well ordered iff ${}^{\partial}\alpha$ is well ordered when $\alpha\geq\partial$ .
+130. Proof.
+131. Use a pairing function on $\alpha$ for showing $|{}^{\partial}\alpha|\leq[\alpha]^{\partial}$ , so $\Rightarrow$ holds. If ${}^{\partial}\alpha$ is well ordered by $<_{*}$ map $u\in[\alpha]^{\partial}$ to the $<_{*}$ -first $f\in{}^{\partial}\alpha$ satisfying Rang $(f)=u$ . ∎
+132. 1. Representing ${}^{\kappa}\lambda$
+133. Here we give a simple case to illustrate what we do (see later on improvements in the hypothesis and the conclusion). Specifically, if $Y$ is uncountable and $[\lambda]^{\aleph_{0}}$ is well ordered, then the set ${}^{Y}\lambda$ can be analyzed modulo countable union over few (i.e., their number depends on $Y$ but not on $\lambda$ ) well ordered sets.
+134. Definition 1.1 .
+135. 1)
+136. Fil ${}_{\aleph_{1}}(Y)=\text{ Fil}^{1}_{\aleph_{1}}(Y)=\{D:D$ is an $\aleph_{1}$ -complete filter on $Y\}$ , so $Y$ is defined from $D$ as $\cup\{X:X\in D\}$
+137. Fil ${}^{2}_{\aleph_{1}}(Y)=\{(D_{1},D_{2}):D_{1}\subseteq D_{2}$ are $\aleph_{1}$ -complete filters on $Y$ , ( $\emptyset\notin D_{2}$ , of course) $\}$ ; in this context $Z\in\bar{D}$ means $Z\in D_{2}$
+138. Fil ${}^{3}_{\aleph_{1}}(Y,\mu)=\{(D_{1},D_{2},h):(D_{1},D_{2})\in\text{ Fil}^{2}_{\aleph_{1}}(Y)$ and $h:Y\rightarrow\alpha$ for some $\alpha<\mu\}$ , if we omit $\mu$ we mean $\mu=$ hrtg $(Y)\cup\omega$
+139. Fil ${}^{4}_{\aleph_{1}}(Y,\mu)=\{(D_{1},D_{2},h,Z):(D_{1},D_{2},h)\in\text{ Fil}^{3}_{\aleph_{1}}(Y,\mu),Z\in D_{2}\}$ ; omitting $\mu$ means as above.
+140. 2) For ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\aleph_{1}}(Y,\mu)$ let $Y=Y^{[{\mathfrak{y}}]}=Y[{\mathfrak{y}}]$ and ${\mathfrak{y}}=(D^{{\mathfrak{y}}}_{1},D^{{\mathfrak{y}}}_{2},h^{{\mathfrak{y}}},Z^{{\mathfrak{y}}})=(D_{1}[{{\mathfrak{y}}}],D_{2}[{{\mathfrak{y}}}],h[{{\mathfrak{y}}}],Z[{{\mathfrak{y}}}])$ ; similarly for the others and let $D^{{\mathfrak{y}}}=D[{\mathfrak{y}}]$ be $D^{{\mathfrak{y}}}_{1}+Z^{{\mathfrak{y}}}$ .
+141. 3) We can replace $\aleph_{1}$ by any $\kappa>\aleph_{1}$ (the results can be generalized easily assuming DC + AC <κ , used in §2).
+142. Theorem 1.2 .
+143. [ ${\rm DC}$ ] Assume $[\lambda]^{\aleph_{0}}$ is well ordered.
+144. Then we can find a sequence $\langle{{\mathscr{F}}}_{{\mathfrak{y}}}:{{\mathfrak{y}}}\in{\text{\rm Fil\/}}^{4}_{\aleph_{1}}(Y)\rangle$ satisfying
+145. ${{\mathscr{F}}}_{{\mathfrak{y}}}\subseteq{}^{Z[{\mathfrak{y}}]}\lambda$
+146. ${{\mathscr{F}}}_{{\mathfrak{y}}}$ is a well ordered set by $f_{1}<_{\mathfrak{y}}f_{2}\Leftrightarrow\text{\rm rk}_{D[{{\mathfrak{y}}}]}(f_{1})<\text{\rm rk}_{D[{{\mathfrak{y}}}]}(f_{2})$ so $f\mapsto\text{\rm rk}_{D[{{\mathfrak{y}}}]}(f)$ is a one-to-one mapping from ${{\mathscr{F}}}_{{\mathfrak{y}}}$ into the ordinals
+147. if $f\in{}^{Y}\lambda$ then we can find a sequence $\langle{{\mathfrak{y}}}_{n}:n<\omega\rangle$ with ${{\mathfrak{y}}}_{n}\in{\text{\rm Fil\/}}^{4}_{\aleph_{1}}(Y)$ such that $n<\omega\Rightarrow f\restriction Z^{{{\mathfrak{y}}}_{n}}\in{{\mathscr{F}}}_{{{\mathfrak{y}}}_{n}}$ and $\cup\{Z^{{{\mathfrak{y}}}_{n}}:n<\omega\}=Y$ .
+148. An immediate consequence of 1.2 is
+149. Conclusion 1.3 .
+150. 1) [DC + ${}^{\omega}\alpha$ is well-orderable for every ordinal $\alpha$ ].
+151. For any set $Y$ and cardinal $\lambda$ there is a sequence $\langle{{\mathscr{F}}}_{\bar{{\mathfrak{x}}}}:\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{\rm Fil}^{4}_{\aleph_{1}}(Y))\rangle$ such that
+152. ${}^{Y}\lambda=\cup\{{{\mathscr{F}}}_{\bar{{\mathfrak{x}}}}:\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{\rm Fil}^{4}_{\aleph_{1}}(Y))\}$
+153. ${{\mathscr{F}}}_{\bar{{\mathfrak{x}}}}$ is well orderable for each $\bar{\mathfrak{x}}\in{}^{\omega}(\text{\rm Fil}^{4}_{\aleph_{1}}(Y))$
+154. moreover, uniformly, i.e., there is a sequence $\langle<_{\bar{{\mathfrak{x}}}}:\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{\rm Fil}^{4}_{\aleph_{1}}(Y)\rangle$ such that $<_{\bar{{\mathfrak{x}}}}$ is a well order of ${{\mathscr{F}}}_{\bar{{\mathfrak{x}}}}$
+155. there is a function $F$ with domain ${{\mathscr{P}}}({}^{Y}\lambda)\backslash\{\emptyset\}$ such that: if $S\subseteq{}^{Y}\lambda$ is non-empty then $F(S)$ is a non-empty subset of $S$ of power $\leq_{{\rm qu}}{}^{\omega}(\text{\rm Fil}^{4}_{\aleph_{1}}(Y)))$ recalling Definition 0.14 . In fact, some ordinal $\alpha(*)$ and $\bar{u}$ we have:
+156. $\bar{u}=\langle{{\mathscr{U}}}_{\alpha}:\alpha<\alpha(*)\rangle$ is a partition of ${}^{Y}\lambda$
+157. if $S\subseteq{}^{Y}\lambda$ then $F(S)={{\mathscr{U}}}_{f(S)}\cap S$ where $f(S)=\text{\rm Min}\{\alpha:{{\mathscr{U}}}_{\alpha}\cap S\neq\emptyset\}$
+158. if $\alpha<\alpha(*)$ then $|{{\mathscr{U}}}_{\alpha}|<$ hrtg $({}^{\omega}(\text{\rm Fil}^{4}_{\aleph_{1}}(Y)))$ .
+159. 2) [ ${\rm DC}$ ] For any $Y,\lambda$ above, if $[\alpha(*)]^{\aleph_{0}}$ is well ordered where $\alpha(*)=\cup\{\text{\rm rk}_{D}(f)+1:f\in{}^{Y}\lambda$ and $D\in\text{\rm Fil}^{1}_{\aleph_{1}}(Y)\}$ then ${}^{Y}\lambda$ satisfies the conclusion of part (1).
+160. Remark 1.4 .
+161. So clause (c) of 1.3 (1) is a weak form of choice.
+162. Proof.
+163. Proof of 1.3 1) Let $\langle{{\mathscr{F}}}_{{\mathfrak{y}}}:{{\mathfrak{y}}}\in\text{ Fil}^{4}_{\aleph_{1}}(Y)\rangle$ be as in 1.2 .
+164. For each $\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))$ (so $\bar{{\mathfrak{x}}}=\langle{\mathfrak{x}}_{n}:n<\omega\rangle$ ) let
+165. Now
+166. ${}^{Y}\lambda=\cup\{{{\mathscr{F}}}^{\prime}_{\bar{{\mathfrak{x}}}}:\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))\}$ .
+167. [Why? By clause $(\gamma)$ of 1.2 .]
+168. Let $\alpha(*)=\cup\{\text{rk}_{D}(f)+1:f\in{}^{Y}\lambda$ and $D\in\text{ Fil}^{1}_{\aleph_{1}}(Y)\}$ . For $\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))$ we define the function $G_{\bar{{\mathfrak{x}}}}:{{\mathscr{F}}}^{\prime}_{\bar{{\mathfrak{x}}}}\rightarrow{}^{\omega}\alpha(*)$ by $G_{\bar{{\mathfrak{x}}}}(f)=\langle\text{\rm rk}_{D_{1}[{{\mathfrak{x}}}_{n}]}(f):n<\omega\rangle$ .
+169. Next
+170. $(\alpha)\quad\bar{G}=\langle G_{\bar{{\mathfrak{x}}}}:\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))\rangle$ exists
+171. $(\beta)\quad G_{\bar{{\mathfrak{x}}}}$ is a function from ${{\mathscr{F}}}^{\prime}_{\bar{{\mathfrak{x}}}}$ to ${}^{\omega}\alpha(*)$
+172. $(\gamma)\quad G_{\bar{{\mathfrak{x}}}}$ is one to one.
+173. [Should be clear, e.g. for $(*)_{2}(\gamma)$ read the definition of ${\mathscr{F}}^{\prime}_{{\mathfrak{x}}^{\prime}}$ and clause $(\beta)$ of Theorem 1.2 .]
+174. Let $<_{*}$ be a well ordering of ${}^{\omega}\alpha(*)$ and for $\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))$ let $<_{\bar{{\mathfrak{x}}}}$ be the following two place relation on ${{\mathscr{F}}}^{\prime}_{\bar{{\mathfrak{x}}}}$ :
+175. $f_{1}<_{\bar{{\mathfrak{x}}}}f_{2}$ iff $G_{\bar{{\mathfrak{x}}}}(f_{1})<_{*}G_{\bar{{\mathfrak{x}}}}(f_{2})$ .
+176. Obviously
+177. $(\alpha)\quad\langle<_{\bar{{\mathfrak{x}}}}:\bar{{\mathfrak{x}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))\rangle$ exists
+178. $(\beta)\quad<_{\bar{{\mathfrak{x}}}}$ is a well ordering of ${{\mathscr{F}}}^{\prime}_{\bar{{\mathfrak{x}}}}$ .
+179. By $(*)_{1}+(*)_{4}$ we have proved clauses (a),(b),(b) + of the conclusion. Now clause (c) follows: for non-empty $S\subseteq{}^{Y}\lambda$ , let $f(S)$ be min $\{\text{otp}(\{g:g<_{\bar{{\mathfrak{y}}}}f\},<_{\bar{{\mathfrak{y}}}}):\bar{{\mathfrak{y}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))$ and $f\in{{\mathscr{F}}}^{\prime}_{\bar{\mathfrak{y}}}\cap S\}$ . Also for any ordinal $\gamma$ let ${{\mathscr{U}}}^{1}_{\gamma}:=\{f$ : for some $\bar{{\mathfrak{y}}}\in{}^{\omega}(\text{Fil}^{4}_{\aleph_{1}}(Y))$ we have $\gamma=\text{ otp}(\{g:g<_{\bar{{\mathfrak{y}}}}f\},<_{\bar{{\mathfrak{y}}}})\}$ and ${{\mathscr{U}}}_{\gamma}={{\mathscr{U}}}^{1}_{\gamma}\backslash\cup\bigcup\{{{\mathscr{U}}}^{1}_{\beta}:\beta<\gamma\}$ .
+180. Lastly, we let $F(S)={{\mathscr{U}}}_{f(S)}\cap S$ . Now check.
+181. 2) Similarly. ∎
+182. Proof.
+183. Proof of Theorem 1.2 First
+184. there are a cardinal $\mu$ and a sequence $\bar{u}=\langle u_{\alpha}:\alpha<\mu\rangle$ listing $[\lambda]^{\aleph_{0}}$ .
+185. [Why? By the assumption.]
+186. Second, we can deduce
+187. there are $\mu_{1}\leq\mu$ and a sequence $\bar{u}=\langle u_{\alpha}:\alpha<\mu_{1}\rangle$ such that:
+188. $u_{\alpha}\in[\lambda]^{\aleph_{0}}$
+189. if $u\in[\lambda]^{\leq\aleph_{0}}$ then for some finite $w\subseteq\mu_{1},u\subseteq\cup\{u_{\beta}:\beta\in w\}$
+190. $u_{\alpha}$ is not included in $u_{\alpha_{0}}\cup\ldots\cup u_{\alpha_{n-1}}$ when $n<\omega,\alpha_{0},\dotsc,\alpha_{n-1}<\alpha$ .
+191. [Why? Let $\bar{u}^{0}$ be of the form $\langle u_{\alpha}:\alpha<\alpha^{*}\rangle$ such that $(a)+(b)$ holds and $\ell g(\bar{u}^{0})$ is minimal; it is well defined and $\ell g(\bar{u}^{0})\leq\mu$ by $\circledast_{1}$ . Let $W=\{\alpha<\ell g(\bar{u}^{0}):u^{0}_{\alpha}\nsubseteq\cup\{u^{0}_{\beta}:\beta\in w\}$ when $w\subseteq\alpha$ is finite $\}$ . Let $\mu_{1}=|W|$ and let $f:\mu_{1}\rightarrow W$ be one-to-one onto, let $u_{\alpha}=u^{0}_{f(\alpha)}$ so $\langle u_{\alpha}:\alpha<\mu_{1}\rangle$ satisfies $(a)+(b)$ and $\mu_{1}=|W|\leq\ell g(\bar{u}^{0})$ . So by the choice of $\bar{u}^{0}$ we have $\ell g(\bar{u}^{0})=\mu_{1}$ . So we can choose $f$ such that it is increasing hence $\bar{u}$ is as required.]
+192. we can define $\mathbb{n}:[\lambda]^{\leq\aleph_{0}}\rightarrow\omega$ and partial functions $F_{\ell}:[\lambda]^{\leq\aleph_{0}}\rightarrow\mu_{1}$ for $\ell<\omega$ (so $\langle F_{\ell}:\ell<\omega\rangle$ exists) as follows:
+193. $u$ infinite $\Rightarrow F_{0}(u)=\text{ Min}\{\alpha$ : for some finite $w\subseteq\alpha,u\subseteq u_{\alpha}\cup\bigcup\{u_{\beta}:\beta\in w\}$ mod finite $\}$
+194. $u$ finite $\Rightarrow F_{0}(u)$ undefined
+195. $F_{\ell+1}(u):=F_{0}(u\backslash(u_{F_{0}(u)}\cup\ldots\cup u_{F_{\ell}(u)}))$ for $\ell<\omega$ when $F_{\ell}(u)$ is defined
+196. $\mathbb{n}(u):=\text{ Min}\{\ell:F_{\ell}(u)\text{ undefined}\}$ .
+197. Then
+198. $F_{\ell+1}(u)<F_{\ell}(u)<\mu_{1}$ when they are well defined
+199. $\mathbb{n}(u)$ is a well defined natural number and $u\backslash\cup\{u_{F_{\ell}(u)}:\ell<\mathbb{n}(u)\}$ is finite and $k<\mathbb{n}(u)\Rightarrow(u\backslash\cup\{u_{F_{\ell}(u)}:\ell<k\})\cap u_{F_{k}(u)}$ is infinite
+200. if $u_{1},u_{2}\in[\lambda]^{\aleph_{0}},u_{1}\subseteq u_{2}$ and $u_{2}\backslash u_{1}$ is finite then $F_{\ell}(u_{1})=F_{\ell}(u_{2})$ for $\ell<\mathbb{n}(u_{1})$ and $\mathbb{n}(u_{1})=\mathbb{n}(u_{2})$
+201. define $F_{*}:[\lambda]^{\aleph_{0}}\rightarrow\lambda$ by $F_{*}(u)=\text{ Min}(\cup\{u_{F_{\ell}(u)}:\ell<\mathbb{n}(u)\}\cup\{0\}\backslash u)$ if well defined, zero otherwise [Note: the reader may wonder: if you add $\{0\}$ then ${\rm Min}(-)=0$ in all cases. However, if $0\in u$ then by “ $\backslash u$ ”, zero does not belong to the set from which we choose a minimal ordinal.]
+202. if $u\in[\lambda]^{\aleph_{0}}$ then
+203. $c\ell^{3}(u,F_{*})=c\ell^{3}_{F_{*}}(u)$ is $F^{\prime}(u):=u\cup\bigcup\{u_{F_{\ell}(u)}:\ell<\mathbb{n}(u)\}\cup\{0\}$
+204. $c\ell^{3}_{F_{*}}(u)=c\ell^{2}_{\varepsilon(u)}(F)$ for some $\varepsilon(u)<\omega_{1}$
+205. there is $\bar{F}=\langle F^{\prime}_{\varepsilon}:\varepsilon<\omega_{1}\rangle$ such that: for every $u\in[\lambda]^{\aleph_{0}},c\ell^{3}_{F_{*}}(u)=\{F^{\prime}_{\varepsilon}(u):\varepsilon<\varepsilon(u)\}$ and $F^{\prime}_{\varepsilon}(u)=0$ if $\varepsilon\in[\varepsilon(u),\omega_{1})$
+206. in fact $F^{\prime}_{\varepsilon}(u)$ is the $\varepsilon$ -th member of $c\ell^{3}_{F_{*}}(u)$ if $\varepsilon<\varepsilon(u)$ .
+207. [Why? Define $w^{\varepsilon}_{u}$ by induction on $\varepsilon$ by $w^{0}_{u}=u,w^{\varepsilon+1}_{u}=w^{\varepsilon}_{u}\cup\{F_{*}(w^{\varepsilon}_{u})\}$ and for limit ordinal $\varepsilon$ we let $w^{\varepsilon}_{u}=\cup\{w^{\zeta}_{u}:\zeta<\varepsilon\}$ . We can prove by induction on $\varepsilon$ that $w^{\varepsilon}_{u}\subseteq F^{\prime}(u)$ which is countable. The partial function $g$ with domain $F^{\prime}(u)\backslash u$ to Ord, $g(\alpha)=\text{ Min}\{\varepsilon:\alpha\in w^{\varepsilon+1}_{u}\}$ is one to one onto an ordinal call it $\varepsilon(*)$ , so $w^{\varepsilon(*)}_{u}\subseteq F^{\prime}(u)$ and if they are not equal that $F_{*}(w^{\varepsilon(*)}_{u})\in F^{\prime}(u)\backslash w^{\varepsilon(*)}_{u}$ hence $w^{\varepsilon(*)}_{u}\subsetneqq w^{\varepsilon(*)+1}_{u}$ contradicting the choice of $\varepsilon(*)$ . So clause $(\alpha)$ holds. In fact, $c\ell^{3}(u,F_{*})=w^{\varepsilon(*)}_{u}$ and clause $(\beta)$ holds. CLauses $(\gamma),(\delta)$ should be clear.]
+208. there is no sequence $\langle{{\mathscr{U}}}_{n}:n<\omega\rangle$ such that:
+209. ${{\mathscr{U}}}_{n+1}\subseteq{{\mathscr{U}}}_{n}\subset\lambda$
+210. ${{\mathscr{U}}}_{n}$ is closed under $F_{*}$ , i.e. $u\in[{\mathscr{U}}_{n}]^{\aleph_{0}}\Rightarrow F_{*}(u)\in{\mathscr{U}}_{n}$
+211. ${{\mathscr{U}}}_{n+1}\neq{{\mathscr{U}}}_{n}$ .
+212. [Why? Assume toward contradiction that $\langle{{\mathscr{U}}}_{n}:n<\omega\rangle$ satisfies clauses (a),(b),(c). Let $\alpha_{n}=\text{ Min}({{\mathscr{U}}}_{n}\backslash{{\mathscr{U}}}_{n+1})$ for $n<\omega$ hence the sequence $\bar{\alpha}=\langle\alpha_{n}:n<\omega\rangle$ is well defined with no repetitions and let $\beta_{m,\ell}:=F_{\ell}(\{\alpha_{n}:n\geq m\})$ for $m<\omega$ and $\ell<\mathbb{n}_{m}:=\mathbb{n}(\{\alpha_{n}:n\in[m,\omega)\})$ . As $\bar{\alpha}$ is with no repetition, $\mathbb{n}_{m}>0$ and by $\circledast_{4}(c)$ clearly $\mathbb{n}_{m}=\mathbb{n}_{0}$ for $m<\omega$ and $\beta_{m,\ell}=\beta_{m,0}$ for $m<\omega,\ell<\mathbb{n}_{0}$ . So letting $v_{m}=\cup\{u_{F_{\ell}(\{\alpha_{n}:n\in[m,\omega)\})}:\ell<\mathbb{n}_{m}\}$ , it does not depend on $m$ so $v_{m}=v_{0}$ , and by the choice of $F_{*}$ , as $\{\alpha_{n}:n\in[m,\omega)\}\subseteq{\mathscr{U}}_{m}$ and ${\mathscr{U}}_{m}$ is closed under $F_{*}$ clearly $v_{m}\subseteq{\mathscr{U}}_{m}$ . Together $v_{0}=v_{m}\subseteq{\mathscr{U}}_{m}$ so $v_{0}\subseteq\cap\{{\mathscr{U}}_{m}:m<\omega\}$ . Also, by the definition of the $F_{\ell}$ ’s, $\{\alpha_{n}:n<\omega\}\backslash v_{0}$ is finite so for some $k<\omega,\{\alpha_{m}:n\in[k,\omega)\}\subseteq v_{0}$ but $v_{0}\subseteq{\mathscr{U}}_{k+1}$ contradicting the choice of $\alpha_{k}$ .]
+213. Moreover, recalling Definition 0.17 (6):
+214. there is no sequence $\langle{{\mathscr{U}}}_{n}:n<\omega\rangle$ such that
+215. ${{\mathscr{U}}}_{n+1}\subseteq{{\mathscr{U}}}_{n}\subseteq\lambda$
+216. $c\ell^{4}_{F_{*}}({{\mathscr{U}}}_{n+1})\backslash{{\mathscr{U}}}_{n}\neq\emptyset$ .
+217. [Why? As above but letting $\alpha_{n}=\text{ Min}({{\mathscr{U}}}_{n}\backslash c\ell^{3}_{F_{*}}({{\mathscr{U}}}_{n}))$ .]
+218. Now we define for $(D_{1},D_{2},h,Z)\in\text{ Fil}^{4}_{\aleph_{1}}(Y)$ and ordinal $\alpha$ the following, recalling Definition 0.17 (6) for clauses (e),(f):
+219. ${{\mathscr{F}}}_{(D_{1}D_{2},h,Z),\alpha}=:\{f:(a)\quad f$ is a function from $Z$ to $\lambda$
+220. $(b)\quad\text{\rm rk}_{D_{1}+Z}(f\cup 0_{(Y\backslash Z)})=\alpha$
+221. $(c)\quad D_{2}=\{Y\backslash X:X\subseteq Y$ satisfies $X=\emptyset$ mod $D_{1}$
+222. or $X\in D_{1}^{+}$ and $\text{\rm rk}_{D_{1}+X}(f\cup 0_{(Y\backslash Z)})>\alpha$
+223. $\text{ that is rk}_{D_{1}+X}(f)>\alpha\}$
+224. $(d)\quad Z\in D_{2}$ , really follows
+225. $(e)\quad$ if $Z^{\prime}\subseteq Z\wedge Z^{\prime}\in D_{2}$ then
+226. $c\ell^{3}_{F_{*}}(\text{Rang}(f\restriction Z^{\prime}))=c\ell^{3}_{F_{*}}(\text{Rang}(f))$
+227. $(f)\quad y\in Z\Rightarrow f(y)=$ the $h(y)$ -th member of $c\ell^{3}_{F_{*}}(\text{Rang}(f))\}$ .
+228. So we have:
+229. ${{\mathscr{F}}}_{(D_{1},D_{2},h,Z),\alpha}$ has at most one member; call it $f_{(D_{1},D_{2},h,Z),\alpha}$ (when defined; pedantically we should write $f_{(D_{1},D_{2},h,Z),c\ell,\alpha}$ )
+230. ${{\mathscr{F}}}_{(D_{1},D_{2},h,Z)}=:\cup\{{{\mathscr{F}}}_{(D_{1},D_{2},h,Z),\alpha}:\alpha$ an ordinal $\}$ is a well ordered set.
+231. [Why? Define $<_{(D_{1},D_{2},h,Z)}$ by the $\alpha$ ’s, i.e. $f^{1}<f^{2}$ iff there are $\alpha_{1}<\alpha_{2}$ such that $f^{\ell}=f_{(D_{1},D_{2},h,2),\alpha_{\ell}}$ for $\ell=1,2$ .]
+232. if $f:Y\rightarrow\lambda$ and $Z\subseteq Y$ then the set $\text{Rang}(f\restriction Z)$ has cardinality $<{\rm hrtg}(Z)$ .
+233. [Why? By the definition of ${\rm hrtg}(-)$ this should be clear.]
+234. if $f:Z\rightarrow\lambda$ and $Z\subseteq Y$ then $c\ell^{4}_{F_{*}}(\text{Rang}(f))\subseteq\lambda$ has cardinality $<{\rm hrtg}([Z]^{\aleph_{0}})$ or is finite.
+235. Why? If Rang $(f)$ is countable more holds by 0.18 . Otherwise, by $\circledast_{6}(\beta)$ recallng Definition 0.17 (6) we have $c\ell^{4}_{F_{*}}(\text{Rang}(f))=\text{ Rang}(f)\cup\{F^{\prime}_{\varepsilon}(u):u\in[\text{Rang}(f)]^{\aleph_{0}}$ and $\varepsilon<\omega_{1}\}$ .
+236. Let $\alpha(*)$ be minimal such that Rang $(f)\cap\alpha(*)$ has order type $\omega_{1}$ . Let $h_{1},h_{2}:\omega_{1}\rightarrow\omega_{1}$ be such that $h_{\ell}(\varepsilon)<\text{ max}\{\varepsilon,1\}$ and for every $\varepsilon_{1},\varepsilon_{2}<\omega_{1}$ there is $\zeta\in[\varepsilon_{1}+\varepsilon_{2}+1,\omega_{1})$ such that $h_{\ell}(\zeta)=\varepsilon_{\ell}$ for $\ell=1,2$ . Define $F:[Z]^{\aleph_{0}}\rightarrow\lambda$ as follows: if $u\in[\text{Rang}(f)]^{\aleph_{0}}$ , let $\varepsilon_{\ell}(u)=h_{\ell}(\text{otp}(u\cap\alpha(*))$ for $\ell=1,2$ and $F(u)=F^{\prime}_{{\varepsilon}_{2}(u)}(\{\alpha\in u$ : if $\alpha<\alpha(*)$ then otp $(u\cap\alpha)<\varepsilon_{1}(u)\})$ .
+237. Now
+238. if $u\in[\text{Rang}(f)]^{\aleph_{0}}$ then $F(u)$ is $F_{\varepsilon}(v)$ for some $v\in[Z]^{\aleph_{0}}$ and $\varepsilon<\omega_{1}$ .
+239. [Why? As $F(u)\in\text{ Rang}(F^{\prime}_{\varepsilon_{2}(u)}{\restriction}[\text{Rang}(f)]^{\aleph_{0}})$ ]
+240. $\{F(u):u\in[\text{Rang}(f)]^{\aleph_{0}}\}\subseteq c\ell^{4}_{F_{*}}(\text{Rang}(f))$ .
+241. [Why? By $\bullet_{1}$ recalling $\circledast_{6}$ .]
+242. if $u\in[\text{Rang}(f)]^{\aleph_{0}}$ and $\varepsilon<\omega_{1}$ then $F^{\prime}_{\varepsilon}(u)$ is $F(u)$ for some $v\in[\text{Rang}(f)]^{\aleph_{0}}$ .
+243. [Why? Let $\varepsilon_{1}=\text{ otp}(u\cap\alpha(*)),\varepsilon_{2}=\varepsilon$ ; now let $\zeta<\omega_{1}$ be such that $h_{\ell}(\zeta)=\varepsilon_{\ell}$ for $\ell=1,2$ . Let $v=u\cup\{\alpha:\alpha\in\text{ Rang}(f)\cap\alpha(*)$ and $\alpha\geq\sup(u\cap\alpha(*))+1$ and otp $(\text{Rang}(f)\cap\alpha\backslash(\sup(u\cap\alpha(*)+1))<(\zeta-\varepsilon_{1}))\}$ .]
+244. So $F(u)=F^{\prime}_{\varepsilon}(u)$ . By $\bullet_{2}+\bullet_{3}$ we can conclude:
+245. in $\bullet_{2}$ we have equality.
+246. Together $c\ell^{4}_{F_{*}}(\text{Rang}(f))=\{F(u):u\in[\text{Rang}(f)]^{\aleph_{0}}\}\cup\text{ Rang}(f)$ so it is the union of two sets; by the definition of ${\rm hrtg}(-)$ the first is of cardinality $<{\rm hrtg}([Z]^{\aleph_{0}})$ and the second is of cardinality $<{\rm hrtg}[Z]$ , so we are easily done proving $\circledast_{12}$
+247. if $f:Y\rightarrow\lambda$ then for some sequence $\langle({\mathfrak{y}}_{n},\alpha_{n}):n<\omega\rangle$ we have ${{\mathfrak{y}}}_{n}\in\text{ Fil}^{4}_{\aleph_{1}}(Y)$ and $\alpha_{n}\in\text{ Ord}$ for $n<\omega$ and $f=\cup\{f_{{{\mathfrak{y}}}_{n},\alpha_{n}}:n<\omega\}$ .
+248. [Why? Let
+249. So recalling we are assuming ${\rm DC}$ it is enough to show that $Y\in{{\mathscr{I}}}_{f}$ .
+250. Toward contradiction assume not. Let $D_{1}=\{Y\backslash Z:Z\in{{\mathscr{I}}}_{f}\}$ , clearly it belongs to Fil ${}_{\aleph_{1}}(Y)$ , noting that $\emptyset\in{\mathscr{I}}_{f}$ . So $\alpha(*):=\text{\rm rk}_{D_{1}}(f)$ is well defined (by 0.10 ) recalling that only DC = DC ${}_{\aleph_{0}}$ is needed.
+251. Let
+252. By 0.12 + 0.13 clearly $D_{2}$ is an $\aleph_{1}$ -complete filter on $Y$ extending $D_{1}$ .
+253. Now we try to choose $Z_{n}\in D_{2}$ for $n<\omega$ such that $Z_{n+1}\subseteq Z_{n}$ and $c\ell^{4}_{F_{*}}(\text{Rang}(f\restriction Z_{n+1}))$ does not include Rang $(f\restriction Z_{n})$ .
+254. For $n=0,Z_{0}=Y$ is O.K.
+255. By $\circledast^{\prime}_{7}$ we cannot have such $\omega$ -sequence $\langle Z_{n}:n<\omega\rangle$ ; so by DC for some (unique) $n=n(*),Z_{n}$ is chosen but not $Z_{n+1}$ .
+256. Let $h:Z_{n}\rightarrow$ hrtg $([Y]^{\aleph_{0}})\cup\omega_{1}$ be:
+257. Now $h$ is well defined by $\circledast_{12}$ . Easily
+258. hence $Z_{n}\in{{\mathscr{I}}}^{0}_{f}\subseteq{{\mathscr{I}}}_{f}$ , contradiction to $Z_{n}\in D_{2},D_{1}\subseteq D_{2}$ .
+259. So we are done proving $\circledast_{13}$ .]
+260. Now clause $(\beta)$ of the conclusion holds by the definition of ${{\mathscr{F}}}_{{\mathfrak{y}}}$ , clause $(\alpha)$ holds by $\circledast_{10}$ recalling $\circledast_{8},\circledast_{9}$ and clause $(\gamma)$ holds by $\circledast_{12}$ . ∎
+261. Remark 1.5 .
+262. We can improve 1.2 in some way by weakening the demands on $\bar{u}$ .
+263. We may replace the assumption “ $[\lambda]^{\aleph_{0}}$ is well ordered” by:
+264. there is $\langle u_{\alpha}:\alpha<\alpha^{*}\rangle$ , a sequence of members of $[\lambda]^{\aleph_{0}}$ such that $(\forall u\in[\lambda]^{\aleph_{0}})(\exists\alpha)(u\cap u_{\alpha}$ infinite).
+265. [Why? We define $F_{\varepsilon}:[\lambda]^{\aleph_{0}}\rightarrow\alpha^{*}$ by induction on ${\varepsilon}<\omega_{1}$ by $F_{\varepsilon}(v):=\text{ Min}\{\alpha<\alpha^{*}:(v\backslash v\cup\{F_{*}(v):\zeta<{\varepsilon}\})\cap u_{\alpha}$ infinite $\}$ if well defined and let $F:[\lambda]^{\aleph_{0}}\rightarrow[\lambda]^{\aleph_{0}}$ be defined by $F(v)=\cup\{F_{\varepsilon}(v):{\varepsilon}<\omega_{1},F_{\varepsilon}(v)$ well defined $\}$ .
+266. Lastly, let $F_{*}(u)=\text{ min}(F(u)\backslash u)$ .]
+267. Observation 1.6 .
+268. 1) The power of Fil ${}^{4}_{\aleph_{1}}(Y,\mu)$ is smaller or equal to the power of the set $({{\mathscr{P}}}({{\mathscr{P}}}(Y)))^{2}\times{\mathscr{P}}(Y)\times\mu^{|Y|}$ ; if $\aleph_{0}\leq|Y|$ this is equal to the power of ${\mathscr{P}}({\mathscr{P}}(Y))\times{}^{Y}\mu$ .
+269. 2) The power of Fil ${}^{4}_{\aleph_{1}}(Y)$ is smaller or equal to the power of the set $({{\mathscr{P}}}({{\mathscr{P}}}(Y)))^{2}\times{{\mathscr{P}}}(Y)\times\cup\{{}^{Y}\alpha:\alpha<{\rm hrtg}([Y]^{\aleph_{0}})\}$ .
+270. 3) In part (2), if $\aleph_{0}\leq|Y|$ this is equal to $|{\mathscr{P}}({\mathscr{P}}(Y))|\times\cup\{{}^{Y}\alpha:\alpha<{\rm hrtg}([Y]^{\aleph_{0}})\}$ ; also $\alpha<{\rm hrtg}([Y]^{\aleph_{0}})\Rightarrow|{\mathscr{P}}({\mathscr{P}}(Y))\times{}^{Y}\alpha|=|{\mathscr{P}}({\mathscr{P}}(Y))|$ and $|{\rm Fil}^{4}_{\aleph_{1}}(Y)|\leq_{{\rm qu}}{\mathscr{P}}({\mathscr{P}}(Y\times Y))$ .
+271. Remark 1.7 .
+272. 1) As we are assuming DC, the case $\aleph_{0}\nleq|Y|$ means that $Y$ is finite, so degenerated. Also if $|Y|=\aleph_{0}$ then ${\rm Fil}^{1}_{\aleph_{1}}(Y)=\{\{Z\subseteq Y:Z\supseteq X\}:X\subseteq Y\}$ hence $|{\rm Fil}^{1}_{\aleph_{1}}(Y)|={\mathscr{P}}(Y)|$ hence ${\rm FIL}^{4}_{\aleph_{1}}(Y,\mu)$ has the same power as ${\mathscr{P}}(Y)\times{}^{\omega}\mu$ again this is a dull case.
+273. Proof.
+274. 1) Reading the definition of Fil ${}^{4}_{\aleph_{1}}(Y,\mu)$ clearly its power is $\leq$ the power of ${\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}(Y)\times\mu^{|Y|}$ . If $\aleph_{0}\leq|Y|$ then $|{\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}(Y)|\leq|{\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}({\mathscr{P}}(Y))|=2^{|{\mathscr{P}}(Y))}\times 2^{|{\mathscr{P}}(Y)|}\leq 2^{|{\mathscr{P}}(Y)|+|{\mathscr{P}}(Y)|}=2^{|{\mathscr{P}}(Y)|}=|{\mathscr{P}}({\mathscr{P}}(Y))|\leq|{\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}(Y)\times\mu^{|Y|}|$ as ${\mathscr{P}}(Y)+{\mathscr{P}}(Y)=2^{|Y|}\times 2=2^{|Y|+1}=2^{|Y|}$ ; so the second conclusion follows.
+275. 2) Read the definitions.
+276. 3) If $\alpha<{\rm hrtg}([Y]^{\aleph_{0}})$ then let $f$ be a function from $[Y]^{\aleph_{0}}$ onto $\alpha$ and for $\beta<\alpha$ let $A_{f,\beta}=\{u\in[Y]^{\aleph_{0}}:f(u)<\beta\}$ . So $\beta\mapsto A_{f,\beta}$ is a one-to-one function from $\alpha$ onto $\{A_{f,\gamma}:\gamma<\alpha\}\subseteq{\mathscr{P}}({\mathscr{P}}(Y))$ so $|{}^{Y}\alpha|\leq{\mathscr{P}}({\mathscr{P}}(Y))$ and ${\mathscr{P}}({\mathscr{P}}(Y))\times|{}^{Y}\alpha|\leq{\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}({\mathscr{P}}(Y))\leq 2^{|{\mathscr{P}}(Y)|+|{\mathscr{P}})Y)|}=2^{|{\mathscr{P}}(Y)|}$ . Better, for $f$ a function from $[Y]^{\aleph_{0}}$ onto $\alpha<{\mathscr{P}}(Y)$ let $A_{f}=\{(y_{1},y_{2}):f(y_{1})<f(y_{2})\}\subseteq Y\times Y$ . Define $F:{\mathscr{P}}(Y\times Y)\rightarrow{\rm hrtg}(Y)$ by $F(A)=\alpha$ if $A=A_{f}$ and $f,\alpha$ are as above, and $F(A)=0$ otherwise.
+277. So $|{\mathscr{P}}({\mathscr{P}}(Y))\cup\bigcup\{{}^{Y}\alpha:\alpha<{\rm hrtg}([Y]^{\aleph_{0}})\}|\leq_{\text{qu}}{\mathscr{P}}({\mathscr{P}}(Y))\times{\mathscr{P}}({\mathscr{P}}(Y\times Y)))=|{\mathscr{P}}({\mathscr{P}}(Y\times Y))|$ . By the proof above we easily get $|\text{Fil}^{4}_{\aleph_{1}}(Y)|\leq_{\text{qu}}{\mathscr{P}}({\mathscr{P}}(Y\times Y))$ . ∎
+278. Claim 1.8 .
+279. [ ${\rm DC}$ ] Assume
+280. ${{\mathfrak{a}}}$ is a countable set of limit ordinals
+281. $<_{*}$ is a well ordering of $\Pi{{\mathfrak{a}}}$
+282. $\theta\in{{\mathfrak{a}}}\Rightarrow{\text{\rm cf\/}}(\theta)\geq\kappa$ where $\kappa={\rm hrtg}({{\mathscr{P}}}(\omega))$ or just $\Pi{{\mathfrak{a}}}/[{{\mathfrak{a}}}]^{<\aleph_{0}}$ is $<\kappa$ -directed.
+283. Then we can define $(\bar{J},\bar{{\mathfrak{b}}},\bar{\mathbb{f}})$ such that
+284. $\bar{J}=\langle J_{i}:i\leq i(*)\rangle$ where $i(*)<{\rm hrtg}({\mathscr{P}}(\omega))$
+285. $J_{i}$ is an ideal on ${{\mathfrak{a}}}$ (though not necessarily a proper ideal)
+286. $J_{i}$ is increasing continuous with $i,J_{0}=\{\emptyset\},J_{i(*)}={{\mathscr{P}}}({{\mathfrak{a}}})$
+287. $\bar{{\mathfrak{b}}}=\langle{{\mathfrak{b}}}_{i}:i<i(*)\rangle,{{\mathfrak{b}}}_{i}\subseteq{{\mathfrak{a}}}$ and $J_{i+1}=J_{i}+{{\mathfrak{b}}}_{i}$
+288. so $J_{i}$ is the ideal on ${\mathfrak{a}}$ generated by $\{{\mathfrak{b}}_{j}:j<i\}$
+289. $\bar{\mathbb{f}}=\langle\bar{f}^{i}:i<i(*)\rangle$
+290. $\bar{f}^{i}=\langle f^{i}_{\alpha}:\alpha<\alpha_{i}\rangle$
+291. $f^{i}_{\alpha}\in\prod{{\mathfrak{a}}}$ is $<_{J_{i}}$ -increasing with $\alpha<\alpha_{i}$
+292. $\{f^{i}_{\alpha}:\alpha<\alpha_{i}\}$ is cofinal in $(\prod{{\mathfrak{a}}},<_{J_{i}+({{\mathfrak{a}}}\backslash{{\mathfrak{b}}}_{i})})$
+293. ${\rm cf}(\prod{{\mathfrak{a}}})\leq\sum\limits_{i<i(*)}\alpha_{i}$
+294. for every $f\in\Pi{{\mathfrak{a}}}$ for some $n$ and finite set $\{(i_{\ell},\gamma_{\ell}):\ell<n\}$ such that $i_{\ell}<i(*),\gamma_{\ell}<\alpha_{i_{\ell}}$ we have $f<\max_{\ell<n}f^{i_{\ell}}_{\gamma_{\ell}}$ , i.e., $(\forall\theta\in{{\mathfrak{a}}})(\exists\ell<n)[f(\theta)<f^{i_{\ell}}_{\gamma_{\ell}}(\theta)]$ .
+295. Remark 1.9 .
+296. Note that there is no harm in having more than one occurence of $\theta\in{\mathfrak{a}}$ . See more in [ She16 ] , e.g. on uncountable ${\mathfrak{a}}$ .
+297. Proof.
+298. Note that:
+299. clause $(\gamma)$ follows from $(\alpha)+(\beta)$ .
+300. [Why? Easily $(\gamma)(ii)\Rightarrow(\gamma)(i)$ . Now let $g\in\Pi{{\mathfrak{a}}}$ and let $I_{g}=\{{\mathfrak{b}}\subseteq{\mathfrak{a}}$ : we can find $n<\omega$ and $i_{\ell}<i(*)$ and $\beta_{\ell}<\alpha_{i_{\ell}}$ for $\ell<n$ such that $\theta\in{{\mathfrak{b}}}\Rightarrow(\exists\ell<n)(g(\theta)<f^{i_{\ell}}_{\beta_{\ell}}(\theta))\}$ .
+301. Easily $I_{g}$ is an ideal on ${\mathfrak{a}}$ though not necessarily a proper ideal. Note that if ${{\mathfrak{a}}}\in I_{g}$ we are done. So assume ${{\mathfrak{a}}}\notin I_{g}$ . Note that $I_{g}\subseteq J_{i(*)}$ hence $j_{g}=\text{ min}\{i\leq i(*)$ : some ${{\mathfrak{c}}}\in{{\mathscr{P}}}({{\mathfrak{a}}})\backslash I_{g}$ belongs to $J_{i}\}$ is well defined (as ${{\mathfrak{a}}}\in{{\mathscr{P}}}({{\mathfrak{a}}})\backslash I_{g}\wedge{{\mathfrak{a}}}\in J_{i(*)}$ ). As $J_{0}=\{\emptyset\}$ and clearly if $\emptyset\in{\mathscr{T}}_{g}$ we have $j_{a}>0$ . As $\langle J_{i}:i\leq i(*)\rangle$ is $\subseteq$ -increasing continuous, necessarily $j_{g}$ is a successor ordinal say $j_{g}=i_{g}+1$ and let $i(g)=i_{g}$ and choose ${\mathfrak{c}}\in J_{i(g)}\backslash I_{g}$ , clearly $J_{i(g)}\subseteq I_{g}$ so ${\mathfrak{c}}$ belongs to $J_{j_{g}}\backslash J_{i_{g}}$ . By clause $(\beta)(iv)$ there is $\alpha<\alpha_{i(g)}$ such that $g<f^{i}_{\alpha}\mod(J_{i(g)}+({\mathfrak{a}}\backslash{\mathfrak{b}}_{i(g)}))$ .
+302. Now let ${\mathfrak{d}\/}=\{\theta\in{\mathfrak{a}}:g(\theta)<f^{i}_{\alpha}(\theta)\}$ so by the choice of $\alpha$ we have ${\mathfrak{d}\/}={\mathfrak{a}}\mod(J_{i(g)}+({\mathfrak{a}}\backslash{\mathfrak{b}}_{(g)})$ which means that ${\mathfrak{b}}_{i(g)}\subseteq{\mathfrak{d}\/}\mod J_{i(g)}$ so as $J_{i(g)+1}=J_{i(g)}+{\mathfrak{b}}_{i,g}$ and ${\mathfrak{c}}\in J_{i(g)+1}\backslash J_{i(g)}$ clearly ${\mathfrak{c}}\subseteq{\mathfrak{b}}_{i(g)}\mod J_{i(g)}$ .
+303. But by the definition of the ideal $J_{i(g)}$ and of ${\mathfrak{d}\/}$ necessarily ${\mathfrak{d}\/}\in J_{i(g)}$ and recall $J_{i(g)}\subseteq J_{i(g)}$ , contradicting the conclusion of the last sentence.]
+304. Since $(\gamma)$ follows from $(\alpha)+(\beta)$ , it suffices to prove these parts. By induction on $i<\kappa$ we try to choose $(\bar{J}^{i},\bar{{\mathfrak{b}}}^{i},\bar{\mathbb{f}}^{i})$ where $\bar{J}^{i}=\langle J_{j}:j\leq i\rangle,\bar{{\mathfrak{b}}}^{i}=\langle{{\mathfrak{b}}}^{i}_{j}:j<i\rangle,\bar{\mathbb{f}}^{i}=\langle\bar{f}^{j}:j<i\rangle$ which satisfies the relevant parts of the conclusion and do it uniformly from $({{\mathfrak{a}}},<_{*})$ . Once we arrive at $i$ such that $J_{i}={{\mathscr{P}}}({{\mathfrak{a}}})$ we are done.
+305. For $i=0$ recalling $J_{0}=\{\emptyset\}$ there is no problem.
+306. For $i$ limit recalling that $J_{i}=\cup\{J_{j}:j<i\}$ there is no problem and note that if $j<i\Rightarrow{{\mathfrak{a}}}\notin J_{j}$ then ${{\mathfrak{a}}}\notin J_{i}$ .
+307. So assume that $(\bar{J}^{i},{\mathfrak{b}}^{i},\bar{\mathbb{f}}^{i})$ is well defined and ${\mathfrak{a}}\notin J_{i}$ and we shall define for $i+1$ .
+308. We try to choose $\bar{g}^{i,\varepsilon}=\langle g^{i,\varepsilon}_{\alpha}:\alpha<\delta_{i,\varepsilon}\rangle$ and ${\mathfrak{b}}_{i,\varepsilon}$ by induction on $\varepsilon<\omega_{1}$ and for each $\varepsilon$ we try to choose $g^{i,\varepsilon}_{\alpha}\in\Pi{{\mathfrak{a}}}$ by induction on $\alpha$ (in fact $\alpha<$ hrtg $(\Pi{{\mathfrak{a}}})$ suffice, we shall get stuck earlier) such that:
+309. if $\beta<\alpha$ then $g^{i,\varepsilon}_{\beta}<_{J_{i}}g^{i,\varepsilon}_{\alpha}$
+310. if $\zeta<\varepsilon$ and $\alpha<\delta_{i,\zeta}$ then $g^{i,\zeta}_{\alpha}\leq g^{i,\varepsilon}_{\alpha}$
+311. if cf $(\alpha)=\aleph_{1}$ then $g^{i,\varepsilon}_{\alpha}$ is defined by
+312. if $\alpha$ is a limit ordinal and cf $(\alpha)\neq\aleph_{1},\alpha\neq 0$ then $g^{i,\varepsilon}_{\alpha}$ is the $<_{*}$ -first $g\in\Pi{{\mathfrak{a}}}$ satisfying clauses (a) + (b)
+313. if we have $\langle g^{i,\varepsilon}_{\beta}:\beta<\alpha\rangle$ , cf $(\alpha)>\aleph_{1}$ , moreover ${\rm cf}(\alpha)\geq\min\{{\rm cf}(\theta):\theta\in{\mathfrak{a}}\}$ and there is no $g$ as required in clause (d) then $\delta_{i,\varepsilon}=\alpha$
+314. if $\alpha=0$ or $\alpha$ is a successor, then $g^{i,\varepsilon}_{\alpha}$ is the $<_{*}$ -first $g\in\Pi{{\mathfrak{a}}}$ such that:
+315. $\zeta<\varepsilon\wedge\alpha<\delta_{i,\zeta}\Rightarrow g^{i,\zeta}_{\alpha}\leq g$
+316. $\beta<\alpha\Rightarrow g^{i,{\varepsilon}}_{\beta}<g^{i,{\varepsilon}}_{\alpha}\mod J_{i}$
+317. $\varepsilon=\zeta+1\Rightarrow(\forall\beta<\delta_{i,\zeta})[\neg(g\leq_{J_{i}}g^{i,\zeta}_{\beta})]$ , follows if $\alpha>0$
+318. $J_{i}$ is the ideal on ${\mathscr{P}}({\mathfrak{a}})$ generated by $\{{\mathfrak{b}}_{j}:j<i\}$
+319. ${\mathfrak{b}}_{i,\varepsilon}\in(J_{i})^{+}$ so ${\mathfrak{b}}_{i,\varepsilon}\subseteq{\mathfrak{a}}$
+320. $\bar{g}^{i,\varepsilon}$ is increasing and cofinal in $(\Pi({\mathfrak{a}}),<_{J_{i}+({\mathfrak{a}}\backslash{\mathfrak{b}}_{i,\varepsilon})})$
+321. ${\mathfrak{b}}_{i,\varepsilon}$ is such that under clauses $(h)+(i)$ the set $\{\text{otp}({\mathfrak{a}}\cap\theta):\theta\in{\mathfrak{b}}_{i,\varepsilon}\}$ is $<_{*}$ -minimal
+322. ${\mathfrak{b}}_{i,\zeta}\subseteq{\mathfrak{b}}_{i,\varepsilon}$ mod $J_{i}$ (follows by “if $\zeta<i$ then $g^{i,\varepsilon}_{0}$ is a $<_{J_{i}+{\mathfrak{b}}_{i,\zeta}}$ -upper bound of $\bar{g}^{i,\zeta}$ ”.
+323. Clearly in stage ${\varepsilon}$ we first choose $g^{i,{\varepsilon}}_{\alpha}$ by induction on $\alpha$ . As $\beta<\alpha\Rightarrow g^{i,{\varepsilon}}_{\beta}\neq g^{i,{\varepsilon}}_{\alpha}$ we are stuck in some $\delta_{i,{\varepsilon}}$ and then choose ${\mathfrak{b}}_{i,{\varepsilon}}$ .
+324. We now give details on some points:
+325. if $\alpha=0$ then we can choose $g^{2,{\varepsilon}}_{0}$ .
+326. [Why? Trivial.]
+327. Clause (c) is O.K., that is: if we arrive to $({\varepsilon},\alpha),{\rm cf}(\alpha)=\aleph_{1}$ then we can define $g^{i,{\varepsilon}}_{\alpha}$ .
+328. [Why? We already have $\langle g^{i,\varepsilon}_{\alpha}:\alpha<\delta\rangle$ and $\langle g^{i,\zeta}_{\alpha}:\alpha<\delta_{i,\zeta},\zeta<\varepsilon\rangle$ , and we define $g^{i,\varepsilon}_{\delta}$ as there. Now $g^{i,\varepsilon}_{\delta}(\theta)$ is well defined as the “Min” is taken on a non-empty set of ordinals as we are assuming cf $(\delta)=\aleph_{1}$ . The value is $<\theta$ because for some club $C$ of $\delta$ , otp $(C)=\omega_{1}$ , so $g^{i,\varepsilon}_{\delta}(\theta)\leq\cup\{g^{i,\varepsilon}_{\beta}(\theta):\beta\in C\}$ but this set is $\subseteq\theta$ while cf $(\theta)>\aleph_{1}$ by clause (c) of the assumption. By AC ${}_{\aleph_{0}}$ we can find a sequence $\langle C_{\theta}:\theta\in{{\mathfrak{a}}}\rangle$ such that: $C_{\theta}$ is a club of $\delta$ of order type $\omega_{1}$ satisfying $g^{i,\varepsilon}_{\delta}(\theta)=\cup\{g^{i,\varepsilon}_{\alpha}(\theta):\alpha\in C_{\theta}\}$ hence for every club $C$ of $\delta$ included in $C_{\theta}$ we have $g^{i,\varepsilon}_{\delta}(\theta)=\cup\{g^{i,\varepsilon}_{\alpha}(\theta):\alpha\in C_{\theta}\}$ . Now $\theta\in{{\mathfrak{a}}}\Rightarrow g^{i,\varepsilon}_{\delta}(\theta)=\bigcup\limits_{\alpha\in C}g^{i,\varepsilon}_{\alpha}(\theta)$ when $C:=\cap\{C_{\sigma}:\sigma\in{{\mathfrak{a}}}\}$ , because $C$ too is a club of $\delta$ recalling ${{\mathfrak{a}}}$ is countable. So if $\alpha<\delta$ then for some $\beta$ we have $\alpha<\beta\in C$ hence the set ${{\mathfrak{c}}}:=\{\theta\in{{\mathfrak{a}}}:g^{i,\varepsilon}_{\alpha}(\theta)\geq g^{i,\varepsilon}_{\beta}(\theta)\}$ belongs to $J_{i}$ and $\theta\in{\mathfrak{a}}\backslash{\mathfrak{c}}\Rightarrow g^{i,\varepsilon}_{\alpha}(\theta)<g^{i,\varepsilon}_{\beta}(\theta)\leq g^{i,\varepsilon}_{\delta}(\theta)$ , so indeed $g^{i,\varepsilon}_{\alpha}<_{J_{i}}g^{i,\varepsilon}_{\delta}$ .
+329. Lastly, why $\zeta<\varepsilon\Rightarrow g^{i,\zeta}_{\delta}\leq g^{i,\varepsilon}_{\delta}$ ? As we can find a club $C$ of $\delta$ which is as above for both $g^{i,\zeta}_{\delta}$ and $g^{i,\varepsilon}_{\delta}$ and recall that clause (b) of $\circledast_{i,\varepsilon}$ holds for every $\beta\in C$ . Together $g^{i,\varepsilon}_{\delta}$ is as required.]
+330. cf $(\delta_{i,{\varepsilon}})>\aleph_{1}$ and even cf $(\delta_{i,{\varepsilon}})\geq\text{ min}\{\text{cf}(\theta):\theta\in{\mathfrak{a}}\}$ .
+331. [Why? We have to prove that arriving to $\alpha>0$ , if cf $(\alpha)<\text{ min}\{\text{cf}(\theta):\theta\in{\mathfrak{a}}\}$ then we can choose $g^{i,{\varepsilon}}_{\alpha}$ as required. The cases cf $(\alpha)=\aleph_{1},\alpha=0$ are covered by $(*)_{1},(*)_{0}$ respectively, otherwise let $u\subseteq\alpha$ be unbounded of order type cf $(\alpha)$ , and define a function $g$ from ${\mathfrak{a}}$ to the ordinals by $g(\theta)=\sup(\{g^{i,{\varepsilon}}_{\beta}(\theta):\beta\in u\}\cup\{g^{i,\zeta}_{\alpha}(\theta):\zeta<\varepsilon\})$ . This is a subset of $\theta$ of cardinality $<|{\mathfrak{a}}|+\text{ cf}(\alpha)$ which is $<\theta=\text{ cf}(\theta)$ hence $g\in\Pi{\mathfrak{a}}$ , easily is as required, i.e. satisfies clauses (a) + (b) and the $<_{*}$ -first such $g$ is $g^{i,{\varepsilon}}_{\alpha}$ .]
+332. Note that clause (e) of $\circledast_{i,\varepsilon}$ follows.
+333. if $\zeta<\varepsilon$ then $\delta_{i,\varepsilon}\leq\delta_{i,\zeta}$ .
+334. [Why? Otherwise $g^{i,\varepsilon}_{\delta_{i,\zeta}}$ contradict clause (e) of $\circledast_{i,\zeta}$ .]
+335. if $g^{i,{\varepsilon}}=\langle g^{i,{\varepsilon}}_{\alpha}:\alpha<\delta_{i,{\varepsilon}}\rangle$ is well defined and ${\rm cf}(\delta_{i,{\varepsilon}})ge\kappa$ then ${\mathfrak{b}}_{i,{\varepsilon}}$ is well defined.
+336. [Why? Clearly it suffices to prove that there is ${\mathfrak{b}}$ as required on ${\mathfrak{b}}_{i,{\varepsilon}}$ (in clauses (b),(i)). So toward contradiction assume that for every ${\mathfrak{b}}\in J^{+}_{i},\bar{g}^{i,{\varepsilon}}$ is not $<_{J_{i}}$ -cofinal in $\Pi{\mathfrak{a}}$ hence there is $h\in\Pi{\mathfrak{a}}$ such that $\alpha<\delta_{i,{\varepsilon}}\Rightarrow h\nleq_{J_{i}}g^{i,{\varepsilon}}_{\alpha}$ and let $h_{b}$ be the $<_{*}$ -minimal such $h$ . Let $h_{*}$ be the function with domain ${\mathfrak{a}}$ such that $h(\theta)=\cup\{h_{{\mathfrak{b}}}(\theta)+1:b\in J^{+}_{i}\}$ .
+337. As ${\rm hrtg}(J^{+}_{i})\leq{\rm hrtg}({\mathscr{P}}({\mathfrak{a}}))<\min\{{\rm cf}(\theta):\theta\in{\mathfrak{a}}\}$ , clearly $h_{*}\in\Pi{\mathfrak{a}}$ . Now for $\alpha<\delta_{i,{\varepsilon}}$ let ${\mathfrak{d}\/}_{i,{\varepsilon},\alpha}=\{\theta\in{\mathfrak{a}}:g^{i,{\varepsilon}}_{\alpha}(\theta)\leq h_{*}(\theta)\}$ . So $\langle{\mathfrak{d}\/}_{i,{\varepsilon},\alpha}/J_{i}:\alpha<\delta_{i,{\varepsilon}}\rangle$ is $\leq$ -increasing in the Boolean Algebra ${\mathscr{P}}({\mathfrak{a}})/J_{i}$ , so for some $\beta_{i,{\varepsilon}}<\delta_{i,{\varepsilon}}$ we have $\alpha\in(\beta_{i,{\varepsilon}},\delta_{i,{\varepsilon}})\Rightarrow{\mathfrak{d}\/}_{i,{\varepsilon},\alpha}={\mathfrak{d}\/}_{i,{\varepsilon},\beta_{i,{\varepsilon}}}\mod J_{i}$ . This implies ${\mathfrak{d}\/}_{i,{\varepsilon}}$ can serve as ${\mathfrak{b}}_{i,{\varepsilon}}$ .]
+338. To finish consider the following two cases.
+339. Case 1 : We succeed to carry the induction, i.e. choose $\bar{g}^{i,\varepsilon}$ for every $\varepsilon<\kappa$ .
+340. So $\langle{\mathfrak{b}}_{i,{\varepsilon}}:{\varepsilon}<\kappa\rangle$ is a sequence of subsets of ${\mathfrak{a}}$ , pairwise distinct (by $\circledast^{2}_{\kappa,0}$ clauses (g) + (b)), but $\kappa\geq{\rm hrtg}({\mathscr{P}}(\omega))$ and ${\mathfrak{a}}$ is countable; contradiction.
+341. Case 2 : We are stuck in $\varepsilon<\kappa$ .
+342. For $\varepsilon=0$ there is no problem to define $g^{i,\varepsilon}_{\alpha}$ by induction on $\alpha$ till we are stuck, say in $\alpha$ , necessarily $\alpha$ is of large enough cofinality $\geq\kappa$ by $(*)_{2}$ , and so $\bar{g}^{i,\varepsilon}$ is well defined. We then prove ${\mathfrak{b}}_{i,\varepsilon}$ exists by $(*)_{4}$ again using $<_{*}$ .
+343. For $\varepsilon$ limit we can also choose $\bar{g}^{\varepsilon}$ .
+344. For $\varepsilon=\zeta+1$ , if ${\mathfrak{a}}\in J_{\varepsilon}$ then we are done; otherwise $g^{i,\varepsilon}_{0}$ as required can be chosen by $(*)_{0}$ , and then we can prove that $\bar{g}^{i,\varepsilon},{\mathfrak{b}}_{i,\varepsilon}$ exists as above. ∎
+345. Remark 1.10 .
+346. From 1.8 we can deduce bounds on ${\rm hrtg}({}^{Y}(\aleph_{\delta}))$ when $\delta<\aleph_{1}$ and more like the one on $\aleph^{\aleph_{0}}_{\omega}$ (better the bound on pp $(\aleph_{\omega}))$ .
+347. 2. No decreasing sequence of subalgebras
+348. In this section we concentrate on weaker axioms. We consider Theorem 1.2 under weaker assumptions than “ $[\lambda]^{\aleph_{0}}$ is well orderable”. We are also interested in replacing $\omega$ by $\partial$ in “no decreasing $\omega$ -sequence of $c\ell$ -closed sets”, but the reader may consider $\partial=\aleph_{0}$ only. Note that for the full version, Ax ${}^{4}_{\alpha}$ , i.e., $[\alpha]^{\partial}$ is well orderable, the case of $\partial=\aleph_{0}$ is implied by the $\partial>\aleph_{0}$ version and suffices for the results. But for other versions, the axioms for different $\partial$ ’s seem incomparable.
+349. Note that if we add many Cohens (not well ordering them) then Ax ${}^{4}_{\lambda}$ fails below even for $\partial=\aleph_{0}$ , whereas the other axioms are not affected. But forcing by $\aleph_{1}$ -complete forcing notions preserve Ax 4 .
+350. Hypothesis 2.1 .
+351. DC ∂ and let $\partial(*)=\partial+\aleph_{1}$ . Actually we use only DC in 2.5 (1) and DC ∂ in 2.5 (3) and the later claims. We fix a regular cardinal $\partial$ .
+352. Definition 2.2 .
+353. Below we should, e.g. write Ax ℓ,∂ instead of Ax ℓ and assume $\alpha>\mu>\kappa\geq\partial$ . If $\kappa=\partial$ we may omit it.
+354. 1) Ax ${}^{1}_{\alpha,\mu,\kappa}$ means that there is a weak closure operation on $\lambda$ of character $(\mu,\kappa)$ , see Definition 0.17 (1A), such that there is no $\subseteq$ -decreasing $\partial$ -sequence $\langle{\mathscr{U}}_{\varepsilon}:\varepsilon<\partial\rangle$ of subsets of $\alpha$ with $\varepsilon<\partial\Rightarrow c\ell({\mathscr{U}}_{\varepsilon+1})\nsupseteq{\mathscr{U}}_{\varepsilon}$ . We may here and below replace $\kappa$ by $<\kappa$ ; similarly for $\mu$ ; let $<|Y|^{+}$ means $|Y|$ .
+355. 2) Let Ax ${}^{0}_{\alpha,<\mu,\kappa}$ mean there is a function $c\ell:[\alpha]^{\leq\kappa}\rightarrow[\alpha]^{<\mu}$ such that $u\cup\{0\}\subseteq c\ell(u)$ and there is no $\subseteq$ -decreasing sequence $\langle{{\mathscr{U}}}_{\varepsilon}:\varepsilon<\partial\rangle$ of members of $[\alpha]^{\leq\kappa}$ such that $\varepsilon<\partial\Rightarrow c\ell({{\mathscr{U}}}_{\varepsilon+1})\nsupseteq{{\mathscr{U}}}_{\varepsilon}$ .
+356. 2A) Writing $Y$ instead of $\kappa$ means $c\ell:[\alpha]^{<{\rm hrtg}(Y)}\rightarrow[\alpha]^{<\mu}$ . Let $c\ell_{[\varepsilon]}:{{\mathscr{P}}}(\alpha)\rightarrow{{\mathscr{P}}}(\alpha)$ be $c\ell^{1}_{\varepsilon,<\text{reg}(\kappa^{+})}$ as defined in 0.17 (4) recalling reg $(\gamma)=\text{ Min}\{\chi:\chi$ a regular cardinal $\geq\gamma\}$ .
+357. 3) Ax ${}^{2}_{\alpha}$ means that there is ${{\mathscr{A}}}\subseteq[\alpha]^{\partial}$ which is well orderable and for every $u\in[\alpha]^{\partial}$ for some $v\in{{\mathscr{A}}},u\cap v$ has power $=\partial$ .
+358. 4) Ax ${}^{3}_{\alpha}$ means that cf $([\alpha]^{\leq\partial},\subseteq)$ is below some cardinal, i.e., some cofinal ${{\mathscr{A}}}\subseteq[\alpha]^{\partial}$ (under $\subseteq$ ) is well orderable.
+359. 5) Ax ${}^{4}_{\alpha}$ means that $[\alpha]^{\leq\partial}$ is well orderable.
+360. 6) Above omitting $\alpha$ (or writing $\infty$ ) means “for every $\alpha$ ”, omitting $\mu$ we mean “ $<{\rm hrtg}({{\mathscr{P}}}(\partial))$ ”.
+361. 7) Lastly, let Ax ${}_{\ell}=\text{ Ax}^{\ell}$ for $\ell=1,2,3$ .
+362. So easily (or we have shown in the proof of 1.2 ):
+363. Claim 2.3 .
+364. 1) Ax ${}^{4}_{\alpha}$ implies Ax ${}^{3}_{\alpha}$ , Ax ${}^{3}_{\alpha}$ implies Ax ${}^{2}_{\alpha}$ , Ax ${}^{2}_{\alpha}$ implies Ax ${}^{1}_{\alpha}$ and Ax ${}^{1}_{\alpha}$ implies Ax ${}^{0}_{\alpha}$ . Similarly for Ax ${}^{\ell}_{\alpha,<\mu,\kappa}$ .
+365. 2) In Definition 2.2 (2), the last demand, if $c\ell$ has monotonicity, then only $c\ell\restriction[\alpha]^{\leq\partial}$ is relevant, in fact, an equivalent demand is that if $\langle\beta_{\varepsilon}:\varepsilon<\partial\rangle\in{}^{\partial}\alpha$ then for some $\varepsilon,\beta_{\varepsilon}\in c\ell\{\beta_{\zeta}:\zeta\in(\varepsilon,\partial)\}$ .
+366. 3) If Ax ${}^{0}_{\alpha,<\mu_{1},<\theta}$ and $\theta\leq$ hrtg $(Y)$ and 2 2 2 Can do somewhat better; we can replace $[\alpha]^{<\mu_{1}}$ by $\{v\subseteq\alpha:{\rm otp}(v)\subseteq\mu_{1}\}$ $\mu_{2}=\sup\{{\rm hrtg}(\mu_{1}\times[\beta]^{\theta}):\beta<{\rm hrtg}(Y)\}$ then Ax ${}^{0}_{\alpha,<\mu_{2},<{\rm hrtg}(Y)}$ .
+367. Proof.
+368. 1) Clearly Ax ${}^{2}_{\alpha,<\mu,\kappa}\Rightarrow\text{ Ax}^{1}_{\alpha,<\mu,\kappa}$ holds similarly to the proof of 1.5 ; the other implications hold by inspection.
+369. 2) First assume that we have a $\subseteq$ -decreasing sequence $\langle{\mathscr{U}}_{\varepsilon}:\varepsilon<\partial\rangle$ such that $\varepsilon<\partial\Rightarrow c\ell({\mathscr{U}}_{\varepsilon+1})\nsupseteq{\mathscr{U}}_{\varepsilon}$ . Let $\beta_{\varepsilon}=\text{ min}({\mathscr{U}}_{\varepsilon}\backslash c\ell({\mathscr{U}}_{\varepsilon+1}))$ for $\varepsilon<\partial$ so clearly $\bar{\beta}=\langle\beta_{\varepsilon}:\varepsilon<\partial\rangle$ exists; so by monotonicity $c\ell(\{\beta_{\zeta}:\zeta\in[\varepsilon+1,\partial)\}\subseteq c\ell({\mathscr{U}}_{\varepsilon+1})$ hence $\beta_{\varepsilon}\notin c\ell(\{\beta_{\zeta}:\zeta\in[\varepsilon+1,\partial)\}$ .
+370. Second, assume that $\bar{\beta}=\langle\beta_{\varepsilon}:\varepsilon<\partial\rangle\in{}^{\partial}\alpha$ satisfies $\beta_{\varepsilon}\notin c\ell(\{\beta_{\zeta}:\zeta\in[\varepsilon+1,\partial)\}$ for $\varepsilon<\partial$ . Now letting ${\mathscr{U}}^{\prime}_{\varepsilon}=\{\beta_{\zeta}:\zeta<\partial$ satisfies $\varepsilon\leq\zeta\}$ for $\varepsilon<\partial$ clearly $\langle{\mathscr{U}}^{\prime}_{\varepsilon}:\varepsilon<\partial\rangle$ exists, is $\subseteq$ -decreasing and $\varepsilon<\partial\Rightarrow\beta_{\varepsilon}\notin c\ell({\mathscr{U}}^{\prime}_{\varepsilon+1})\wedge\beta_{\varepsilon}\in{\mathscr{U}}^{\prime}_{\varepsilon}$ . So we have shown the equivalence.
+371. 3) Let $c\ell(-)$ witness Ax ${}^{0}_{\alpha,<\mu_{1},<\theta}$ . We define the function $c\ell^{\prime}$ with domain $[\alpha]^{<{\rm hrtg}(Y)}$ by $c\ell^{\prime}(u)=\cup\{c\ell(v):v\subseteq u$ has cardinality $<\theta\}$ .
+372. Now
+373. $c\ell^{\prime}$ is a function from $[\alpha]^{<{\rm hrtg}(Y)}$ into $[\alpha]^{<mu_{2}}$ .
+374. For this it is enough to note:
+375. if $u\in[\alpha]^{<{\rm hrtg}(Y)}$ then $c\ell^{\prime}(u)$ has cardinality $<\mu_{2}:=\sup\{{\rm hrtg}(\mu_{1}\times[\beta]^{\theta}:\beta<{\rm hrtg}(Y)\}$ .
+376. [Why? Let $C_{u}=\{(v,\varepsilon):v\subseteq u$ has cardinality $<\theta$ and $\varepsilon<\text{ otp}(c\ell(v))$ which is $<\mu_{1}\}$ . Clearly $|c\ell^{\prime}(u)|<{\rm hrtg}(C_{u})$ and $|C_{u}|=|\mu_{1}\times[\text{otp}(u)]^{<\theta}|$ , so $(*)_{1}$ holds. Note that if $\alpha_{*}<\mu^{+}_{1}$ we can replace the demand $v\in[u]^{<\theta}\Rightarrow|c\ell(v)|<\mu_{1}$ by $v\in[u]^{<\theta}\Rightarrow\text{ otp}(c\ell(v))<\alpha_{*}$ .]
+377. If $\langle u_{\varepsilon}:\varepsilon<\partial\rangle$ is $\subseteq$ -decreasing where $u_{\varepsilon}\subseteq\alpha$ then $u_{\varepsilon}\subseteq c\ell^{\prime}(u_{\varepsilon+1})$ for some $\varepsilon<\partial$ .
+378. [Why? If not we can choose a sequence $\langle\beta_{\varepsilon}:\varepsilon<\partial\rangle$ by letting $\varepsilon<\partial\Rightarrow\beta_{\varepsilon}=\text{ min}(u_{\varepsilon}\backslash c\ell^{\prime}(u_{\varepsilon+1}))$ . Let $u^{\prime}_{\varepsilon}=\{\beta_{\zeta}:\zeta\in[\varepsilon,\partial)\}$ . As $\langle u^{\prime}_{\varepsilon}:{\varepsilon}<\partial\rangle$ is $\subseteq$ -decreasing by the choice of $c\ell(-)$ for some $\varepsilon,\beta_{\varepsilon}\in c\ell\{\beta_{\zeta}:\zeta\in({\varepsilon}+1,\partial)\}$ , but this set is $\subseteq c\ell^{\prime}(u_{\varepsilon+1})$ by the definition of $c\ell^{\prime}(-)$ , so we are done.] ∎
+379. Claim 2.4 .
+380. Assume $c\ell$ witness Ax ${}^{0}_{\alpha,<\mu,\kappa}$ so $\partial\leq\kappa<\mu$ and so $c\ell:[\alpha]^{\leq\kappa}\rightarrow[\alpha]^{<\mu}$ and recall $c\ell^{1}_{\varepsilon,\leq\kappa}:{\mathscr{P}}(\alpha)\rightarrow{{\mathscr{P}}}(\alpha)$ is from 2.2 (2A), 0.17 (4).
+381. 1) $c\ell^{1}_{1,\leq\kappa}$ is a weak closure operation, it has character $(\mu_{\kappa},\kappa)$ whenever $\partial\leq\kappa\leq\alpha$ and $\mu_{\kappa}=$ hrtg $(\mu\times{{\mathscr{P}}}(\kappa))$ , see Definition 0.17 .
+382. 2) $c\ell^{1}_{\text{\rm reg}(\kappa^{+}),\leq\kappa}$ is a closure operation and it has character $(<\mu^{\prime}_{\kappa},\kappa)$ when $\partial\leq\kappa\leq\alpha$ and $\mu^{\prime}_{\kappa}=$ hrtg $({{\mathscr{H}}}_{<\partial^{+}}(\mu\times\kappa))$ .
+383. Proof.
+384. 1) By its definition $c\ell^{1}_{1,\leq\kappa}$ is a weak closure operation.
+385. Assume $u\subseteq\alpha,|u|\leq\kappa$ ; non-empty for simplicity. Clearly $\mu\times[|u|]^{<\partial}$ has the same power as $\mu\times[u]^{<\partial}$ . Define 3 3 3 clearly we can replace $<\mu$ by $<\gamma$ for $\gamma\in(\mu,\mu^{+})$ the function $G$ with domain $\mu\times[u]^{<\partial}$ as follows: if $\alpha<\mu$ and $v\in[u]^{\leq\partial}$ then $G((\alpha,v))$ is the $\alpha$ -th member of $c\ell(v)$ if $\alpha<\text{ otp}(c\ell(v))$ and $G((\alpha,v))=\text{ min}(u)$ otherwise.
+386. So $G$ is a function from $\mu\times[u]^{\leq\partial}$ onto $c\ell^{1}_{1,\leq\kappa}(u)$ . This proves that $c\ell^{1}_{1,\leq\kappa}$ has character $(<\mu_{\kappa},\kappa)$ as $\mu_{\kappa}=$ hrtg $(\mu\times{{\mathscr{P}}}(\kappa))$ .
+387. 2) If $\langle u_{\varepsilon}:\varepsilon\leq\text{ reg}(\kappa^{+})\rangle$ is an increasing continuous sequence of sets then $[u_{\partial^{+}}]^{\leq\partial}=\cup\{[u_{\varepsilon}]^{\leq\partial}:\varepsilon<\text{ reg}(\kappa^{+})\}$ as $\text{\rm reg}(\kappa^{+})$ is regular (even of cofinality $>\partial$ suffice) by its definition, note reg $(\partial^{+})=\partial^{+}$ when AC ∂ holds when DC ∂ holds.
+388. Second, let $u\subseteq\alpha,|u|\leq\kappa$ and let $u_{\varepsilon}=c\ell^{1}_{\varepsilon,\kappa}(u)$ for $\varepsilon\leq\partial^{+}$ ; it is enough to show that $|u_{\partial^{+}}|<\mu^{\prime}_{\kappa}$ . The proof is similar to earlier one. ∎
+389. Definition/Claim 2.5 .
+390. Let $c\ell$ exemplify Ax ${}^{0}_{\lambda,<\mu,Y}$ and $Y$ be an uncountable set such that $\partial(*)\leq_{{\rm qu}}Y$ .
+391. 1) Let ${{\mathscr{F}}}_{{\mathfrak{y}}},{{\mathscr{F}}}_{{{\mathfrak{y}}},\alpha}$ be as in the proof of Theorem 1.2 for ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu)$ and ordinal $\alpha$ (they depend on $\lambda$ and $c\ell$ but note that $c\ell$ determines $\lambda$ ; so if we derive $c\ell$ by Ax ${}^{4}_{\lambda}$ then they depend indirectly on the well ordering of $[\lambda]^{\partial}$ ) so we may write ${\mathscr{F}}_{{\mathfrak{y}},\alpha}={{\mathscr{F}}}_{{\mathfrak{y}}}(\alpha,c\ell)$ , etc.
+392. That is, fully
+393. for ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu)$ and ordinal $\alpha$ let ${{\mathscr{F}}}_{{{\mathfrak{y}}},\alpha}$ be the set of $f$ such that:
+394. $f$ is a function from $Z^{{\mathfrak{y}}}$ to $\lambda$
+395. $\text{\rm rk}_{D[{\mathfrak{y}}]}(f)=\alpha$ recalling that this means rk ${}_{D^{{\mathfrak{y}}}_{1}+Z^{{\mathfrak{y}}}}(f\cup 0_{Y\backslash Z^{{\mathfrak{y}}}})=\alpha$ by Definition 0.9 (2)
+396. $D^{{\mathfrak{y}}}_{2}=D^{{\mathfrak{y}}}_{1}\cup\{Y\backslash A:A\in J[f,D^{{\mathfrak{y}}}_{1}]\}$ , see Definition 0.12
+397. $Z^{{\mathfrak{y}}}\in D^{{\mathfrak{y}}}_{2}$
+398. if $Z\in D^{{\mathfrak{y}}}_{2}$ and $Z\subseteq Z^{{\mathfrak{y}}}$ then $c\ell(\{f(y):y\in Z\})\supseteq\{f(y):y\in Z^{{\mathfrak{y}}}\}$
+399. $h^{{\mathfrak{y}}}$ is a function with domain $Z^{{\mathfrak{y}}}$ such that $y\in Z^{{\mathfrak{d}\/}}\Rightarrow h^{{\mathfrak{h}}}(y)=\text{ otp}(f(y)\cap\{c\ell(\{f(z):z\in Z^{{\mathfrak{y}}}\})$
+400. ${{\mathscr{F}}}_{{\mathfrak{y}}}=\cup\{{{\mathscr{F}}}_{{{\mathfrak{y}}},\alpha}:\alpha$ an ordinal $\}$ .
+401. 2) Notice that ${\mathscr{F}}_{{\mathfrak{y}},\alpha}$ is a singleton or the empty set. Let $\Xi_{{\mathfrak{y}}}=\Xi_{{\mathfrak{y}}}(c\ell)=\Xi_{{\mathfrak{y}}}(\lambda,c\ell)=\{\alpha:{{\mathscr{F}}}_{{\mathfrak{y}},\alpha}\neq\emptyset\}$ and $f_{{\mathfrak{y}},\alpha}$ is the function $f\in{{\mathscr{F}}}_{{{\mathfrak{y}}},\alpha}$ when $\alpha\in\Xi_{{\mathfrak{y}}}$ ; it is well defined.
+402. 3) If $D\in\text{ Fil}_{\partial(*)}(Y)$ , rk ${}_{D}(f)=\alpha$ and $f\in{}^{Y}\lambda$ then $\alpha\in\Xi_{D}(\lambda,c\ell)$ and $f\restriction Z^{{\mathfrak{y}}}=f_{{{\mathfrak{y}}},\alpha}$ for some ${\mathfrak{y}}\in\text{ Fil}^{4}_{\aleph_{1}}(Y)$ ; moreover, $(D^{{\mathfrak{y}}}_{1},D^{{\mathfrak{y}}}_{2})=(D,{\rm dual}(J(J[f,D]))$ where $\Xi_{D}(\lambda,c\ell):=\cup\{\Xi_{{\mathfrak{y}}}:{{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(Y)$ and $D^{{\mathfrak{y}}}_{1}=D\}$ .
+403. 4) If $D\in\text{ Fil}_{\partial(*)}(Y),f\in{}^{Y}\lambda,Z\in D^{+}$ and rk ${}_{D+Z}(f)\geq\alpha$ then for some $g\in\prod\limits_{y\in Y}(f(y)+1)\subseteq{}^{Y}(\lambda+1)$ we have $\text{rk}_{D}(g)=\alpha$ hence $\alpha\in\Xi_{D}(\lambda,c\ell)$ .
+404. 5) So we should write ${{\mathscr{F}}}_{{\mathfrak{y}}}[c\ell],\Xi_{{\mathfrak{y}}}[\lambda,c\ell],f_{{{\mathfrak{y}}},\alpha}[c\ell]$ .
+405. Proof.
+406. As in the proof of 1.2 recalling “ $c\ell$ exemplifies Ax ${}^{0}_{\lambda,<\mu,{\rm hrtg}(Y)}$ ” holds, this replaces the use of $F_{*}$ there; and see the proof of 2.11 below in part (3), for this we need:
+407. if $D\in{\rm Fil}^{1}_{\partial}(Y)$ and $f\in{}^{\kappa}\partial$ , then for some $Z\in D$ we have:
+408. if $Y\subseteq Z$ belongs to $D$ then $c\ell({\rm Rang}(f{\restriction}Y)=c\ell({\rm Rang}(f{\restriction}Z))$ .
+409. [Why $\boxplus$ holds? By Definition 2.2 (2) using the axiom DC ∂ .] ∎
+410. Claim 2.6 .
+411. We have $\xi_{2}$ is an ordinal and Ax ${}^{0}_{\xi_{2},<\mu_{2},Y}$ holds when ,(note that $\mu_{2}$ is not much larger than $\mu_{1}$ ):
+412. Ax ${}^{0}_{\xi_{1},<\mu_{1},Y}$ so $\partial<{\rm hrtg}(Y)$
+413. $c\ell$ witnesses clause (a)
+414. $D\in{\text{\rm Fil\/}}_{\partial(*)}(Y)$
+415. $\xi_{2}=\{\alpha:f_{{{\mathfrak{y}}},\alpha}[c\ell]$ is well defined for some ${{\mathfrak{y}}}\in{\text{\rm Fil\/}}^{4}_{\partial(*)}(Y,\mu_{1})$ which satisfies $D^{{\mathfrak{y}}}_{1}=D$ and necessarily Rang $(f_{{{\mathfrak{y}}},\alpha}[c\ell])\subseteq\xi_{1}\}$
+416. $\mu_{2}$ is defined as $\mu_{2,3}$ where:
+417. let $\mu_{2,0}=$ hrtg $(Y)$
+418. $\mu_{2,1}=\sup_{\beta<\mu_{2,0}}{\rm hrtg}(\beta\times\text{\rm Fil}^{4}_{\partial(*)}(Y,\mu_{1}))$
+419. $\mu_{2,2}=\sup_{\alpha<\mu_{2,1}}{\rm hrtg}(\mu_{1}\times[\alpha]^{\leq\partial})$
+420. $\mu_{2,3}=\sup\{{\rm hrtg}({}^{Y}\beta\times{\rm Fil}_{\partial(*)}(Y)):\beta<\mu_{2,2}\}$ (this is an overkill).
+421. Proof.
+422. $\xi_{2}$ is an ordinal.
+423. [Why? To prove that $\xi_{2}$ is an ordinal we have to assume $\alpha<\beta\in\xi_{2}$ and prove $\alpha\in\xi_{2}$ . As $\beta\in\xi_{2}$ clearly $\beta\in\Xi_{{\mathfrak{y}}}[c\ell]$ for some ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1})$ for which $D^{{\mathfrak{y}}}_{1}=D$ so there is $f\in{}^{Y}(\xi_{1})$ such that $f{\restriction}Z^{{\mathfrak{y}}}\in{{\mathscr{F}}}_{{{\mathfrak{y}}},\beta}$ . So rk ${}_{D+Z[{\mathfrak{y}}]}(f)=\beta$ hence by 0.9 there is $g\in{}^{Y}\lambda$ such that $g\leq f$ , i.e., $(\forall y\in Y)(g(y)\leq f(y))$ and rk ${}_{D+Z[{\mathfrak{y}}]}(g)=\alpha$ . By 2.5 (4) there is ${{\mathfrak{z}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1})$ such that $D^{{\mathfrak{z}}}_{1}=D+Z[{\mathfrak{y}}]$ and $g{\restriction}Z^{{\mathfrak{z}}}\in{{\mathscr{F}}}_{{\mathfrak{z}},\alpha}$ so we are done proving $\xi_{2}$ is an ordinal.]
+424. We define the function $c\ell^{\prime}$ with domain $[\xi_{2}]^{<{\rm hrtg}(Y)}$ as follows:
+425. $c\ell^{\prime}(u)=\{0\}\cup\{\alpha$ : there is ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1})$ such that $f_{{{\mathfrak{y}}},\alpha}[c\ell]$ is well defined 4 4 4 We could have used $\{t\in Y:f_{\eta,\alpha}[c\ell](t)\in c\ell(\mathbb{v}(u))\}\neq\emptyset$ mod $D^{{\mathfrak{y}}}_{2}$ ; also we could have added $u$ to $c\ell^{\prime}(u)$ but not necessarily by $\boxplus_{2}$ . and Rang $(f_{{{\mathfrak{y}}},\alpha}[c\ell])\subseteq c\ell(\mathbb{v}[u])\}$ .
+426. where
+427. $\mathbb{v}[u]:=\cup\{c\ell(v):v\subseteq\xi_{1}$ is of cardinality $\leq\partial$ and is $\subseteq\mathbb{w}(v)\}$ .
+428. where
+429. for $v\subseteq\xi_{1}$ we let $\mathbb{w}(v)=\cup\{\text{Rang}(f_{{{\mathfrak{z}}},\beta}[c\ell]):{{\mathfrak{z}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1})$ and $\beta\in u$ and $f_{{\mathfrak{z}},\beta}[c\ell]$ is well defined $\}$ .
+430. Note that
+431. $c\ell^{\prime}(u)=\{0\}\cup\{\text{\rm rk}_{D}(f):D\in\text{\rm Fil}_{\partial(*)}(Y),Z\in D^{+}$ and $f\in{}^{Y}\mathbb{v}(u)\}$ .
+432. Note that (by 2.5 (1)):
+433. for each $u\subseteq\xi_{1}$ and ${{\mathfrak{x}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1})$ the set $\{\alpha<\xi_{2}:f_{{{\mathfrak{x}}},\alpha}[c\ell]$ is a well defined function into $u\}$ has cardinality $<{\rm wlor}(T_{D^{{\mathfrak{y}}}_{2}}(u))$ , that is, $\langle f_{{{\mathfrak{x}}},\alpha}[c\ell]:\alpha\in\Xi_{{\mathfrak{x}}}\cap\xi_{2}\rangle$ is a sequence of functions from $Z^{{\mathfrak{x}}}$ to $u\subseteq\xi_{1}$ , any two are equal only on a set $=\emptyset$ mod $D^{{\mathfrak{x}}}_{2}$ (with choice it has cardinality $\leq{}^{|Y|}|u|$ )), call this bound $\mu^{\prime}_{|u,{\mathfrak{x}}|}$ .
+434. Note
+435. if $u_{1}\subseteq u_{2}\subseteq\xi_{2}$ then
+436. $\mathbb{w}(u_{1})\subseteq\mathbb{w}(u_{2})$ and $\mathbb{v}(u_{1})\subseteq\mathbb{v}(u_{2})\subseteq\xi_{1}$
+437. $c\ell^{\prime}(u_{1})\subseteq c\ell^{\prime}(u_{2})$
+438. $u\subseteq{\mathbb{v}}(u)$ and ${\mathbb{w}}[u]\subseteq{\mathbb{v}}[u]$
+439. $u_{1}\subseteq c\ell^{\prime}(u_{1})$ .
+440. [Why? E.g. for clause $(\delta)$ ; assume $\alpha\in u$ and let $f$ be a unique function from $Y$ into $\{\alpha\}$ . Hence for some ${\mathfrak{y}}\in{\rm Fil}^{4}_{\partial(*)}(Y,\mu_{1})$ we have $f_{{\mathfrak{y}},\alpha}$ is well defined. Now ${\rm Rang}(f_{{\mathfrak{y}},\alpha})\subseteq{\mathbb{w}}(u)$ by the choice of ${\mathbb{w}}(u)$ in $\oplus_{4}$ and so ${\rm Rang}(f_{{\mathfrak{y}},\alpha})\subseteq{\mathbb{v}}(u)$ by clause $(\gamma)$ of $\boxplus_{2}$ hence ${\rm Rang}(f_{{\mathfrak{y}},\alpha})\subseteq c\ell({\mathbb{v}},u)$ by the assumption on $c\ell$ , see by 2.6 (a),(b) and 2.2 (2). So we have $f_{{\mathfrak{y}},\beta}$ well defined and ${\rm Rang}(f_{{\mathfrak{y}},\alpha})\subseteq c\ell({\mathbb{v}}(u))$ so by the definition of $c\ell^{\prime}(u)$ in $\oplus_{2}$ we have $\alpha\in c\ell^{\prime}(u)$ so we are done.]
+441. if $u\subseteq\xi_{2},|u|<$ hrtg $(Y)$ then $\mathbb{w}(u)=\{f_{{{\mathfrak{y}}},\alpha}(z):\alpha\in u,{{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1}),f_{{\mathfrak{y}},\alpha}$ is well defined and $z\in Z^{{\mathfrak{y}}}\}$ is a subset of $\xi_{1}$ of cardinality $<$ hrtg $(|u|\times\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1}))\leq\sup\{{\rm hrtg}(\beta)\times\text{ Fil}^{4}_{\partial(*)}(Y,\mu_{1})):\beta<{\rm hrtg}(Y)\}$ which was named $\mu_{2,1}$ in 2.6 $(e)(\beta)$
+442. if $u\subseteq\xi_{1}$ and $|u|<\mu_{2,1}$ then $\cup\{c\ell(v):v\in[u]^{\leq\partial}\}$ is a subset of $\mu_{1}$ of cardinality $<{\rm hrtg}(\mu_{1}\times[u]^{\leq\partial})\leq\sup_{\alpha<\mu_{2,1}}{\rm hrtg}(\mu_{1}\times[\alpha]^{\leq\partial})$ which we call $\mu_{2,2}$ in 2.6 $(e)(\gamma)$
+443. if $u\subseteq\xi_{2}$ and $|u|<{\rm hrtg}(Y)$ then $\mathbb{v}(u)$ has cardinality $<\mu_{2,2}$ .
+444. [Why? By $\oplus_{3}$ and $\boxtimes_{3}$ and $\boxtimes_{4}$ .]
+445. if $u\subseteq\xi_{2}$ and $|u|<{\rm hrtg}(Y)$ then $c\ell^{\prime}(u)\subseteq\xi_{2}$ and has cardinality $<\mu_{2,3}$ is defined in 2.6 $(e)(\delta)$ which we call $\mu_{2}$ .
+446. [Why? Without loss of generality $\mathbb{v}(u)\neq\emptyset$ . By $\oplus_{5}$ we have $|c\ell^{\prime}(u)|<{\rm hrtg}({}^{Y}\mathbb{v}(u))\times{\rm Fil}_{\partial(*)}(Y))$ and by $\boxplus_{5}$ the latter is $\leq\sup\{{\rm hrtg}({}^{Y}\beta\times\text{ Fil}_{\partial(*)}(Y)):\beta<\mu_{2,2}\}=\mu_{2,3}$ recalling clause $(e)(\delta)$ of the claim, so we are done.]
+447. $c\ell^{\prime}$ is a very weak closure operation on $\lambda$ and has character $(<\mu_{2},{\rm hrtg}(Y))$ .
+448. [Why? In Definition 0.17 (1), clause (a) holds by the Definition of $c\ell^{\prime}$ , clause (b) holds by $\boxplus_{6}$ and as for clause (c), $0\in c\ell^{\prime}(u)$ by the definition of $c\ell^{\prime}$ and $u\subseteq c\ell^{\prime}(u)$ by clause $(\delta)$ of $\boxtimes_{2}$ .]
+449. Now it is enough to prove
+450. $c\ell^{\prime}$ witnesses Ax ${}^{0}_{\xi_{2},<\mu_{2},Y}$ .
+451. Recalling $\boxtimes_{7}$ , toward contradiction assume $\bar{{\mathscr{U}}}=\langle{{\mathscr{U}}}_{\varepsilon}:\varepsilon<\partial\rangle$ is $\subseteq$ -decreasing, ${{\mathscr{U}}}_{\varepsilon}\in[\xi_{1}]^{<{\rm hrtg}(Y)}$ and $\varepsilon<\partial\Rightarrow{{\mathscr{U}}}_{\varepsilon}\nsubseteq c\ell({{\mathscr{U}}}_{{\varepsilon}+1})$ . We define $\bar{\gamma}=\langle\gamma_{\varepsilon}:\varepsilon<\partial\rangle$ by
+452. As AC ∂ follows from DC ∂ , we can choose $\langle{{\mathfrak{y}}}_{\varepsilon}:\varepsilon<\partial\rangle$ such that $f_{{{\mathfrak{y}}}_{\varepsilon},\gamma_{\varepsilon}}[c\ell]$ is well defined for $\varepsilon<\partial$ .
+453. Let for $\varepsilon<\partial$
+454. So
+455. $u_{\varepsilon}\in[\xi_{1}]^{\leq\partial}\subseteq[\xi_{1}]^{<{\rm hrtg}(Y)}$ .
+456. [Why? By clause (a) of the assumption of 2.6 .]
+457. $u_{\varepsilon}$ is $\subseteq$ -decreasing with $\varepsilon$ .
+458. [Why? By the definition.]
+459. $\gamma_{\varepsilon}\in u_{\varepsilon}\backslash c\ell(u_{\varepsilon+1})$ for $\varepsilon<\partial$ .
+460. [Why? $\gamma_{\varepsilon}\in u_{\varepsilon}$ by the definition of $u_{\varepsilon}$ .]
+461. Now if $\zeta\in[{\varepsilon},\gamma)$ then $f_{{\mathfrak{y}}_{\zeta},\gamma_{\zeta}}[c\ell]$ is well defined and $\gamma_{\zeta}\in{\mathscr{U}}_{\zeta}\backslash c\ell({\mathscr{U}}_{\zeta+1})$ (see the choice of $\gamma_{\varepsilon}$ ) but $\langle{\mathscr{U}}_{\xi}:\xi<\partial\rangle$ is $\subseteq$ -decreasing hence $\gamma_{\zeta}\in{\mathscr{U}}_{\zeta}$ , by the definition of ${\mathbb{w}}[u_{\varepsilon}],{\rm Rang}(f_{{\mathfrak{y}}_{\zeta},\gamma_{\zeta}})\in{\mathbb{w}}({\mathscr{U}}_{\varepsilon})$ , hence ${\rm Rang}(f_{{\mathfrak{y}}_{\zeta},\gamma_{\zeta}})\in{\mathbb{v}}({\mathscr{U}}_{\varepsilon})\subseteq c\ell({\mathbb{v}}({\mathscr{U}}_{\varepsilon}))$ . As this holds for every $\zeta\in[{\varepsilon},\gamma)$ we can deduce $u_{v}arp=\{\gamma_{\zeta}:\zeta\in[{\varepsilon},\partial)\}\subseteq c\ell^{\prime}({\mathbb{v}}({\mathscr{U}}_{\varepsilon}))$ .
+462. Lastly, $\gamma_{\varepsilon}\notin\mathbb{v}({{\mathscr{U}}}_{\varepsilon+1})$ by the choice of $\beta_{\varepsilon}$ . So $\langle u_{\varepsilon}:\varepsilon<\partial\rangle$ contradict the assumption on $(\xi_{1},c\ell)$ .
+463. From the above the conclusion should be clear. ∎
+464. Claim 2.7 .
+465. Assume $\kappa<\kappa={\text{\rm cf\/}}(\lambda)<\lambda$ hence $\kappa$ is regular $\geq\partial$ of course, and $D$ is the club filter on $\kappa$ and $\bar{\lambda}=\langle\lambda_{i}:i<\kappa\rangle$ is increasing continuous with limit $\lambda$ .
+466. Then $\lambda^{+}\leq\{\text{\rm rk}_{D_{\kappa}}(f):f\in\prod\limits_{i<\kappa^{+}}\lambda^{+}_{i}\}$ .
+467. Proof.
+468. For each $\alpha<\lambda^{+}$ there is a one to one 5 5 5 but, of course, possibly there is no such sequence $\langle f_{\alpha}:\alpha<\lambda^{+}\rangle$ function $g$ from $\alpha$ into $|\alpha|\leq\lambda$ and we let $f\in\prod\limits_{i<\kappa}\lambda_{i}$ be
+469. Let
+470. Now
+471. ${\mathscr{F}}_{\alpha}\neq\emptyset$ for $\alpha<\lambda^{+}$
+472. $\langle{{\mathscr{F}}}_{\alpha}:\alpha<\lambda^{+}\rangle$ exists as it is well defined
+473. [Why? For clause $(\alpha)$ let $g:\alpha\rightarrow\lambda$ be one to one and so the $f$ defined above belongs to ${\mathscr{F}}_{\alpha}$ . For clause $(\beta)$ see the definition of ${\mathscr{F}}_{\alpha}$ (for $\alpha<\lambda^{+}$ ).]
+474. if $f\in{{\mathscr{F}}}_{\beta},\alpha<\beta<\lambda^{+}$ then for some $f^{\prime}\in{\mathscr{F}}_{\alpha}$ we have $f^{\prime}<_{J^{\text{bd}}_{\kappa}}f$
+475. $\langle\min\{\text{rk}_{D}(f):f\in{{\mathscr{F}}}_{\alpha}\}:\alpha<\lambda^{+}\rangle$ is strictly increasing hence $\min\{{\rm rk}_{D}(f):f\in{\mathscr{F}}_{\alpha}\}\geq\alpha$ .
+476. [Why? For clause $(\alpha)$ , let $g$ witness “ $f\in{\mathscr{F}}_{\beta}$ ” and define the function $f^{\prime}\in\prod\limits_{i<\kappa}\lambda^{+}_{i}$ by $f^{\prime}(i)=\text{ otp}\{\gamma<\alpha:g(\gamma)<\lambda_{i}\}$ . So $g{\restriction}\alpha$ witness $f^{\prime}\in{\mathscr{F}}_{\alpha}$ , and letting $i(*)=\text{ min}\{i:g(\alpha)<\lambda_{i}\}$ we have $i\in[i(*),\kappa)\Rightarrow f^{\prime}(i)<f(i)$ hence $f^{\prime}<_{J^{\text{bd}}_{\kappa}}f$ as promised. For clause $(\beta)$ it follows.]
+477. Note that
+478. if $f\in{{\mathscr{F}}}_{\alpha}$ then, for part (2), for some ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(\lambda,c\ell)$ and $\beta\geq\alpha$ we have $f{\restriction}Z[{\mathfrak{y}}]\in{\mathscr{F}}_{{\mathfrak{y}},\beta}$ .
+479. [Why? By $(*)_{1}+(*)_{2}$ .]
+480. So we have proved 2.7 . ∎
+481. Conclusion 2.8 .
+482. 1) Assume
+483. Ax ${}^{0}_{\lambda,<\mu,\kappa}$
+484. $\lambda>\text{\rm cf}(\lambda)=\kappa$ (not really needed in part (1)).
+485. Then for some ${{\mathscr{F}}}_{*}\subseteq{}^{\kappa}\lambda=:\{f:f$ a partial function from $\kappa$ to $\lambda\}$ we have
+486. every $f\in{}^{\kappa}\lambda$ is a countable union of members of ${{\mathscr{F}}}_{*}$
+487. ${{\mathscr{F}}}_{*}$ is the union of $|\text{\rm Fil}^{4}_{\partial(*)}(\kappa,<\mu)|$ well ordered sets: $\{{{\mathscr{F}}}^{*}_{{\mathfrak{y}}}:{{\mathfrak{y}}}\in\text{\rm Fil}^{4}_{\partial(*)}(\kappa,\mu)\}$
+488. moreover there is a function giving for each ${\mathfrak{y}}\in\text{\rm Fil}^{4}_{\partial(*)}(\kappa)$ a well ordering of ${{\mathscr{F}}}^{*}_{{\mathfrak{y}}}$ .
+489. 2) Assume in addition that hrtg $(\text{\rm Fil}^{4}_{\partial(*)}(\kappa,<\mu))<\lambda,{\rm cf}(\lambda^{+})$ and hrtg $({}^{\kappa}\mu)<\lambda$ then for some ${{\mathfrak{y}}}\in\text{\rm Fil}^{4}_{\partial(*)}(\kappa)$ we have $|{\mathscr{F}}^{*}_{{\mathfrak{y}}}|>\lambda$ .
+490. 3) If in part (2) we omit the assumption on ${\rm cf}(\lambda^{+})$ still $\lambda^{+}=\sup\{{\rm otp}(\Xi_{{\mathfrak{y}}}\cap\lambda^{+}):{\mathfrak{y}}\in{\rm Fil}^{4}_{\partial()*}(\kappa,\mu)\}$ .
+491. Proof.
+492. 1) By the proof of 1.2 .
+493. 2) Assume that this fails; so for every ${\mathfrak{y}}\in{\rm Fil}^{4}_{\partial(*)}(\kappa,<\mu)$ , the set $S_{{\mathfrak{y}}}=\Xi_{{\mathfrak{y}}}\cap\lambda^{+}$ has order type $<\lambda^{+}$ . But we are assuming ${\rm cf}(\lambda^{+})\geq{\rm hrtg}({\rm Fil}^{4}_{\partial()*}(\kappa,\mu)$ , so there is $\gamma<\lambda^{+}$ such that $\gamma>{\rm otp}(S_{{\mathfrak{y}}})$ for every relevant ${\mathfrak{y}}$ , without loss of generality $\gamma>\lambda$ and let $g$ be a one-to-one function from $\gamma$ onto $\lambda$ .
+494. We choose $f\in{}^{\kappa}\lambda$ by
+495. Now $f(i)$ is well defined as the minimum is taken over a non-empty set of ordinals, this holds as we substruct from $\lambda$ a set which has cardinality $\leq\mu_{i}$ which is $<\lambda$ . But $f$ contradicts part (1). Note that in fact $f\in\prod\limits_{i}\mu^{+}_{i}$ .
+496. 3) Same proof as in part (2). ∎
+497. Conclusion 2.9 .
+498. Assume Ax ${}^{0}_{\lambda,<\mu,\kappa}$ so $\lambda>\mu$ .
+499. $\lambda^{+}$ is not measurable (even in cases it is regular 6 6 6 the regular holds many times by 2.13 ) when
+500. $(a)\quad\lambda>\text{\rm cf}(\lambda)=\kappa>\aleph_{0}$
+501. $(b)\quad\lambda>{\rm hrtg}((\text{\rm Fil}^{4}_{\partial(*)}(\kappa,\mu))$ .
+502. Proof.
+503. Naturally we fix a witness $c\ell$ for Ax ${}^{0}_{\lambda,<\mu,\kappa}$ . Let ${{\mathscr{F}}}_{{\mathfrak{y}}},\Xi_{{\mathfrak{y}}},f_{{{\mathfrak{y}}},\alpha},{{\mathscr{F}}}^{\lambda}_{{{\mathfrak{y}}},\alpha}$ be defined as in 2.5 so by claims 2.5 , 2.7 we have $\cup\{\Xi_{{\mathfrak{y}}}:{{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(\kappa)\}\supseteq\lambda^{+}$ ; moreover, $\alpha\in\lambda^{+}\cap\Xi_{{\mathfrak{y}}}\Rightarrow f_{\eta,\alpha}\in{}^{\kappa}\lambda$ .
+504. Let ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(\kappa,\mu)$ be such that $|{{\mathscr{F}}}_{{\mathfrak{y}}}|>\lambda$ , we can find such ${\mathfrak{y}}$ by 2.8 , as without loss of generality we can assume $\lambda^{+}$ is regular (or even measurable, toward contradiction). Let $Z=Z[{{\mathfrak{y}}}]$ . So $\Xi_{{\mathfrak{y}}}$ is a set of ordinals of cardinality $>\lambda$ . For $\zeta<\text{ otp}(\Xi_{{\mathfrak{y}}})$ let $\alpha_{\zeta}$ be the $\zeta$ -th member of $\Xi_{{\mathfrak{y}}}$ , so $f_{{{\mathfrak{y}}},\alpha_{\zeta}}$ is well defined. Toward contradiction let $D$ be a (non-principal) ultrafilter on $\lambda^{+}$ which is $\lambda^{+}$ -complete. For $i\in Z$ let $\gamma_{i}<\lambda$ be the unique ordinal $\gamma$ such that $\{\zeta<\lambda^{+}:f_{{{\mathfrak{y}}},\alpha_{\zeta}}(i)=\gamma\}\in D$ . As $|Z|\leq\kappa<\lambda^{+}$ and $D$ is $\kappa^{+}$ -complete clearly $\{\zeta:\bigwedge\limits_{i\in Z}f_{{{\mathfrak{y}}},\alpha_{\zeta}}(i)=\gamma_{i}\}\in D$ , so as $D$ is a non-principal ultrafilter, for some $\zeta_{1}<\zeta_{2},f_{{{\mathfrak{y}}},\alpha_{\zeta_{1}}}=f_{{{\mathfrak{y}}},\alpha_{\zeta_{2}}}$ , contradiction. So there is no such $D$ . ∎
+505. Remark 2.10 .
+506. Similarly if $D$ is $\kappa^{+}$ -complete and weakly $\lambda^{+}$ -saturated and Ax ${}^{0}_{\lambda^{+},<\mu}$ , see [ She16 ] .
+507. Claim 2.11 .
+508. If Ax ${}^{0}_{\lambda,<\mu,\kappa}$ , then we can find $\bar{C}$ such that:
+509. $\bar{C}=\langle C_{\delta}:\delta\in S\rangle$
+510. $S=\{\delta<\lambda:\delta$ is a limit ordinal of cofinality $\geq\partial(*)\}$
+511. $C_{\delta}$ is an unbounded subset of $\delta$ , even a club
+512. if $\delta\in S$ , cf $(\delta)\leq\kappa$ then $|C_{\delta}|<\mu$
+513. if $\delta\in S$ , cf $(\delta)>\kappa$ then $|C_{\delta}|<{\rm hrtg}(\mu\times[\text{\rm cf}(\delta)]^{\kappa})$ .
+514. Remark 2.12 .
+515. 1) Recall that if we have Ax ${}^{4}_{\lambda}$ (see 2.2 (5)) then trivially there is $\langle C_{\delta}:\delta<\lambda$ , cf $(\delta)\leq\partial\rangle,C_{\delta}$ a club of $\delta$ of order type cf $(\delta)$ as if $<_{*}$ well order $[\lambda]^{\leq\partial}$ we let $C_{\delta}:=$ be the $<_{*}$ -minimal $C$ which is a closed unbounded subset of $\delta$ of order type cf $(\delta)$ .
+516. 2) Ax ${}^{0}_{\lambda,<\xi,\kappa}$ suffices if $\kappa<\xi<\lambda$ .
+517. Proof.
+518. The “even a club” is not serious as we can replace $C_{\delta}$ by its closure in $\delta$ .
+519. Let $c\ell$ witness Ax ${}^{0}_{\lambda,<\mu,\kappa}$ . For each $\delta\in S$ with cf $(\delta)\in[\partial(*),\kappa]$ we let
+520. Now $\bar{C}^{\prime}=\langle C_{\delta}:\delta\in S$ and cf $(\delta)\in[\partial(*),\kappa]\rangle$ is well defined and exist. Clearly $C_{\delta}$ is a subset of $\delta$ .
+521. For any club $C$ of $\delta$ of order type cf $(\delta)\in[\partial(*),\kappa]$ clearly $\delta\cap c\ell(C)\subseteq c\ell(C)$ which has cardinality $<\mu$ .
+522. The main point is to show that $C_{\delta}$ is unbounded in $\delta$ , otherwise we can choose by induction on $\varepsilon<\partial$ , a club $C_{\delta,\varepsilon}$ of $\delta$ of order type cf $(\delta)$ , decreasing with $\varepsilon$ such that $C_{\delta,\varepsilon}\nsubseteq c\ell(C_{\delta,\varepsilon+1})$ , we use DC ∂ . But this contradicts the choice of $c\ell$ recalling Definition 2.2 (1).
+523. If $\delta<\lambda$ and cf $(\delta)>\kappa$ we let
+524. A problem is a bound of $|C^{*}_{\delta}|$ . Clearly for $C$ a club of $\delta$ of order type cf $(\delta)$ the order-type of the set $\cup\{\delta\cap c\ell(v):v\subseteq C$ has cardinality $\leq\partial\}$ is $<{\rm hrtg}(\mu\times[\text{cf}(\delta)]^{\kappa})$ . As for “ $C^{*}_{\delta}$ is a club” it is proved as above. ∎
+525. The following lemma gives the existence of a class of regular successor cardinals.
+526. Lemma 2.13 .
+527. 1) Assume
+528. $\delta$ is a limit ordinal $<\lambda_{*}$ with cf $(\delta)=\partial$
+529. $\lambda^{*}_{i}$ is a cardinal for $i<\delta$ increasing with $i$
+530. $\lambda_{*}=\Sigma\{\lambda^{*}_{i}:i<\delta\}$
+531. $\lambda^{*}_{i+1}\geq{\rm hrtg}(\mu\times{}^{\kappa}(\lambda^{*}_{i}))$ for $i<\delta$ and $(\alpha)\vee(\beta)$ hold where:
+532. Ax ${}^{4}_{\lambda}$ or
+533. $\lambda^{*}_{i+1}\geq{\rm hrtg}({\text{\rm Fil\/}}^{4}_{\partial(*)}(\lambda^{*}_{i},\mu))$ and hrtg $([\lambda^{*}_{i}]^{\leq\kappa})\leq\lambda^{*}_{i+1}$
+534. Ax ${}^{0}_{\lambda,<\mu,\kappa}$ and $\mu<\lambda^{*}_{0}$
+535. $\lambda=\lambda^{+}_{*}$
+536. Then $\lambda$ is a regular cardinal.
+537. 2) Assume Ax ${}^{4}_{\lambda},\lambda=\lambda^{+}_{*},\lambda_{*}$ singular and $\chi<\lambda_{*}\Rightarrow{\rm hrtg}({}^{\partial}\chi)\leq\lambda_{*}$ then $\lambda$ is regular.
+538. Remark 2.14 .
+539. This says that the successor of many strong limit singulars is regular.
+540. Question 2.15 .
+541. 1) Is hrtg $({{\mathscr{P}}}({{\mathscr{P}}}(\lambda^{*}_{i})))\geq$ hrtg $(\text{Fil}^{4}_{\partial(*)}(\lambda^{*}_{i}))$ ?
+542. 2) Is $|c\ell(f\restriction B)|\leq$ hrtg $([B]^{<\aleph_{0}})$ for the natural $c\ell$ and $f,B$ as in the proof of 2.13 ?
+543. Proof.
+544. 1) We can replace $\delta$ by cf $(\delta)$ so without loss of generality $\delta$ is a regular cardinal so $\delta=\partial$ .
+545. So
+546. fix $c\ell:[\lambda]^{\leq\kappa}\rightarrow{{\mathscr{P}}}(\lambda)$ a witness to Ax ${}^{0}_{\lambda,<\mu,\kappa}$
+547. let $\langle C_{\xi}[c\ell]:\xi<\lambda$ , cf $(\xi)\geq\partial\rangle$ be as in the proof of 2.11 , so $\xi<\lambda\wedge\partial\leq\text{ cf}(\xi)<\lambda\Rightarrow|C_{\xi}[c\ell]|<\lambda$ .
+548. [Why the last inequality? If $\delta<\lambda^{+}$ , then there is $i$ such that $\lambda^{*}_{i}>\mu+{\rm cf}(\partial)$ hence ${\rm otp}(C_{\delta})<{\rm hrtg}(\mu\times[{\rm cf}(\delta)]^{\kappa})\leq{\rm hrtg}([\lambda^{*}_{i}]^{\kappa})<\lambda^{*}_{i+1}$ .]
+549. First, we shall use just $\lambda>\lambda_{*}\wedge(\forall\delta<\lambda)(\text{\rm cf}(\delta)<\lambda_{*})$ , a weakening of the assumption that $\lambda=\lambda^{+}_{*}$ .
+550. Now
+551. for every $i<\delta$ and $A\subseteq\lambda$ of cardinality $\leq\lambda^{*}_{i}$ , we can find $B\subseteq\lambda$ of cardinality $\leq\lambda_{*}$ satisfying $(\forall\alpha\in A)$ [ $\alpha$ is limit $\wedge\text{ cf}(\alpha)\leq\lambda^{*}_{i}\Rightarrow\alpha=\sup(\alpha\cap B)]$ .
+552. The proof of this will take some time. By 2.11 (and 0.16 ) the only problem is for $Y:=\{\alpha:\alpha\in A,\alpha>\sup(A\cap\alpha),\alpha$ a limit ordinal of cofinality $<\partial+\aleph_{1}\}$ ; so $|Y|\leq\lambda^{*}_{i}$ . Note: if we assume Ax ${}^{4}_{\lambda}$ this would be immediate.
+553. We define $D$ as the family of sets $A\subseteq Y$ such that:
+554. for some set $C\subseteq\lambda$ of $\leq\partial$ ordinals, the set $B_{C}=:\cup\{\text{Rang}(f_{{{\mathfrak{x}}},\zeta}):{{\mathfrak{x}}}\in\text{Fil}^{4}_{\partial(*)}(\lambda^{*}_{i},\mu)$ and $\zeta\in C$ or for some $\xi\in C$ , we have $\lambda^{*}_{i}\geq\text{ cf}(\xi)>\partial$ and $\zeta\in C_{\xi}[c\ell]\}$ satisfies $\alpha\in Y\backslash A\Rightarrow\alpha=\sup(\alpha\cap B_{C})$ .
+555. Clearly
+556. $(a)\quad Y\in D$
+557. $(b)\quad D$ is upward closed
+558. $(c)\quad D$ is closed under intersection of $\leq\partial$ hence of $<\partial(*)$ sets.
+559. [Why? For clause (a) use $C=\emptyset$ , for clause (b), note that if $C$ witness a set $A\subseteq Y$ belongs to $D$ then it is a witness for any $A^{\prime}\subseteq Y$ such that $A\subseteq A^{\prime}$ . Lastly, for clause (c) if $A_{\varepsilon}\in D$ for $\varepsilon<\varepsilon(*)<\partial^{+}$ , as we have AC ∂ , there is a sequence $\langle C_{\varepsilon}:\varepsilon<\varepsilon(*)\rangle$ such that $C_{\varepsilon}$ witnesses $A_{\varepsilon}\in D$ for $\varepsilon<\varepsilon(*)<\partial^{+}$ , then $C:=\cup\{C_{\varepsilon}:\varepsilon<\varepsilon(*)\}$ witnesses $A:=\cap\{A_{\varepsilon}:\varepsilon<\varepsilon(*)\}\in D$ and, again by AC ∂ , we have $|C|\leq\partial$ .]
+560. if $\emptyset\in D$ then we are done.
+561. [Why? For $a=\emptyset\in D$ let $C\subseteq\lambda$ be as promised in $\circledast_{1}$ and then $B_{C}$ is as required; its cardinality $\leq\lambda^{*}_{i+1}$ by 2.11 .]
+562. So assume $\emptyset\notin D$ , so $D$ is an $\partial^{+}$ -complete filter on $Y$ . As $1\leq|Y|\leq\lambda^{*}_{i}$ , let $g$ be a one to one function from $|Y|\leq\lambda^{*}_{i}$ onto $Y$ and let
+563. $D_{1}:=\{B\subseteq\lambda^{*}_{i}:\{g(\alpha):\alpha\in B\cap|Y|\}\in D\}$
+564. $\zeta:=\text{\rm rk}_{D_{1}}(g)$
+565. $D_{2}:=\{B\subseteq\lambda^{*}_{i}:B\notin D_{1}$ and $\text{\rm rk}_{D_{1}+(\lambda^{*}_{i}\backslash B)}(g)>\zeta\}\cup D_{1}$ .
+566. So $D_{2}$ is an $\partial^{+}$ -complete filter on $\lambda^{*}_{i}$ extending $D_{1}$ .
+567. Let $B_{*}\in D_{2}$ be such that $(\forall B^{\prime})[B^{\prime}\in D_{2}\wedge B^{\prime}\subseteq B_{*}\Rightarrow c\ell(\text{Rang}(g\restriction B^{\prime}))\supseteq(\text{Rang}(g\restriction B_{*})]$ . Let ${{\mathscr{U}}}=\cap\{c\ell(\text{Rang}(g\restriction B^{\prime}):B^{\prime}\in D_{2}\}$ , so Rang $(g\restriction B_{*})\subseteq{{\mathscr{U}}}$ , even equal.
+568. Let $h$ be the function with domain $B_{*}$ defined by $\alpha\in B_{*}\Rightarrow h(\alpha)=\text{ otp}(g(\alpha)\cap{{\mathscr{U}}})$ .
+569. So ${{\mathfrak{x}}}:=(D_{1},D_{2},B_{*},h)\in\text{ Fil}^{4}_{\partial(*)}(\lambda^{*}_{i},\mu)$ and for some $\zeta$ we have $g\restriction B_{*}=f_{{{\mathfrak{x}}},\zeta}[c\ell]$ .
+570. It suffices to consider the following two subcases.
+571. Subcase 1a : cf $(\zeta)>\partial$ .
+572. So recalling $(*)_{1}(b),\,C_{\zeta}[c\ell]$ is well defined and let $C:=\{\zeta\}$ hence $B_{C}=\cup\{\text{Rang}(f_{{\mathfrak{x}},\varepsilon}[c\ell]:\varepsilon\in C_{\zeta}[c\ell]\}$ so $C$ exemplifies that the set $X:=\{\alpha\in Y:\alpha>\sup(\alpha\cap B_{C})\}$ belongs to $D$ hence $X_{*}=\{\alpha<|Y|:g(\alpha)\in X\}$ belongs to $D_{1}$ .
+573. Now define $g^{\prime}$ , a function from $\lambda^{*}_{i}$ to Ord by $g^{\prime}(\alpha)=\sup(g(\alpha)\cap B_{C})+1$ if $\alpha\in X_{*}$ and $g^{\prime}(\alpha)=0$ otherwise. Clearly $g^{\prime}<g$ mod $D_{1}$ hence rk ${}_{D_{1}}(g^{\prime})<\zeta$ , hence there is $g^{\prime\prime},g^{\prime}<_{D_{1}}g^{\prime\prime}<_{D_{1}}g$ such that $\xi:=\text{\rm rk}_{D_{1}}(g^{\prime\prime})\in C_{\zeta}[c\ell]$ .
+574. Now for some ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(\lambda^{*}_{i})$ we have $D^{{\mathfrak{y}}}=D_{2}$ and $g^{\prime\prime}=f_{{{\mathfrak{y}}},\xi}$ mod $D^{{\mathfrak{y}}}_{2}$ .
+575. So $B=:\{\varepsilon<|Y|:g^{\prime\prime}(\varepsilon)=f_{{{\mathfrak{y}}},\xi}({\varepsilon})\}\in D^{{\mathfrak{y}}}_{2}$ hence $B\in D^{+}_{2}$ . So $B\cap B_{*}\cap X_{*}\in D^{+}_{2}$ but if $\varepsilon\in B\cap B_{*}\cap A_{*}$ then $f_{{{\mathfrak{y}}},\xi}(\varepsilon)\in B_{C}$ and $f_{{{\mathfrak{y}}},\xi}(\varepsilon)\in\sup((B_{C}\cap g(\varepsilon)),g(\varepsilon))$ .
+576. This gives contradiction.
+577. Subcase 1b : cf $(\zeta)\leq\partial$ .
+578. We choose a $C\subseteq\zeta$ of order type $\leq\partial$ unbounded in $\zeta$ and proceed as in subcase 1a.
+579. As we have covered both subcases, we have proved $\boxtimes_{1}$ .
+580. Recall we are assuming $\delta=\partial$ ; now:
+581. for every $A\subseteq\lambda$ of cardinality $\leq\lambda_{*}$ there is $B\subseteq\lambda$ of cardinality $\leq\lambda_{*}$ such that:
+582. $A\subseteq B,[\alpha+1\in A\Rightarrow\alpha\in B]$ and $[\alpha\in A\wedge\aleph_{0}\leq\text{ cf}(\alpha)<\lambda_{*}\Rightarrow\alpha=\sup(B\cap\alpha)]$ .
+583. [Why? Choose a $\subseteq$ -increasing sequence $\langle A_{j}:j<\delta\rangle$ such that $A=\cup\{A_{i}:i<\delta\}$ and $j<\delta\Rightarrow|A_{j}|\leq\lambda^{*}_{j}$ , possible as $|A|\leq\lambda_{*}$ . For each $j<\delta$ there exists $B_{j}$ such that the conclusion of $\boxplus_{1}$ holds with $(A_{j},B_{j},\lambda^{*}_{j})$ here standing for $(A,B,\lambda_{i})$ there, so $|B_{j}|\leq\lambda_{*}$ . So as AC δ holds (as $\delta\leq\partial$ ) there is a sequence $\langle\bar{B}_{j}:j<\delta\rangle$ , each $\bar{B}_{j}$ as above.
+584. Lastly, let $B=\cup\{B_{j}:j<\delta\}$ , it is as required.]
+585. for every $A\subseteq\lambda$ of cardinality $\leq\lambda_{*}$ we can find $B\subseteq\lambda$ of cardinality $\leq\lambda_{*}$ such that $A\subseteq B,[\alpha+1\in B\Rightarrow\alpha\in B]$ and $[\alpha\in B$ is a limit ordinal $\wedge\text{ cf}(\alpha)<\lambda_{*}\Rightarrow\alpha=\sup(B\cap\alpha)]$ .
+586. [Why? We choose $B_{i}$ by induction on $i<\omega\leq\partial$ such that $|B_{i}|\leq\lambda_{*}$ by $B_{0}=A,B_{2i+1}=\{\alpha:\alpha\in B_{2i}$ or $\alpha+1\in B_{2i+1}\}$ and $B_{2i+2}$ is chosen as $B$ was chosen in $\boxtimes_{2}$ for $i$ with $B_{2i+1},B_{2i+2}$ here in the role of $A,B$ there. There is such $\langle B_{i}:i<\omega\rangle$ as ${\rm DC}={\rm DC}_{\aleph_{0}}$ holds. So easily $B=\cup\{B_{i}:i<\omega\}$ is as required.]
+587. Now return to our main case $\lambda=\lambda^{+}_{*}$
+588. $\lambda^{+}_{*}$ is regular.
+589. [Why? Otherwise cf $(\lambda^{+}_{*})<\lambda^{+}_{*}$ hence cf $(\lambda^{+}_{*})\leq\lambda_{*}$ , but $\lambda_{*}$ is singular so cf $(\lambda^{+}_{*})<\lambda_{*}$ hence there is a set $A$ of cardinality cf $(\lambda^{+}_{*})<\lambda_{*}$ such that $A\subseteq\lambda^{+}_{*}=\sup(A)$ . Now choose $B$ as in $\boxtimes_{3}$ . So $|B|\leq\lambda_{*},B$ is an unbounded subset of $\lambda^{+}_{*},\alpha+1\in B\Rightarrow\alpha\in B$ and if $\alpha\in B$ is a limit ordinal then cf $(\alpha)\leq|\alpha|\leq\lambda_{*}$ , but cf $(\alpha)$ is regular so cf $(\alpha)<\lambda_{*}$ hence $\alpha=\sup(B\cap\alpha)$ . But this trivially implies that $B=\lambda^{+}_{*}$ , but $|B|\leq\lambda_{*}$ , contradiction.]
+590. 2) Similar, just easier. ∎
+591. Remark 2.16 .
+592. Of course, if we assume Ax ${}^{4}_{\lambda}$ then the proof of 2.13 is much simpler: if $<_{*}$ is a well ordering of $[\lambda]^{\leq\partial}$ for $\delta<\lambda$ of cofinality $\leq\partial$ let $C_{\delta}=$ the $<_{*}$ -first closed unbounded subset of $\delta$ of order type cf $(\delta)$ , see 3.3 .
+593. Claim 2.17 .
+594. Assume
+595. $\langle\lambda_{i}:i<\kappa\rangle$ is an increasing continuous sequence of cardinals $>\kappa$
+596. $\lambda=\lambda_{\kappa}=\Sigma\{\lambda_{i}:i<\kappa\}$
+597. $\kappa=\text{\rm cf}(\kappa)>\partial$
+598. Ax ${}^{0}_{\lambda,<\mu,\kappa}$
+599. hrtg $(\text{\rm Fil}^{4}_{\partial(*)}(\kappa,\mu))<\lambda$ and $\kappa,\mu<\lambda_{0}$
+600. $S:=\{i<\kappa:\lambda^{+}_{i}$ is a regular cardinal $\}$ is a stationary subset of $\kappa$
+601. let $D:=D_{\kappa}+S$ where $D_{\kappa}$ is the club filter on $\kappa$
+602. $\gamma(*)=\text{\rm rk}_{D}(\langle\lambda^{+}_{i}:i<\kappa\rangle)$ .
+603. Then $\gamma(*)$ has cofinality $>\lambda$ , so $(\lambda,\gamma(*)]\cap\text{\rm Reg }\neq\emptyset$ .
+604. Proof.
+605. Recall 2.5 which we shall use. Toward contradiction assume that cf $(\gamma(*))\leq\lambda_{\kappa}$ , but $\lambda_{\kappa}$ is singular hence for some $i(*)<\kappa$ , cf $(\gamma(*))\leq\lambda_{i(*)}$ . Let $c\ell$ witness Ax ${}^{0}_{\lambda,<\mu,\kappa}$ .
+606. Let $B$ be an unbounded subset of $\gamma(*)$ of order type cf $(\gamma(*))\leq\lambda_{i(*)}$ . By renaming without loss of generality $i(*)=0$ .
+607. For $\alpha<\gamma(*)$ let
+608. Clearly ${\mathscr{U}}_{\alpha}$ is well defined by 2.5 ; moreover, $\langle{\mathscr{U}}_{\alpha}:\alpha<\gamma(*)\rangle$ exists and $|{{\mathscr{U}}}_{\alpha}|\leq$ hrtg $(\kappa\times\text{ Fil}^{4}_{\partial(*)}(\kappa,\mu))=$ hrtg $(\text{Fil}^{4}_{\partial(*)}(\kappa,\mu))$ , even $<$ recalling 0.16 (4). Let ${{\mathscr{U}}}=\cup\{{{\mathscr{U}}}_{\alpha}:\alpha\in B\}$ so $|{{\mathscr{U}}}|\leq{\rm hrtg}(\text{Fil}^{4}_{\partial(*)}(\kappa,\mu))+|B|$ .
+609. We define $f\in\prod\limits_{i<\kappa}\lambda^{+}_{i}$ by
+610. $f(i)$ is: $\sup({{\mathscr{U}}}\cap\lambda^{+}_{i})+1$ if cf $(\lambda^{+}_{i})>|{{\mathscr{U}}}|$ and zero otherwise.
+611. So
+612. $f\in\prod\limits_{i<\kappa}\,\lambda^{+}_{i}$ .
+613. Clearly
+614. $\{i<\kappa:f(i)=0\}=\emptyset$ mod $D$ .
+615. Let $\alpha(*)=\text{ rk}_{D}(f)$ , it is $<\text{rk}_{D}(\langle\lambda^{+}_{i}:i<\kappa\rangle)=\gamma(*)$ , so by clause $(\gamma)$ there is $\beta(*)\in B$ such that $\alpha(*)<\beta(*)<\gamma(*)$ hence for some $g\in\prod\limits_{i<\kappa}\lambda^{+}_{i}$ we have rk ${}_{D}(g)=\beta(*)$ and $f<g$ mod $D$ , so for some ${{\mathfrak{y}}}\in\text{ Fil}^{4}_{\partial(*)}(\kappa)$ we have $D^{\mathfrak{y}}_{1}=D_{\kappa}+S$ and $g\in{{\mathscr{F}}}_{{\mathfrak{y}},\beta(*)}$ , hence $f(i)<g(i)<f_{{\mathfrak{y}},\beta(*)}(i)\in{{\mathscr{U}}}\cap\lambda^{+}_{i}$ for every $i\in Z^{{\mathfrak{y}}}\cap S$ .
+616. So we get easy contradiction to the choice of $g$ . ∎
+617. Claim 2.18 .
+618. Assume $c\ell$ witness Ax ${}^{0}_{\alpha,<\mu,\kappa}$ and ${\rm hrtg}(Y)<\mu\in[\kappa,\mu)$ . The ordinals $\gamma_{\ell},\ell=0,1,2$ are nearly equal see, i.e. $\circledast$ below holds where:
+619. $\gamma_{0}={\rm hrtg}({}^{Y}\alpha)$ , a cardinal
+620. $\gamma_{1}=\cup\{{\rm rk}_{D}(\gamma):\gamma={\rm rk}_{D}(\alpha)$ for some $D\in\text{\rm Fil}_{\partial(*)}(Y)\}$
+621. $\gamma_{2}=\sup\{\text{\rm otp}(\Xi_{\mathfrak{y}}[c\ell])+1:{{\mathfrak{y}}}\in\text{\rm Fil}^{4}_{\partial(*)}(Y)\}$
+622. $\gamma_{2}\leq\gamma_{1}\leq\gamma_{0}$
+623. $\gamma_{0}$ is the union of Fil ${}^{4}_{\partial(*)}(Y)$ sets each of order type $<\gamma_{2}$
+624. $\gamma_{0}$ is the disjoint union of $<{\rm hrtg}({\mathscr{P}}({\rm Fil}^{4}_{\partial(*)}(Y)))$ sets each of order type $<\gamma_{2}$
+625. if $\gamma_{0}>{\rm hrtg}({{\mathscr{P}}}(\text{\rm Fil}^{4}_{\partial(*)}(Y)))$ and $\gamma_{0}\geq|\gamma_{2}|^{+}$ then $|\gamma_{0}|\leq|\gamma_{2}|^{++}$ and cf $(|\gamma_{2}|^{+})<{\rm hrtg}({{\mathscr{P}}}(\text{\rm Fil}^{4}_{\partial(*)}(Y)))$ .
+626. Proof.
+627. Straightforward, see 0.16 . ∎
+628. 3. Concluding Remarks
+629. In May 2010, David Aspero asked whether it is true that I have results along the following lines (or that it follows from such a result):
+630. If GCH holds and $\lambda$ is a singular cardinal of uncountable cofinality, then there is a well-order of ${\mathscr{H}}(\lambda^{+})$ definable in $({\mathscr{H}}(\lambda^{+}),\in)$ using a parameter.
+631. The answer is yes by [ She97 , 4.6,pg.117] but we elaborate this below somewhat more generally. Much earlier Gitik [ Git80 ] had proved (using suitable large cardinals) the consistency of “ ${\rm ZF}$ + every infinite cardinal has cofinality $\aleph_{0}$ , i.e. $\aleph_{0}$ is the only regular cardinal”. This naturally raises the question what suffices to have a class of regulars. Gitik told me that in Luming 2008 Woodin has conjectured:
+632. let $V$ be a model of ${\rm ZF}+{\rm DC}$ , suppose that $\kappa$ is a singular strong limit cardinal of cofinality $\omega_{1}$ and $|{\mathscr{H}}(\kappa)|=\kappa$ . Is then ${\mathscr{P}}(\kappa)$ well orderable?
+633. Now [ She97 ] gives some information. The results here ( 3.1 ) confirm $\boxplus$ .
+634. Claim 3.1 .
+635. [DC] Assume that $\mu$ is a singular cardinal of cofinality $\kappa>\aleph_{0}$ (no GCH needed), the parameter $X\subseteq\mu$ codes in particular the tree ${\mathscr{T}}={}^{\kappa>}\lambda$ and the set ${\mathscr{P}}({\mathscr{P}}(\kappa))$ and $F:{}^{\omega}\mu\rightarrow\mu$ which satisfies “ $(\mu,F)$ has no infinite decreasing $\omega$ -chain of subalgebras”; in particular, from $X$ a well orderings of $[\lambda]^{<\kappa}\cup{\mathscr{P}}({\mathscr{P}}(\kappa))$ are definable. Then (with this parameter) we can define a well ordering of the set of $\kappa$ -branches of the tree $({}^{\kappa>}\lambda,\triangleleft)$ .
+636. Proof.
+637. Proof of 3.1 :
+638. Let $\langle\text{ cd}_{i}:i<\kappa\rangle$ satisfies
+639. cd i is a one-to-one function from ${}^{i}\mu$ into $\mu$ , (definable from $X$ uniformly (in $i$ ))
+640. let $<_{\kappa}$ be a well ordering of Fil ${}^{4}_{\kappa}(\kappa)$ definable from $X$ .
+641. For $\eta\in{}^{\kappa}\mu$ let $f_{\eta}:\kappa\rightarrow\mu$ be defined by $f_{\eta}(i)=\text{ cd}_{i}(\eta{\restriction}i)$ , so $\bar{f}=\langle f_{\eta}:\eta\in{}^{\kappa}\mu\rangle$ is well defined.
+642. Let $\bar{{\mathscr{F}}}=\langle{\mathscr{F}}_{{\mathfrak{y}}}:{\mathfrak{y}}\in\text{ Fil}^{4}_{\kappa}(\kappa)\rangle$ be as in Theorem 1.2 with $\mu,\kappa$ here standing for $\lambda,Y$ there; there is such $\bar{{\mathscr{F}}}$ definable from $X$ as $X$ codes also $[\mu]^{\aleph_{0}}$ , see §1.
+643. So for every $\eta\in{}^{\kappa}\mu$ there is ${\mathfrak{y}}\in\text{ Fil}^{4}_{\kappa}(\kappa)$ such that $f{\restriction}Z_{{\mathfrak{y}}}\in{\mathscr{F}}_{{\mathfrak{y}}}$ and $D^{{\mathfrak{y}}}_{1}$ contains all co-bounded subsets of $\kappa$ so let ${\mathfrak{y}}(\eta)$ be the $<_{\kappa}$ -first such ${\mathfrak{y}}$ . Now we define a well ordering $<_{*}$ of ${}^{\kappa}\mu$ : for $\eta,\nu\in{}^{\kappa}\mu$ let $\eta<_{*}\nu$ iff rk ${}_{D_{1}[{\mathfrak{y}}(\eta)]}(f_{\eta}{\restriction}Z_{{\mathfrak{y}}(\eta)})<\text{ rk}_{D_{1}({\mathfrak{y}}(\nu))}(f_{\nu}{\restriction}Z_{{\mathfrak{y}}(\nu)})$ or equality holds and ${\mathfrak{y}}(\eta)<{\mathfrak{y}}(\nu)$ .
+644. This is O.K. because
+645. if $\eta\neq\nu\in{}^{\kappa}\mu$ then $f_{\eta}(i)\neq f_{\nu}(i)$ for every large enough $i<\kappa$ (i.e. $i\geq\min\{j:\eta(j)\neq\nu(j)\}$ .
+646. ∎
+647. Conclusion 3.2 .
+648. [DC] Assume $\mu$ is a singular cardinal of uncountable cofinality and ${\mathscr{H}}(\mu)$ is well orderable of cardinality $\mu$ and $X\subseteq\mu$ codes ${\mathscr{H}}(\mu)$ and a well ordering of ${\mathscr{H}}(\mu)$ . Then we can (with this $X$ as parameter) define a well ordering of ${\mathscr{P}}(\mu)$ ; hence of ${\mathscr{H}}(\mu^{+})$ .
+649. Proof.
+650. Proof of 3.2 :
+651. Let $\langle\mu_{i}:i<\kappa\rangle$ be an increasing sequence of cardinals $<\mu$ with limit $\mu$ . Clearly $2^{\mu_{i}}<\mu$ .
+652. Let $\langle\text{cd}^{*}_{i}:i<\kappa\rangle$ satisfies
+653. ${\rm cd}^{*}_{i}$ is a one-to-one function from ${\mathscr{P}}(\mu_{i})$ into $\mu$ , (definable uniformly from $X$ ).
+654. So cd ${}_{*}:{\mathscr{P}}(\mu)\rightarrow{}^{\kappa}\mu$ defined by $(\text{cd}_{*}(A))(i)=\text{ cd}^{*}_{i}(A\cap\mu_{i})$ for $A\subseteq\mu,i<\kappa$ , is a one-to-one function from ${\mathscr{P}}(\mu)$ into ${}^{\kappa}\mu$ . Now use 3.1 . ∎
+655. We return to 2.13 (2)
+656. Claim 3.3 .
+657. [DC] 1) The cardinal $\lambda^{+}$ is regular when :
+658. $(a)\quad$ Ax ${}^{4}_{\lambda^{+}}$ , i.e. $[\lambda^{+}]^{\aleph_{0}}$ is well orderable
+659. $(b)\quad|\alpha|^{\aleph_{0}}<\lambda$ for $\alpha<\lambda$
+660. $(c)\quad\lambda$ is singular.
+661. 2) Also there is $\bar{e}=\langle e_{\delta}:\delta<\lambda^{+}\rangle,e_{\delta}\subseteq\delta=\sup(e_{\delta}),|e_{\delta}|\leq\text{\rm cf}(\delta)^{\aleph_{0}}$ .
+662. Remark 3.4 .
+663. Compare with 2.13 ; we use here more choice, but cover more cardinals.
+664. Proof.
+665. Let $<_{*}$ be a well ordering of the set $[\lambda^{+}]^{\aleph_{0}}$ .
+666. As earlier let $F:{}^{\omega}(\lambda^{+})\rightarrow\lambda^{+}$ be such that there is no $\subset$ -decreasing sequence $\langle c\ell_{F}(u_{n}):n<\omega\rangle$ with $u_{n}\subseteq\lambda^{+}$ . Let $\Omega=\{\delta\leq\lambda^{+}:\delta$ a limit ordinal, $\delta<\lambda^{+}\wedge\text{ cf}(\delta)<\lambda\}$ , so ${\rm otp}(\Omega)\in\{\lambda^{+},\lambda^{+}+1\}$ .
+667. We define $\bar{e}=\langle e_{\delta}:\delta\in\Omega\rangle$ as follows.
+668. Case 1 : cf $(\delta)=\aleph_{0},e_{\delta}$ is the $<_{*}$ -minimal member of $\{u\subseteq\delta:\delta=\sup(u)$ and otp $(u)=0\}$ .
+669. Case 2 : cf $(\delta)>\aleph_{0}$ .
+670. Let $e_{\delta}=\cap\{c\ell_{F}(C):C$ a club of $\delta\}$ .
+671. So
+672. $e_{\delta}$ is an unbounded subset of $\delta$ of order type $<\lambda$ .
+673. [Why? If cf $(\delta)=\aleph_{0}$ then $e_{\delta}$ has order type $\omega$ which is $<\lambda$ by clause (b) of the assumption.
+674. If cf $(\delta)>\aleph_{0}$ then for some club $C$ of $\delta,e_{\delta}=c\ell_{F}(C)$ has otp $(e_{\delta})\leq|c\ell_{F}(C)|\leq(\text{cf}(\delta)^{\aleph_{0}}<\lambda$ . The last inequality holds as cf $(\delta)\leq\lambda$ as $\delta<\lambda^{+}$ , cf $(\delta)\neq\lambda$ as $\lambda$ is singular by clause (c) of the assumption, and lastly $((\text{cf}(\delta)^{\aleph_{0}})<\lambda$ by clause (b) of the assumption.]
+675. This is enough for part (2). Now we shall define a one-to-one function $f_{\alpha}$ from $\alpha$ into $\lambda$ by induction on $\alpha\in\Omega$ as follows: let pr ${}_{\lambda}:\lambda\times\lambda\rightarrow\lambda$ be a pairing function so one to one (can add “onto $\lambda$ ”); if we succeed then $f_{\lambda^{+}}$ cannot be well defined so $\lambda^{+}\notin\Omega$ hence cf $(\lambda^{+})\geq\lambda$ , but $\lambda$ is singular so cf $(\lambda^{+})=\lambda^{+}$ , i.e. $\lambda^{+}$ is not singular so we shall be done proving part (1).
+676. The inductive definition is:
+677. if $\alpha\leq\lambda$ then $f_{\alpha}$ is the identity
+678. if $\alpha=\beta+1\in[\lambda,\lambda^{+})$ then for $i<\alpha$ we let $f_{\alpha}(i)$ be
+679. $1+f_{\beta}(i)$ if $i<\beta$
+680. $0$ if $i=\beta$
+681. if $\alpha\in\Omega$ so $\alpha$ is a limit ordinal, $e_{\alpha}\subseteq\alpha=\sup(e_{\alpha}),e_{\alpha}$ of cardinality $<\lambda$ and we let $f_{\alpha}$ be defined by: for $i<\alpha$ we let $f_{\alpha}(i)=\text{ pr}_{\lambda}(f_{\text{min}(e_{\alpha}\backslash(i+1))}(i),{\rm otp}(e_{\alpha}\cap i))$ .
+682. ∎
+683. We later add:
+684. Claim 3.5 .
+685. [ ${\rm ZFC}$ ] Assume $\mu>\kappa={\rm cf}(\mu)>\aleph_{0}$ and $\mu=\mu^{\aleph_{0}}+2^{2^{\kappa}}$ .
+686. 1) From some $X\subseteq\mu$ we can define well ordering of some set ${\mathscr{G}}\subseteq{}^{\kappa}\mu$ such that ${}^{\kappa}\mu=\{\sup\{f_{n}:n<\omega\}:f_{n}\in{\mathscr{G}}$ for $n<\omega\}$ .
+687. 2) If moreover $2^{2^{\theta}}\leq\mu$ where $\theta=\kappa^{\aleph}$ then from some $X\subseteq\mu$ we can define a well ordering of ${}^{\kappa}\mu$ .
+688. Proof.
+689. 1) Let $X\subseteq\mu$ code ${\mathscr{P}}({\mathscr{P}}(\kappa)),{}^{\omega}\mu$ and $F:{}^{\omega}\mu\rightarrow\omega$ which as in 3.1 . Unlike the proof of 3.1 we do not use the ${\rm cd}_{i}(i<\kappa)$ and we use the family of $\aleph_{1}$ -complete filters on $\kappa$ , the rest should be clear.
+690. 2) As $\theta=\theta^{\aleph_{0}}$ there is a one-to-one onto function ${\rm cd}:{}^{\omega}\theta\rightarrow\theta$ onto $\theta$ , and for $i<\omega$ let ${\rm cd}_{i}:\theta\rightarrow\theta$ be such that:
+691. if ${\rm cd}(\eta)=\zeta$ , then ${\rm cd}_{0}(\zeta)=\ell g(\eta)$ and ${\rm cd}_{1+i}(\zeta)=\eta(i)$ for $i<\ell g(\eta)$ .
+692. Let $D$ be $\{A\subseteq\theta$ : for some $u\in[\theta]^{\leq\aleph_{0}}$ we have $A\supseteq\{{\varepsilon}<\theta:u\subseteq\{{\rm cd}_{i}({\varepsilon}):i<\omega\}\}$ , so
+693. $D$ is an $\aleph_{1}$ -complete filter on $\theta$ .
+694. [Why? Should be clear.]
+695. for $f\in{}^{\theta}\mu$ let $g,g_{f}$ be the unique function $g$ with doman $\theta$ such that:
+696. if ${\varepsilon}<\kappa$ and $i<{\rm cd}_{0}({\varepsilon})$ , then ${\rm cd}_{1+i}({\varepsilon})<\theta\Rightarrow{\rm cd}_{1+i}(g({\varepsilon}))=f({\rm cd}_{1+i}({\varepsilon}))$ and ${\rm cd}_{0}(g({\varepsilon}))={\rm cd}_{0}({\varepsilon})$ and $f(\zeta)=0$ otherwise
+697. [Why $g_{f}$ exists? Just think.]
+698. if $f\in{}^{\theta}\mu,\alpha={\rm rk}_{D}(g_{f})$ and ${\mathfrak{y}}={\mathfrak{y}}_{g_{f}}$ as in the proof of 3.1 for $g_{f}$ , then :
+699. from $g_{f}{\restriction}Z_{{\mathfrak{y}}}$ we can define $f$ (using some $Y\subseteq\kappa$ as a parameter)
+700. ${\rm Rang}(f)\subseteq\{{\rm cd}_{1+i}(g_{f}({\varepsilon})):{\varepsilon}\in Z_{{\mathfrak{y}}}$ and $i<{\rm cd}_{0}(g_{f}({\varepsilon}))\}$ .
+701. [Why? Clause (a) follows clause (b). Clause (b) holds as for every $\xi<\kappa$ , the set $\{{\varepsilon}<\theta:\xi\in\{{\rm cd}_{1+i}({\varepsilon}):i<{\rm cd}_{0}({\varepsilon})\}\}\in D$ .]
+702. We continue as in the proof of 3.1 . ∎
+703. Conclusion 3.6 .
+704. [ ${\rm DC}$ ] Assume $[\lambda]^{\aleph_{0}}$ is well ordered for every $\lambda$ .
+705. 1) If $2^{2^{\kappa}}$ is well ordered then for every $\lambda,[\lambda]^{\kappa}$ is well ordered.
+706. 2) For any set $Y$ , there is a derived set $Y_{*}$ so called Fil ${}^{4}_{\aleph_{1}}(Y)$ of power near ${{\mathscr{P}}}({{\mathscr{P}}}(Y))$ such that $\Vdash_{\text{\rm Levy}(\aleph_{0},Y)}$ “for every $\lambda,{}^{Y}\lambda$ is well ordered”.
+707. Proof.
+708. 1) By 3.1 .
+709. 2) Follows easily. ∎
+710. References
+711. Instructions for reporting errors
+712. We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the methods listed below:
+713. Tip: You can select the relevant text first, to include it in your report.
+714. Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability should not be a barrier to accessing research. Thank you for your continued support in championing open access for all.
+715. Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .

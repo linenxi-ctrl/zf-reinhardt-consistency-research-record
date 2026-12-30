@@ -1,0 +1,8 @@
+'StageWords.afterFirst' does not depend on any axioms
+'StageWords.waitAtHead' does not depend on any axioms
+'StageWords.exposeHead' does not depend on any axioms
+'StageWords.transition' does not depend on any axioms
+'StageWords.exactStages' does not depend on any axioms
+'StageWords.stableOffList' does not depend on any axioms
+'StageWords.sameStageSameBlock' does not depend on any axioms
+'StageWords.exactAfterMap' does not depend on any axioms

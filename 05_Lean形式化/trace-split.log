@@ -1,0 +1,95 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+lean -DwarningAsError=true AdaptiveCover.lean
+'Adaptive.rightInverse' does not depend on any axioms
+'Adaptive.recoveryUnique' does not depend on any axioms
+'Adaptive.lastMoves' does not depend on any axioms
+'Adaptive.propagate' does not depend on any axioms
+'Adaptive.noCover' does not depend on any axioms
+'Adaptive.Pruning.recorded' does not depend on any axioms
+'Adaptive.Pruning.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.notRealized' does not depend on any axioms
+lean -DwarningAsError=true Audit.lean
+'Audit.noContinuousTest' does not depend on any axioms
+'Audit.finiteTests' does not depend on any axioms
+lean -DwarningAsError=true Fibre.lean
+'Fibre.jointFixed' does not depend on any axioms
+'Fibre.moveRight' does not depend on any axioms
+'Fibre.tailRange' does not depend on any axioms
+'Fibre.sectionLeft' depends on axioms: [propext, Quot.sound]
+'Fibre.sectionUnique' depends on axioms: [propext, Quot.sound]
+'Fibre.sectionRetraction' depends on axioms: [propext, Quot.sound]
+'Fibre.factorRange' does not depend on any axioms
+'Fibre.sameRange' does not depend on any axioms
+'Fibre.missingCoordinate' does not depend on any axioms
+'Fibre.gapIncreases' does not depend on any axioms
+'Fibre.liftScale' does not depend on any axioms
+lean -DwarningAsError=true FixedRanks.lean
+'FixedRanks.lengthBound' does not depend on any axioms
+'FixedRanks.strictLower' does not depend on any axioms
+'FixedRanks.commonJoint' does not depend on any axioms
+'FixedRanks.newRight' does not depend on any axioms
+'FixedRanks.eliminatePrefix' does not depend on any axioms
+'FixedRanks.boundedGeneration' does not depend on any axioms
+'FixedRanks.thresholdMax' depends on axioms: [propext]
+'FixedRanks.unboundedThreshold' does not depend on any axioms
+'FixedRanks.laterRecord' depends on axioms: [propext, Quot.sound]
+'FixedRanks.escape' depends on axioms: [propext, Quot.sound]
+lean -DwarningAsError=true LeastWidth.lean
+'LeastWidth.cofinalUnion' does not depend on any axioms
+'LeastWidth.merge' depends on axioms: [propext]
+'LeastWidth.past' does not depend on any axioms
+'LeastWidth.tailOfNotOften' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.eventualAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.laterAbove' depends on axioms: [propext]
+'LeastWidth.traceGrowth' depends on axioms: [propext]
+'LeastWidth.clubHit' depends on axioms: [propext]
+'LeastWidth.positiveFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -DwarningAsError=true RegularGaps.lean
+'RegularGaps.appendPath' does not depend on any axioms
+'RegularGaps.finiteDecomposition' does not depend on any axioms
+'RegularGaps.missingIndex' does not depend on any axioms
+'RegularGaps.noSmallCofinality' does not depend on any axioms
+'RegularGaps.tailMiss' does not depend on any axioms
+'RegularGaps.stableCeiling' does not depend on any axioms
+'RegularGaps.cutInterlace' does not depend on any axioms
+'RegularGaps.sameBlock' does not depend on any axioms
+'RegularGaps.clubCofinal' does not depend on any axioms
+'RegularGaps.clubPrediction' does not depend on any axioms
+lean -DwarningAsError=true RightMap.lean
+'RightMap.futureHit' does not depend on any axioms
+'RightMap.noClosedImage' does not depend on any axioms
+'RightMap.single' does not depend on any axioms
+'RightMap.imHolds' does not depend on any axioms
+'RightMap.transportSame' does not depend on any axioms
+'RightMap.blockFix' does not depend on any axioms
+'RightMap.orbitStep' depends on axioms: [propext]
+'RightMap.orbit' depends on axioms: [propext]
+'RightMap.orbitFresh' does not depend on any axioms
+'RightMap.earlierRight' does not depend on any axioms
+'RightMap.allEscape' does not depend on any axioms
+'RightMap.expandPrediction' does not depend on any axioms
+lean -DwarningAsError=true TestChain.lean
+'TestChain.blockTest' does not depend on any axioms
+'TestChain.fixedSetLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.tails' depends on axioms: [propext]
+'TestChain.Chain.last' does not depend on any axioms
+'TestChain.Chain.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.Chain.unboundedFails' does not depend on any axioms
+'TestChain.Chain.exactSpectrum' does not depend on any axioms
+'TestChain.Chain.avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.readPrefix' does not depend on any axioms
+lean -DwarningAsError=true TraceSplit.lean
+'TraceSplit.straddle' does not depend on any axioms
+'TraceSplit.noCommonMap' does not depend on any axioms
+'TraceSplit.badFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceSplit.commonBound' does not depend on any axioms
+'TraceSplit.movedCell' does not depend on any axioms
+'TraceSplit.noBound' does not depend on any axioms
+'TraceSplit.firstMoving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceSplit.noCommonFixedAbove' does not depend on any axioms
+'TraceSplit.signature' does not depend on any axioms
+'TraceSplit.atomDecision' does not depend on any axioms
+'TraceSplit.manyWitnesses' does not depend on any axioms
+'TraceSplit.delay' does not depend on any axioms

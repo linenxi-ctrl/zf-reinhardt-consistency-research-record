@@ -1,0 +1,581 @@
+Round 47 | Sequential validation | 2026-12-29
+Lean -DwarningAsError=true | node | non-overlapping runs
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+v24.22.1
+'Adaptive.rightInverse' does not depend on any axioms
+'Adaptive.recoveryUnique' does not depend on any axioms
+'Adaptive.lastMoves' does not depend on any axioms
+'Adaptive.propagate' does not depend on any axioms
+'Adaptive.noCover' does not depend on any axioms
+'Adaptive.Pruning.recorded' does not depend on any axioms
+'Adaptive.Pruning.survivors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Adaptive.notRealized' does not depend on any axioms
+OK AdaptiveCover.lean
+'AtomOracle.readException' depends on axioms: [propext]
+'AtomOracle.oracleSingle' does not depend on any axioms
+'AtomOracle.oracleHit' does not depend on any axioms
+'AtomOracle.transferOften' does not depend on any axioms
+'AtomOracle.tableConstant' does not depend on any axioms
+'AtomOracle.reducedRow' does not depend on any axioms
+'AtomOracle.diagonalColumn' does not depend on any axioms
+'AtomOracle.profileCode' does not depend on any axioms
+'AtomOracle.profileEqual' does not depend on any axioms
+'AtomOracle.matchingWitness' does not depend on any axioms
+'AtomOracle.wideOften' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AtomOracle.quantifierCheck' does not depend on any axioms
+OK AtomOracle.lean
+'Audit.noContinuousTest' does not depend on any axioms
+'Audit.finiteTests' does not depend on any axioms
+OK Audit.lean
+'CeilingGaps.fixed' does not depend on any axioms
+'CeilingGaps.monotone' does not depend on any axioms
+'CeilingGaps.byAdjoint' does not depend on any axioms
+'CeilingGaps.blockCeiling' does not depend on any axioms
+'CeilingGaps.singleDrop' does not depend on any axioms
+'CeilingGaps.rightFixed' does not depend on any axioms
+'CeilingGaps.constantBelow' does not depend on any axioms
+'CeilingGaps.allRowsInGap' does not depend on any axioms
+'CeilingGaps.transport' does not depend on any axioms
+OK CeilingGaps.lean
+'ClubLocalReflection.sameColour' does not depend on any axioms
+'ClubLocalReflection.reflectionConflict' does not depend on any axioms
+'ClubLocalReflection.positionStability' does not depend on any axioms
+'ClubLocalReflection.candidateClosed' does not depend on any axioms
+'ClubLocalReflection.globalInclusion' does not depend on any axioms
+OK ClubLocalReflection.lean
+'ClubPatterns.tailsTogether' does not depend on any axioms
+'ClubPatterns.oftenAfter' does not depend on any axioms
+'ClubPatterns.mergeWitnesses' does not depend on any axioms
+'ClubPatterns.badSequence' does not depend on any axioms
+'ClubPatterns.diagonalTail' does not depend on any axioms
+'ClubPatterns.noCover' does not depend on any axioms
+'ClubPatterns.escapesEveryRow' does not depend on any axioms
+'ClubPatterns.boundFromClub' does not depend on any axioms
+'ClubPatterns.clubFromBound' does not depend on any axioms
+OK ClubPatterns.lean
+'ClubRectangles.boxColumns' does not depend on any axioms
+'ClubRectangles.boxImage' does not depend on any axioms
+'ClubRectangles.boxMeasure' does not depend on any axioms
+'ClubRectangles.agreeOnLarge' does not depend on any axioms
+'ClubRectangles.fixedSwap' does not depend on any axioms
+'ClubRectangles.pushSwap' does not depend on any axioms
+'ClubRectangles.noOppositeBox' does not depend on any axioms
+'ClubRectangles.separation' does not depend on any axioms
+'ClubRectangles.pullBackBox' does not depend on any axioms
+OK ClubRectangles.lean
+'CofinalityMerge.fixedGap' does not depend on any axioms
+'CofinalityMerge.noEarlyDiscontinuity' does not depend on any axioms
+'CofinalityMerge.longIntersection' does not depend on any axioms
+'CofinalityMerge.shortCode' does not depend on any axioms
+'CofinalityMerge.cutSeparates' does not depend on any axioms
+'CofinalityMerge.decodeRow' does not depend on any axioms
+'CofinalityMerge.oneSuccessor' does not depend on any axioms
+'CofinalityMerge.matchRestrictions' does not depend on any axioms
+'CofinalityMerge.noConflict' does not depend on any axioms
+'CofinalityMerge.noColorPush' does not depend on any axioms
+'CofinalityMerge.graphUnique' does not depend on any axioms
+OK CofinalityMerge.lean
+'CofinalPrediction.codeBound' does not depend on any axioms
+'CofinalPrediction.merge' does not depend on any axioms
+'CofinalPrediction.thin' does not depend on any axioms
+'CofinalPrediction.samples' does not depend on any axioms
+'CofinalPrediction.cofinalSubsequence' does not depend on any axioms
+'CofinalPrediction.finiteMarkers' does not depend on any axioms
+OK CofinalPrediction.lean
+'CofinalTables.uniqueTrace' does not depend on any axioms
+'CofinalTables.coherent' does not depend on any axioms
+'CofinalTables.restrict' does not depend on any axioms
+'CofinalTables.localMatch' does not depend on any axioms
+'CofinalTables.globalParam' does not depend on any axioms
+'CofinalTables.noUniformFailure' does not depend on any axioms
+'CofinalTables.familyHit' does not depend on any axioms
+OK CofinalTables.lean
+'CommonTraces.codeRows' does not depend on any axioms
+'CommonTraces.commonSource' does not depend on any axioms
+'CommonTraces.recover' does not depend on any axioms
+'CommonTraces.oneTable' does not depend on any axioms
+'CommonTraces.byPatterns' does not depend on any axioms
+'CommonTraces.labelOnly' does not depend on any axioms
+'CommonTraces.stageIntersections' does not depend on any axioms
+'CommonTraces.glue' does not depend on any axioms
+'CommonTraces.allRecords' does not depend on any axioms
+OK CommonTraces.lean
+'CriticalQuotient.selectorContradiction' does not depend on any axioms
+'CriticalQuotient.representativeDiagonal' does not depend on any axioms
+'CriticalQuotient.imageLarge' does not depend on any axioms
+'CriticalQuotient.seedNormalLaw' does not depend on any axioms
+OK CriticalQuotient.lean
+'DiscontinuousRead.weak' does not depend on any axioms
+'DiscontinuousRead.strict' does not depend on any axioms
+'DiscontinuousRead.exactComparison' does not depend on any axioms
+'DiscontinuousRead.reached' does not depend on any axioms
+'DiscontinuousRead.waiting' does not depend on any axioms
+'DiscontinuousRead.readGraph' does not depend on any axioms
+'DiscontinuousRead.earlyGraph' does not depend on any axioms
+'DiscontinuousRead.preserveAll' does not depend on any axioms
+OK DiscontinuousRead.lean
+'ExactRecovery.reaches' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.delay' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.exactTail' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.fullSpeed' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.plateau' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.jump' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.offsets' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.squeeze' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.reverseBlock' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.depthEqual' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.relativeBlock' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.transfer' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.closure' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.totalWaits' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.finalCount' depends on axioms: [propext, Quot.sound]
+'ExactRecovery.oneWait' depends on axioms: [propext, Quot.sound]
+OK ExactRecovery.lean
+'FamilyWidth.meetFin_mem' depends on axioms: [propext]
+'FamilyWidth.meetFin_le' depends on axioms: [propext]
+'FamilyWidth.finiteFamilyRectangle' depends on axioms: [propext]
+OK FamilyWidth.lean
+'Fibre.jointFixed' does not depend on any axioms
+'Fibre.moveRight' does not depend on any axioms
+'Fibre.tailRange' does not depend on any axioms
+'Fibre.sectionLeft' depends on axioms: [propext, Quot.sound]
+'Fibre.sectionUnique' depends on axioms: [propext, Quot.sound]
+'Fibre.sectionRetraction' depends on axioms: [propext, Quot.sound]
+'Fibre.factorRange' does not depend on any axioms
+'Fibre.sameRange' does not depend on any axioms
+'Fibre.missingCoordinate' does not depend on any axioms
+'Fibre.gapIncreases' does not depend on any axioms
+'Fibre.liftScale' does not depend on any axioms
+OK Fibre.lean
+'FiniteDepth.skip' does not depend on any axioms
+'FiniteDepth.recordUntil' does not depend on any axioms
+'FiniteDepth.recordUnique' does not depend on any axioms
+'FiniteDepth.compareTails' does not depend on any axioms
+'FiniteDepth.compareRecords' does not depend on any axioms
+'FiniteDepth.earlierIrrefl' does not depend on any axioms
+'FiniteDepth.differentRecords' does not depend on any axioms
+'FiniteDepth.counted' does not depend on any axioms
+'FiniteDepth.countIndependent' does not depend on any axioms
+'FiniteDepth.insideGap' does not depend on any axioms
+'FiniteDepth.noCommonWitness' does not depend on any axioms
+OK FiniteDepth.lean
+'FirstMovement.propagate' does not depend on any axioms
+'FirstMovement.movement' depends on axioms: [propext, Quot.sound]
+'FirstMovement.localConverse' depends on axioms: [propext, Quot.sound]
+'FirstMovement.trans' depends on axioms: [propext, Quot.sound]
+'FirstMovement.often' does not depend on any axioms
+'FirstMovement.hitBound' depends on axioms: [propext, Quot.sound]
+'FirstMovement.divergent' depends on axioms: [propext, Quot.sound]
+'FirstMovement.tail' depends on axioms: [propext, Quot.sound]
+'FirstMovement.table' depends on axioms: [propext, Quot.sound]
+'FirstMovement.missStart' depends on axioms: [propext, Quot.sound]
+'FirstMovement.missRow' depends on axioms: [propext, Quot.sound]
+'FirstMovement.pastStep' depends on axioms: [propext, Quot.sound]
+OK FirstMovement.lean
+'FixedRanks.lengthBound' does not depend on any axioms
+'FixedRanks.strictLower' does not depend on any axioms
+'FixedRanks.commonJoint' does not depend on any axioms
+'FixedRanks.newRight' does not depend on any axioms
+'FixedRanks.eliminatePrefix' does not depend on any axioms
+'FixedRanks.boundedGeneration' does not depend on any axioms
+'FixedRanks.thresholdMax' depends on axioms: [propext]
+'FixedRanks.unboundedThreshold' does not depend on any axioms
+'FixedRanks.laterRecord' depends on axioms: [propext, Quot.sound]
+'FixedRanks.escape' depends on axioms: [propext, Quot.sound]
+OK FixedRanks.lean
+'HitGaps.push' does not depend on any axioms
+'HitGaps.escapeCone' does not depend on any axioms
+'HitGaps.notCofinal' does not depend on any axioms
+'HitGaps.propagate' does not depend on any axioms
+'HitGaps.jointMiss' does not depend on any axioms
+'HitGaps.gap' depends on axioms: [propext, Quot.sound]
+'HitGaps.replay' does not depend on any axioms
+'HitGaps.boundHit' depends on axioms: [propext, Quot.sound]
+'HitGaps.noReverse' depends on axioms: [propext, Quot.sound]
+'HitGaps.consecutive' depends on axioms: [propext, Quot.sound]
+OK HitGaps.lean
+'LeastWidth.cofinalUnion' does not depend on any axioms
+'LeastWidth.merge' depends on axioms: [propext]
+'LeastWidth.past' does not depend on any axioms
+'LeastWidth.tailOfNotOften' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.eventualAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.laterAbove' depends on axioms: [propext]
+'LeastWidth.traceGrowth' depends on axioms: [propext]
+'LeastWidth.clubHit' depends on axioms: [propext]
+'LeastWidth.positiveFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeastWidth.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK LeastWidth.lean
+'LimitReflection.noSplit' does not depend on any axioms
+'LimitReflection.coversTransfer' does not depend on any axioms
+'LimitReflection.maximumCase' does not depend on any axioms
+'LimitReflection.pool' does not depend on any axioms
+'LimitReflection.preserveReach' does not depend on any axioms
+'LimitReflection.excludeInterval' does not depend on any axioms
+'LimitReflection.reflectAccum' does not depend on any axioms
+'LimitReflection.newPoint' does not depend on any axioms
+OK LimitReflection.lean
+'LocalRectangles.firstSide' does not depend on any axioms
+'LocalRectangles.commonHit' does not depend on any axioms
+'LocalRectangles.secondSide' does not depend on any axioms
+'LocalRectangles.glue' does not depend on any axioms
+'LocalRectangles.noSelection' does not depend on any axioms
+'LocalRectangles.rowsAtEndpoints' does not depend on any axioms
+'LocalRectangles.noDistinctClasses' does not depend on any axioms
+'LocalRectangles.fillOutside' does not depend on any axioms
+OK LocalRectangles.lean
+'LongIntersections.allMissesHit' does not depend on any axioms
+'LongIntersections.combineBlocks' does not depend on any axioms
+'LongIntersections.failedBlock' does not depend on any axioms
+'LongIntersections.traceFailure' does not depend on any axioms
+'LongIntersections.sameColor' does not depend on any axioms
+'LongIntersections.mergeTables' does not depend on any axioms
+'LongIntersections.transfer' does not depend on any axioms
+'LongIntersections.stationary' does not depend on any axioms
+'LongIntersections.diagonal' does not depend on any axioms
+'LongIntersections.missing' does not depend on any axioms
+OK LongIntersections.lean
+'MinimalEscape.prefixes' does not depend on any axioms
+'MinimalEscape.trace' does not depend on any axioms
+'MinimalEscape.reindex' does not depend on any axioms
+'MinimalEscape.rows' does not depend on any axioms
+'MinimalEscape.restrictRows' does not depend on any axioms
+'MinimalEscape.paired' does not depend on any axioms
+'MinimalEscape.adaptive' does not depend on any axioms
+'MinimalEscape.recover' does not depend on any axioms
+'MinimalEscape.futureMiss' does not depend on any axioms
+OK MinimalEscape.lean
+'PredictionClosure.sameLevel' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.fill' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.margin' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.removeCurrent' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.fixedBound' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.auxBound' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.treeBound' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.zeroCost' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.realize' does not depend on any axioms
+'PredictionClosure.shift' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.optimal' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.enumerate' does not depend on any axioms
+OK PredictionClosure.lean
+'ProfileOrbits.sameAnswers' does not depend on any axioms
+'ProfileOrbits.seedInduction' does not depend on any axioms
+'ProfileOrbits.orbitCover' does not depend on any axioms
+'ProfileOrbits.recover' does not depend on any axioms
+'ProfileOrbits.movedCell' does not depend on any axioms
+'ProfileOrbits.neighborhoodCover' does not depend on any axioms
+'ProfileOrbits.differentAction' does not depend on any axioms
+'ProfileOrbits.exactTest' does not depend on any axioms
+OK ProfileOrbits.lean
+'QuotientReflection.fixedRows' does not depend on any axioms
+'QuotientReflection.pullback' does not depend on any axioms
+'QuotientReflection.thread' does not depend on any axioms
+'QuotientReflection.oneClass' does not depend on any axioms
+'QuotientReflection.firstDifference' does not depend on any axioms
+'QuotientReflection.rectangle' does not depend on any axioms
+OK QuotientReflection.lean
+'RankCones.belowTrans' does not depend on any axioms
+'RankCones.join' does not depend on any axioms
+'RankCones.enlarge' does not depend on any axioms
+'RankCones.merge' does not depend on any axioms
+'RankCones.position' does not depend on any axioms
+'RankCones.omitLater' does not depend on any axioms
+'RankCones.simultaneous' does not depend on any axioms
+'RankCones.tailGame' does not depend on any axioms
+'RankCones.emptyCountableInter' does not depend on any axioms
+'RankCones.highEscape' does not depend on any axioms
+'RankCones.noMarkedHit' does not depend on any axioms
+'RankCones.survivor' does not depend on any axioms
+OK RankCones.lean
+'RecordTransfer.compress' does not depend on any axioms
+'RecordTransfer.compressAll' does not depend on any axioms
+'RecordTransfer.lift' does not depend on any axioms
+'RecordTransfer.sameOfMap' does not depend on any axioms
+'RecordTransfer.sameOnSegment' does not depend on any axioms
+'RecordTransfer.threeSteps' does not depend on any axioms
+'RecordTransfer.everySample' does not depend on any axioms
+'RecordTransfer.allTests' does not depend on any axioms
+OK RecordTransfer.lean
+'RegularCuts.marker' does not depend on any axioms
+'RegularCuts.regular' does not depend on any axioms
+'RegularCuts.club' does not depend on any axioms
+'RegularCuts.avoids' does not depend on any axioms
+'RegularCuts.monotoneTail' depends on axioms: [propext, Quot.sound]
+'RegularCuts.dominates' depends on axioms: [propext, Quot.sound]
+'RegularCuts.indexBeyond' depends on axioms: [propext]
+'RegularCuts.deadline' depends on axioms: [propext, Quot.sound]
+'RegularCuts.project' depends on axioms: [propext, Quot.sound]
+'RegularCuts.allSteps' depends on axioms: [propext, Quot.sound]
+'RegularCuts.unboundedImage' does not depend on any axioms
+'RegularCuts.smallerWidth' does not depend on any axioms
+OK RegularCuts.lean
+'RegularGaps.appendPath' does not depend on any axioms
+'RegularGaps.finiteDecomposition' does not depend on any axioms
+'RegularGaps.missingIndex' does not depend on any axioms
+'RegularGaps.noSmallCofinality' does not depend on any axioms
+'RegularGaps.tailMiss' does not depend on any axioms
+'RegularGaps.stableCeiling' does not depend on any axioms
+'RegularGaps.cutInterlace' does not depend on any axioms
+'RegularGaps.sameBlock' does not depend on any axioms
+'RegularGaps.clubCofinal' does not depend on any axioms
+'RegularGaps.clubPrediction' does not depend on any axioms
+OK RegularGaps.lean
+'RightMap.futureHit' does not depend on any axioms
+'RightMap.noClosedImage' does not depend on any axioms
+'RightMap.single' does not depend on any axioms
+'RightMap.imHolds' does not depend on any axioms
+'RightMap.transportSame' does not depend on any axioms
+'RightMap.blockFix' does not depend on any axioms
+'RightMap.orbitStep' depends on axioms: [propext]
+'RightMap.orbit' depends on axioms: [propext]
+'RightMap.orbitFresh' does not depend on any axioms
+'RightMap.earlierRight' does not depend on any axioms
+'RightMap.allEscape' does not depend on any axioms
+'RightMap.expandPrediction' does not depend on any axioms
+OK RightMap.lean
+'RootEscape.escapeCoordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RootEscape.lean
+'SeedDecoder.restart' does not depend on any axioms
+'SeedDecoder.rightIndex' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.marker' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.replay' does not depend on any axioms
+'SeedDecoder.strict' does not depend on any axioms
+'SeedDecoder.commonStage' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.oneLate' does not depend on any axioms
+'SeedDecoder.lowerBound' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.exactDelay' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.hit' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.uniformBound' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.finiteExtras' does not depend on any axioms
+OK SeedDecoder.lean
+'SeedDisintegration.decisionAtSeed' does not depend on any axioms
+'SeedDisintegration.rankWitness' does not depend on any axioms
+'SeedDisintegration.avoidsSmall' does not depend on any axioms
+'SeedDisintegration.leastGap' does not depend on any axioms
+'SeedDisintegration.noShortCofinality' does not depend on any axioms
+'SeedDisintegration.tests' does not depend on any axioms
+'SeedDisintegration.impossibleFailures' does not depend on any axioms
+'SeedDisintegration.completeFromTests' does not depend on any axioms
+'SeedDisintegration.boundObstruction' does not depend on any axioms
+'SeedDisintegration.factorTable' does not depend on any axioms
+'SeedDisintegration.capacityObstruction' does not depend on any axioms
+'SeedDisintegration.shortSupport' does not depend on any axioms
+OK SeedDisintegration.lean
+'SelectorWidth.concentrateFin' depends on axioms: [propext]
+'SelectorWidth.firstSide' does not depend on any axioms
+'SelectorWidth.secondSide' does not depend on any axioms
+'SelectorWidth.commonHit' does not depend on any axioms
+'SelectorWidth.candidateGlue' depends on axioms: [propext]
+'SelectorWidth.noFiniteCover' depends on axioms: [propext]
+OK SelectorWidth.lean
+'ShortSupportLift.combinedFunctional' does not depend on any axioms
+'ShortSupportLift.outputContains' does not depend on any axioms
+'ShortSupportLift.cofinalFromHits' does not depend on any axioms
+'ShortSupportLift.secondCover' does not depend on any axioms
+'ShortSupportLift.cutAtRegular' does not depend on any axioms
+'ShortSupportLift.noRegularBranch' does not depend on any axioms
+'ShortSupportLift.readLabel' does not depend on any axioms
+'ShortSupportLift.pushAtSeed' does not depend on any axioms
+'ShortSupportLift.leftInverseOn' does not depend on any axioms
+'ShortSupportLift.inverseGraph' does not depend on any axioms
+'ShortSupportLift.recoveryByValues' does not depend on any axioms
+OK ShortSupportLift.lean
+'SingularSeed.upperRead' does not depend on any axioms
+'SingularSeed.firstDrop' does not depend on any axioms
+'SingularSeed.stageInjection' does not depend on any axioms
+'SingularSeed.successor' does not depend on any axioms
+'SingularSeed.fixedRestriction' does not depend on any axioms
+'SingularSeed.noLiftOfScale' does not depend on any axioms
+'SingularSeed.noLocalTable' does not depend on any axioms
+'SingularSeed.rankObstruction' does not depend on any axioms
+'SingularSeed.commonFunction' does not depend on any axioms
+'SingularSeed.nextRank' does not depend on any axioms
+'SingularSeed.coherenceFails' does not depend on any axioms
+OK SingularSeed.lean
+'StageWords.afterFirst' does not depend on any axioms
+'StageWords.waitAtHead' does not depend on any axioms
+'StageWords.exposeHead' does not depend on any axioms
+'StageWords.transition' does not depend on any axioms
+'StageWords.exactStages' does not depend on any axioms
+'StageWords.stableOffList' does not depend on any axioms
+'StageWords.sameStageSameBlock' does not depend on any axioms
+'StageWords.exactAfterMap' does not depend on any axioms
+OK StageWords.lean
+'StationaryEscape.commonInterval' does not depend on any axioms
+'StationaryEscape.stationaryIntervals' does not depend on any axioms
+'StationaryEscape.notEventually' does not depend on any axioms
+'StationaryEscape.rowBound' does not depend on any axioms
+'StationaryEscape.excludeTarget' does not depend on any axioms
+'StationaryEscape.exactOnDiagonal' does not depend on any axioms
+OK StationaryEscape.lean
+'SuccessIndices.complement' does not depend on any axioms
+'SuccessIndices.recordLow' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.reindex' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.padded' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.imageBound' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.earlier' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.noFirst' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.tagBound' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.leastAnswer' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.laterIndex' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.noRecord' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.closed' does not depend on any axioms
+OK SuccessIndices.lean
+'TableEscape.decodeFix' does not depend on any axioms
+'TableEscape.cannotContain' does not depend on any axioms
+'TableEscape.escape' does not depend on any axioms
+'TableEscape.noUpper' does not depend on any axioms
+'TableEscape.projected' does not depend on any axioms
+'TableEscape.impossibleTail' does not depend on any axioms
+OK TableEscape.lean
+'TestChain.blockTest' does not depend on any axioms
+'TestChain.fixedSetLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.tails' depends on axioms: [propext]
+'TestChain.Chain.last' does not depend on any axioms
+'TestChain.Chain.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.Chain.unboundedFails' does not depend on any axioms
+'TestChain.Chain.exactSpectrum' does not depend on any axioms
+'TestChain.Chain.avoidance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TestChain.readPrefix' does not depend on any axioms
+OK TestChain.lean
+'TraceReflection.mapRecord' does not depend on any axioms
+'TraceReflection.pullIntersection' does not depend on any axioms
+'TraceReflection.missingPull' does not depend on any axioms
+'TraceReflection.notAll' does not depend on any axioms
+'TraceReflection.noShortBase' does not depend on any axioms
+'TraceReflection.outside' does not depend on any axioms
+'TraceReflection.highBad' does not depend on any axioms
+'TraceReflection.projectionNecessary' does not depend on any axioms
+'TraceReflection.boundedExcludes' does not depend on any axioms
+OK TraceReflection.lean
+'TraceSplit.straddle' does not depend on any axioms
+'TraceSplit.noCommonMap' does not depend on any axioms
+'TraceSplit.badFiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceSplit.commonBound' does not depend on any axioms
+'TraceSplit.movedCell' does not depend on any axioms
+'TraceSplit.noBound' does not depend on any axioms
+'TraceSplit.firstMoving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceSplit.noCommonFixedAbove' does not depend on any axioms
+'TraceSplit.signature' does not depend on any axioms
+'TraceSplit.atomDecision' does not depend on any axioms
+'TraceSplit.manyWitnesses' does not depend on any axioms
+'TraceSplit.delay' does not depend on any axioms
+OK TraceSplit.lean
+'UniversalTrace.rowCode' depends on axioms: [Quot.sound]
+'UniversalTrace.jointMatch' does not depend on any axioms
+'UniversalTrace.sectionTrace' does not depend on any axioms
+'UniversalTrace.singleDifferenceCode' does not depend on any axioms
+'UniversalTrace.unionOfAnswers' does not depend on any axioms
+'UniversalTrace.limitOfCuts' does not depend on any axioms
+'UniversalTrace.normalize' does not depend on any axioms
+'UniversalTrace.globalBound' does not depend on any axioms
+'UniversalTrace.maximalCost' does not depend on any axioms
+'UniversalTrace.boundedNotMaximal' does not depend on any axioms
+'UniversalTrace.diagonalSum' depends on axioms: [propext, Quot.sound]
+'UniversalTrace.noTestDiagonal' does not depend on any axioms
+OK UniversalTrace.lean
+'WellorderedBounds.movedAtMissingColour' does not depend on any axioms
+'WellorderedBounds.imageFamilyEscapes' does not depend on any axioms
+'WellorderedBounds.escapesEveryCell' does not depend on any axioms
+'WellorderedBounds.commonCoordinate' does not depend on any axioms
+'WellorderedBounds.imageTailCriterion' does not depend on any axioms
+'WellorderedBounds.newIndexMoved' does not depend on any axioms
+'WellorderedBounds.uniformTail' does not depend on any axioms
+'WellorderedBounds.descendingObstructsExtension' does not depend on any axioms
+'WellorderedBounds.boundedIsEarlier' does not depend on any axioms
+'WellorderedBounds.cutClosed' does not depend on any axioms
+'WellorderedBounds.separatedJumps' does not depend on any axioms
+OK WellorderedBounds.lean
+'WidthBounds.stabilize' does not depend on any axioms
+'WidthBounds.limitCover' does not depend on any axioms
+'WidthBounds.finishCover' does not depend on any axioms
+'WidthBounds.shortToFull' does not depend on any axioms
+'WidthBounds.restrictCover' does not depend on any axioms
+'WidthBounds.monotone' does not depend on any axioms
+'WidthBounds.uniformLabels' does not depend on any axioms
+'WidthBounds.gapBound' does not depend on any axioms
+OK WidthBounds.lean
+{
+  chains: 65536,
+  comparisons: 524288,
+  depthChecks: 1117881,
+  subseries: 2359296
+}
+OK 35_finite_check.cjs
+{
+  chains: 625,
+  ceilings: 4050000,
+  traces: 810000,
+  words: 1656,
+  increasingMaps: 729,
+  transports: 139968,
+  compressed: 843172,
+  missingIntermediate: 61246
+}
+OK 36_pattern_check.cjs
+{
+  coherent: 256,
+  incompatibleWithoutMeeting: 258048,
+  pulled: 327680,
+  projectionTests: 41313,
+  separateOnly: 2448
+}
+OK 37_trace_check.cjs
+{"normalized":110592,"wrongIfNormalizedEarly":28792,"wrongIfLabelOmitted":42296,"localFailures":259200,"failureColors":31,"blockAloneInsufficient":11392,"comparisonTransfers":1296,"intermediatePointMustChange":110,"intervals":309424,"diagonal":1512}
+OK 38_joint_check.cjs
+Round 38 finite checks passed {
+  boxes: 15728640,
+  fixedSwap: 393216,
+  movingFailure: 196608,
+  glued: 83025,
+  emptyLimit: 18450,
+  uniformLabels: 5174784,
+  firstDifference: 254016,
+  missesWithoutBound: 53312,
+  pullback: 516096,
+  firstCovers: 4915200,
+  strictOvercount: 1734064
+}
+OK 39_rectangle_check.cjs
+{"covers":53108,"concentrated":53108,"canonical":131537,"glued":16640,"blocked":44800}
+OK 40_selector_check.cjs
+{ canon: 135, badRule: 15, patterns: 223665, stable: 78838 }
+OK 41_reflection_check.cjs
+{
+  pulled: 7077888,
+  lostWithoutFixed: 5963776,
+  cuts: 65536,
+  misses: 29440
+}
+OK 42_quotient_check.cjs
+{
+  shortFailures: 65532,
+  realizable: 4,
+  sums: 1536,
+  tables: 393216,
+  separated: 144
+}
+OK 43_seed_check.cjs
+44: recovery restrictions=1215, merged tables=13207, cofinal transfers=4896, diagnostic cases=7
+44: PASS (positionConverse, singletonTooSmall, needSecondCoverage, needMonotonicity, needJointCoverage, agreementOnlyOnRange, needEvaluation)
+OK 44_support_check.cjs
+45: PASS {
+  layers: 3279,
+  quotients: 9,
+  pairs: 2696,
+  common: 3125,
+  tests: 20736,
+  intersectionFails: 3534
+}
+OK 45_singular_check.cjs
+46: PASS { diagonal: 7, collapse: 50, images: 502, normalRows: 7 }
+OK 46_critical_check.cjs
+47: PASS {
+  imageCases: 1013,
+  minimumCases: 120,
+  selectorCases: 864,
+  representativeCases: 8,
+  missingInputs: 2
+}
+OK 47_boundary_check.cjs
+PASS 49 Lean files, 13 Node checks

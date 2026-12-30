@@ -1,0 +1,14 @@
+**/.lake/
+**/*.olean
+07_一致性研究/04_验证与日志/runs/
+07_一致性研究/04_验证与日志/oleans/
+07_一致性研究/04_验证与日志/audit-*/oleans/
+08_ZF本身研究/05_验证与日志/**/*.olean
+work/gpt_log/
+07_一致性研究/04_验证与日志/
+08_ZF本身研究/05_验证与日志/
+06_文献/*.pdf
+work/papers_202612/*.txt
+.DS_Store
+Thumbs.db
+.vscode/

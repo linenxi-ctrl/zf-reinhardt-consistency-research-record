@@ -1,0 +1,24 @@
+相对一致性校准　文档验证　2026-12-29
+范围为本阶段文件、项目入口、数式定界、片段清单、来源缓存的版本和锚点。
+不验证数学真值、文献证明、模型存在或语法一致性。未调用 Lean。
+任务书与接收版本逐字节相同。
+通过　7 篇正文，1272 个数式片段，57 处本地引用（不含本日志自引用）。
+通过　四份项目入口各含七篇正文的引用。
+通过　四列名义公理编号 0 至 100 级递增，H0 有 46 项（未合并公式重复），H1 增量仅 Rep-iter。
+通过　arXiv:2006.01077v4　10 处原文锚点　SHA-256 2d69df170844cc1d4ecc920c5407ff0103018869d00df914207c813b609847c1
+通过　arXiv:2107.13119v1　4 处原文锚点　SHA-256 a31fa34ced47c9ff8ff189c7034eb6297880cd6810198da65572b0ee8d011d62
+通过　arXiv:1906.04344v2　5 处原文锚点　SHA-256 0253c9d33dcaa02b528362a8b03263b5f3d146747109e973484010808498ccdf
+通过　arXiv:2106.05916v3　2 处原文锚点　SHA-256 573138c1e9f4d992bdbe99df46a61bc9f61c39dbc52235018ab06f84c743ba89
+正文和入口的 SHA-256
+fce3364ef7d12edf8050a804155e68851e93cda7e7da8a41c59c4948a2630694  01_主线/ConsistencyCalibrationSummary.md
+5aca6c8a971a91e947ae88234baef1c2ddfcadf0cbb7c4b25592cd63a6636a71  04_审计/ConsistencyCalibrationTheory.md
+8884a27eb6642451bf6efd41666cb4878f25abe408f87f610c6aca90cdd7b137  01_主线/CalibrationRankFragments.md
+116111c375bdee144cc542d40533e0153164fa229332fdd4d8febdbe61a0d338  01_主线/CalibrationLocalStructures.md
+25c33fd10b3fa0027f4d32fada8ef22cb06c355064ff13be4f2237b6aae400ef  01_主线/CalibrationSections.md
+518c91321e24d89e27509ccf81623eda70cc40c1a865f96aae7891a638f31d5a  01_主线/CalibrationExpansionBarrier.md
+065c5808f55098819c10a487037eda1553307e4a93f6ca0db2f02d3a2e119c44  04_审计/ConsistencyCalibrationReport.md
+3bf4e1103ed30f33e2cf9f704b4595d93ae099e3b3273cef609b55de86b1c2c6  STATUS.md
+0e5e2243f48303227c42587fe66fb3c6f9bd8d14949ecdc7254eee343e0f1930  PROJECT_MAP.md
+68f6b4648775d568416eb4fc819fcaf3e9c2709ce0242a0426a0e92bdd05f4be  README.md
+47ee6abf09450e8587dd5bbe079463629b54ef8e20c3b24d0b37af7fcf3faa29  HANDOFF.md
+文档检查完成。

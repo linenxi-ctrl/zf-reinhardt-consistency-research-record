@@ -1,0 +1,12 @@
+'PredictionClosure.sameLevel' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.fill' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.margin' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.removeCurrent' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.fixedBound' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.auxBound' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.treeBound' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.zeroCost' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.realize' does not depend on any axioms
+'PredictionClosure.shift' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.optimal' depends on axioms: [propext, Quot.sound]
+'PredictionClosure.enumerate' does not depend on any axioms

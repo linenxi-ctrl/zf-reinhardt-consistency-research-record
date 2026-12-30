@@ -1,0 +1,163 @@
+0. Report GitHub Issue
+1. Content selection saved. Describe the issue below:
+2. MnLargeSymbols’036 MnLargeSymbols’043
+3. Reinhardt Cardinals and Eventually Dominating Functions
+4. Abstract
+5. We prove a result concerning elementary embeddings of the set-theoretic universe into itself (Reinhardt embeddings) and functions on ordinals that “eventually dominate” such embeddings. We apply that result to show the existence of elementary embeddings satisfying some strict conditions and that are also reminiscent of extendibility in a more local setting. Building further on these concepts, we make precise the nature of some large cardinals whose existence under Reinhardt embeddings was proven by Gabriel Goldberg in his paper “Measurable Cardinals and Choiceless Axioms.” Finally, these ideas are used to present another proof of the Kunen inconsistency.
+6. 1 Introduction
+7. Let us supplement the usual first-order language of set theory with a functional symbol $j,$ and let $\mathrm{ZFC}(j)$ be the collection of the following axioms:
+8. The usual axioms of $\mathrm{ZFC}.$
+9. Comprehension and Replacement for formulas in which $j$ appear.
+10. Axioms asserting that $j$ is a nontrivial elementary embedding of the set-theoretic universe $V$ into itself.
+11. The consideration of models of $\mathrm{ZFC}(j)$ was first proposed by William N. Reinhardt in his PhD dissertation in 1967 [ 8 ] . However, this theory was soon found to be inconsistent by Kenneth Kunen [ 6 ] . Crucial to his proof was the use of the Axiom of Choice ( $\mathrm{AC}$ ) and it is still unknown if an inconsistency exists without it.
+12. The background theory for this paper will be $\mathrm{ZFC}(j)$ without $\mathrm{AC},$ which we denote by $\mathrm{ZF}(j).$ We will use $\kappa$ to denote the Reinhardt cardinal corresponding to $j,$ that is, the critical point of $j$ (or, in symbols, $\kappa=\operatorname{crit}j).$ In Section 2 , we prove a result that concerns $j$ and its relation to functions that “eventually dominate” $j$ on regular cardinals.
+13. Definition 1.1 .
+14. Given a limit ordinal $\delta$ and two functions $f,g:\delta\rightarrow\delta,$ we say that $g$ eventually dominates $f,$ and write $f\leq^{*}g,$ iff there exists $\alpha<\delta$ such that $f(\beta)\leq g(\beta)$ for all $\beta\geq\alpha.$
+15. Theorem 2.2 .
+16. If $\delta>\kappa$ is a regular cardinal such that $j(\delta)=\delta,$ then there is no function $g:\delta\rightarrow\delta$ in the range of $j$ such that $j|_{\delta}\leq^{*}g.$
+17. For any elementary embedding $k:V_{\delta}\rightarrow V_{\delta},$ where $\delta$ is a limit ordinal, we will consider elementary embeddings $l:V_{\delta}\rightarrow V_{\delta}$ that are “roots” of $k$ (Definition 3.1 ). Concerning this, in Section 3 , we prove the following result which shows the existence of an ordinal $\alpha$ that behaves somewhat like an extendible cardinal in $V_{\delta}.$ Let $\lambda>\kappa$ be the least ordinal such that $j(\lambda)=\lambda.$
+18. Theorem 3.8 .
+19. For all regular cardinals $\delta>\lambda$ such that $j(\delta)=\delta,$ there exists $\alpha<\delta$ such that, for every $\beta\in(\alpha,\delta),$ there is a root $k$ of $j|_{V_{\delta}}$ that satisfies $k(\alpha)>\beta.$
+20. In the same section, we introduce the notion of “ $(j,\delta)$ -smallness” (Definition 3.9 ) and establish the following:
+21. Theorem 3.10 .
+22. There is no $(j,\delta)$ -small set for any regular cardinal $\delta>\lambda.$
+23. Goldberg showed that the existence of a Reinhardt cardinal implies the existence of a proper class of cardinals that are almost supercompact [ 4 ] . In the same paper, he shows that if $\eta$ is almost supercompact then either $\eta$ or $\eta^{+}$ is regular. 1 1 1 Successor cardinals in $\mathrm{ZF}$ need not be regular. See the discussion at the beginning of Section 4 for more details. We improve slightly on this result by proving the following in Section 4 :
+24. Theorem 4.10 .
+25. If $\eta>\lambda$ is an almost supercompact cardinal that is not a limit of almost supercompact cardinals, then it is not regular.
+26. Hence, in such cases, it is always $\eta^{+}$ that is a regular cardinal. Finally, in the last section, we present an alternative proof of the Kunen inconsistency by proving that there are $(j,\delta)$ -small sets under $\mathrm{AC}.$
+27. Theorem 5.3 ( $\mathrm{AC}$ ) .
+28. There exists an ordinal $\theta$ such that for every singular almost supercompact $\eta>\theta$ such that $\operatorname{cof}(\eta)=\omega$ and $j(\eta)=\eta,$ there exists a $(j,\eta^{+})$ -small set.
+29. Corollary 5.4 (The Kunen Inconsistency) .
+30. The theory $\mathrm{ZFC}(j)$ is inconsistent.
+31. 2 Eventually Dominating Functions
+32. In this short section we just prove Theorem 2.2 . The following lemma is easy.
+33. Lemma 2.1 .
+34. For any cardinal $\delta$ of cofinality strictly greater than $\kappa$ and any club $C\subset\delta$ with increasing enumeration $\langle\alpha_{\xi}\mid\xi<\operatorname{cof}(\delta)\rangle,$ if $j(\alpha_{\xi})=\alpha_{\xi}$ for all $\xi<\kappa,$ then $j(\alpha_{\kappa})>\alpha_{\kappa}.$
+35. Proof.
+36. Suppose towards a contradiction that $j(\alpha_{\kappa})=\alpha_{\kappa}.$ Consider $j(\langle\alpha_{\xi}\mid\xi<\kappa+1\rangle)=\langle\beta_{\xi}\mid\xi<j(\kappa)+1\rangle.$ By elementarity, $\beta_{\xi}=j(\alpha_{\xi})=\alpha_{\xi},$ for all $\xi<\kappa.$ By closure of $j(C),$ we know that $\beta_{\kappa}=\sup\{\beta_{\xi}\mid\xi<\kappa\}=\sup\{\alpha_{\xi}\mid\xi<\kappa\}=\alpha_{\kappa}.$ So, $j(\alpha_{\kappa})=\alpha_{\kappa}=\beta_{\kappa}.$ But, $j(\alpha_{\kappa})=\beta_{j(\kappa)}>\beta_{\kappa}.$ ∎
+37. Theorem 2.2 .
+38. If $\delta>\kappa$ is a regular cardinal such that $j(\delta)=\delta,$ then there is no function $g:\delta\rightarrow\delta$ in the range of $j$ such that $j|_{\delta}\leq^{*}g.$
+39. Proof.
+40. Work towards a contradiction and let $j(f)=g$ be such that $j|_{\delta}\leq^{*}g.$ Fix $\alpha<\delta$ such that $j|_{\delta}(\beta)\leq g(\beta)$ for all $\beta\geq\alpha.$ Define the sequence $x=\langle x_{\xi}\mid\xi<\delta\rangle$ from $f$ and $\alpha$ by setting $x_{0}=\alpha,$ taking limits at limit stages, and at successor stages taking $x_{\xi+1}=f(\beta)$ where $\beta\geq x_{\xi}$ is the least such that $f(\beta)>\beta.$ We need to make sure that this is well defined. The regularity of $\delta$ ensures success at limit stages. For the successor stages we need to check that it is always possible to find a $\beta$ arbitrarily high below $\delta$ such that $f(\beta)>\beta.$ By elementarity of $j,$ we can do this by checking the same for $g,$ and since $j|_{\delta}\leq^{*}g,$ this can be accomplished by making sure that $j|_{\delta}$ satisfies that condition. But $j|_{\delta}$ clearly satisfies that condition: There are arbitrarily high $\gamma<\delta$ such that $j(\gamma)=\gamma,$ and for any such $\gamma$ we have $j(\gamma+\kappa)=\gamma+j(\kappa)>\gamma+\kappa.$
+41. The sequence $\langle x_{\xi}\mid\xi<\delta\rangle$ is normal, so it must have unboundedly many fixed points. Let us now consider $x$ and $j(x)=y=\langle y_{\xi}\mid\xi<\delta\rangle.$ Let $C_{x}$ and $C_{y}$ denote the sets of fixed points of $x$ and $y,$ respectively, and let $C_{j|_{\delta}}$ denote the set of fixed points of $j|_{\delta}.$ As $C_{x}$ and $C_{y}$ are clubs and $C_{j|_{\delta}}$ is a $<\!\kappa$ -club, their intersection $C_{x}\cap C_{y}\cap C_{j|_{\delta}}$ must also be a $<\!\kappa$ -club. The closure of this intersection is a club, which we denote by $C,$ and let $\langle c_{\xi}\mid\xi<\delta\rangle$ be its increasing enumeration.
+42. By Lemma 2.1 , $j(c_{\kappa})>c_{\kappa}.$ We also have $c_{\kappa}=x_{c_{\kappa}}=y_{c_{\kappa}},$ because $C\subset C_{x},C_{y}.$ Additionally, by applying $j$ to $x_{c_{\kappa}}=c_{\kappa},$ we get $y_{j(c_{\kappa})}=j(c_{\kappa}).$ By definition of $x$ and elementarity of $j,$ $y_{c_{\kappa}+1}=g(\beta)$ where $\beta\geq y_{c_{\kappa}}$ is the least such that $g(\beta)>\beta.$ The least such $\beta$ is $y_{c_{\kappa}},$ because $g(y_{c_{\kappa}})\geq j(y_{c_{\kappa}})=j(c_{\kappa})>c_{\kappa}=y_{c_{\kappa}}.$ We now have $y_{c_{\kappa}+1}=g(y_{c_{\kappa}})\geq j(c_{\kappa})=j(x_{c_{\kappa}})=y_{j(c_{\kappa})}.$ But, $j(c_{\kappa})>c_{\kappa}+1$ implies $y_{j(c_{\kappa})}>y_{c_{\kappa}+1},$ a contradiction. ∎
+43. 3 Extendibility Behavior
+44. Given a nontrivial elementary embedding $k:V_{\delta}\rightarrow V_{\delta}$ (allowing for $\delta=\mathrm{OR}$ here), the critical sequence $\langle\kappa_{n}(k)\mid n\in\omega\rangle$ of $k$ is defined recursively by setting $\kappa_{0}(k)=\operatorname{crit}k$ and $\kappa_{n+1}(k)=k(\kappa_{n}(k)).$ The supremum of this sequence will be denoted by $\lambda(k).$ Notice that $\lambda(k)$ is the first fixed point of $k$ above its critical point. We will simplify notation by letting $\kappa_{n}=\kappa_{n}(j)$ and $\lambda=\lambda(j).$
+45. For every ordinal $\delta,$ let $\mathcal{E}_{\delta}$ denote the set of all nontrivial elementary embeddings $k:V_{\delta}\rightarrow V_{\delta}.$ It is an easy argument to show that $\mathcal{E}_{\delta}$ is nonempty for all $\delta\geq\lambda:$ If not true, take the least $\delta_{0}$ counterexample and notice that $j|_{V_{\delta_{0}}}\in\mathcal{E}_{\delta_{0}}.$
+46. Definition 3.1 .
+47. For $\delta$ a limit ordinal and $k,l\in\mathcal{E}_{\delta},$ define the operation $k[l],$ the application of $k$ to $l,$ by setting $k[l]=\bigcup_{\alpha<\delta}k(l|_{V_{\alpha}}).$
+48. Lemma 3.2 .
+49. For $k,l\in\mathcal{E}_{\delta}$ where $\delta$ is a limit ordinal, $k[l](k(a))=k(l(a))$ for all $a\in V_{\delta}.$
+50. Proof.
+51. Fix some $\alpha<\delta$ such that $a\in V_{\alpha}.$ Then, $k[l](k(a))=k(l|_{V_{\alpha}})(k(a))=k(l|_{V_{\alpha}}(a))=k(l(a)).$ ∎
+52. The following lemma is similar to [ 2 , Lemma 1.6] .
+53. Lemma 3.3 .
+54. If $k,l\in\mathcal{E}_{\delta}$ where $\delta$ is a limit ordinal, then $k[l]$ is also in $\mathcal{E}_{\delta}.$ Moreover, $\operatorname{crit}k[l]=k(\operatorname{crit}{l}),$ and if $\langle\gamma_{n}\mid n\in\omega\rangle$ is the critical sequence of $l,$ then $\langle k(\gamma_{n})\mid n\in\omega\rangle$ is the critical sequence of $k[l].$
+55. Proof.
+56. First note that, for any $\alpha_{1},\alpha_{2}<\delta,$ the fact that the two functions $l|_{V_{\alpha_{1}}}$ and $l|_{V_{\alpha_{2}}}$ are compatible implies that $k(l|_{V_{\alpha_{1}}})$ and $k(l|_{V_{\alpha_{2}}})$ are compatible. Therefore, $k[l]$ is a function with domain and codomain $V_{\delta}.$ Also, it is injective since it is the union of a $\subset$ -chain of injections.
+57. To see that it is elementary, fix a formula $\phi(x)$ and an ordinal $\alpha<\delta.$ By elementarity of $l,$ we have
+58. Applying $k$ to the above formula gives
+59. Since $\alpha$ was arbitrary, the above must be correct for all $x$ in $V_{\delta}.$
+60. The fact that $\operatorname{crit}{k[l]}=k(\operatorname{crit}{l})$ follows from two facts: $k[l](k(\operatorname{crit}{l}))>k(\operatorname{crit}{l}),$ which follows from $l(\operatorname{crit}{l})>\operatorname{crit}{l},$ and $\forall\alpha<k(\operatorname{crit}{l})(k[l](\alpha)=\alpha),$ which follows from $\forall\alpha<\operatorname{crit}{l}(l(\alpha)=\alpha).$ For the final claim of the lemma:
+61. by $n$ applications of Lemma 3.2 . ∎
+62. Henceforward, we will always assume that $\delta$ is a limit ordinal.
+63. Definition 3.4 .
+64. For any $k\in\mathcal{E}_{\delta},$ we can define the two sets $I(k)=\{k_{n}\mid n\geq 1\},$ where $k_{1}=k$ and $k_{n+1}=k_{n}[k_{n}],$ and $R(k)=\{l\in\mathcal{E}_{\delta}\mid l[l]=k\}.$ Whenever $l[l]=k,$ we will call $l$ a root of $k$ and $k$ the square of $l.$
+65. Definition 3.5 .
+66. For $k\in\mathcal{E}_{\delta}$ define the set $A(k)$ by the following recursion: Set $A_{0}=I(k)$ and $A_{n+1}=A_{n}\cup\bigcup_{l\in A_{n}}R(l),$ and let $A(k)=\bigcup_{n}A_{n}.$
+67. Notice that the set $A(k)$ is the smallest set containing $k$ and closed under taking squares and roots.
+68. Lemma 3.6 .
+69. If $\delta>\kappa$ is a limit ordinal such that $j(\delta)=\delta,$ then $j(A(j|_{V_{\delta}}))=A(j|_{V_{\delta}}).$
+70. Proof.
+71. Denote $j|_{V_{\delta}}$ by $j^{\prime}$ for simplicity. First, by elementarity of $j,$ we have $j(A(j^{\prime}))=A(j(j^{\prime})).$ Then, noticing that $j^{\prime}=\bigcup_{\alpha<\delta}j^{\prime}|_{V_{\alpha}},$ we get
+72. hence $A(j(j^{\prime}))=A(j^{\prime}[j^{\prime}]).$ Finally, we establish $A(j^{\prime}[j^{\prime}])=A(j^{\prime}):$ $I(j^{\prime}[j^{\prime}])\subset I(j^{\prime})$ implies $A(j^{\prime}[j^{\prime}])\subset A(j^{\prime})$ by definition. For the reverse inclusion, notice that $j^{\prime}\in R(j^{\prime}[j^{\prime}])\subset A(j^{\prime}[j^{\prime}]),$ and since $A(j^{\prime})$ is the smallest set containing $j^{\prime}$ and closed under taking squares and roots, it must be that $A(j^{\prime})\subset A(j^{\prime}[j^{\prime}]).$ Putting everything together, we have
+73. Theorem 3.7 .
+74. For all regular cardinals $\delta>\lambda$ such that $j(\delta)=\delta,$ there exists $\alpha<\delta$ such that, for every $\beta\in(\alpha,\delta),$ there is a $k\in A(j|_{V_{\delta}})$ satisfying $k(\alpha)>\beta.$
+75. Proof.
+76. Let $A$ denote $A(j|_{V_{\delta}})$ for simplicity. Working towards a contradiction, fix any such $\delta$ and suppose there is no such $\alpha<\delta.$ Define $f:\delta\rightarrow\mathrm{OR}$ by setting $f(\xi)=\sup\{k(\xi)\mid k\in A\}.$ By assumption, $f(\xi)<\delta,$ for all $\xi<\delta.$ Since by Lemma 3.6 $j(A)=A,$ we must have $j(f)=f.$ But clearly, $f\geq^{*}k|_{\delta}$ for all $k\in A,$ and in particular, $f\geq^{*}j|_{\delta},$ contradicting Theorem 2.2 . ∎
+77. Thus $\alpha$ behaves somewhat similar to extendible cardinals inside $V_{\delta}.$ Such behaviour in a more global form under $\mathrm{ZF}$ alone is already considered in Goldberg [ 4 ] , Asperó [ 1 ] , and Mohammd [ 7 ]
+78. We can impose even further restrictions on the elementary embeddings $k$ above while still getting the same result:
+79. Theorem 3.8 .
+80. For all regular cardinals $\delta>\lambda$ such that $j(\delta)=\delta,$ there exists $\alpha<\delta$ such that, for every $\beta\in(\alpha,\delta),$ there is a $k\in R(j|_{V_{\delta}})$ satisfying $k(\alpha)>\beta.$
+81. Proof.
+82. First notice that $R(j|_{V_{\delta}})$ is not empty since $j(R(j|_{V_{\delta}}))=R(j(j|_{V_{\delta}}))=R(j|_{V_{\delta}}[j|_{V_{\delta}}])$ is not, as witnessed by $j|_{V_{\delta}}.$ This time define $f:\delta\rightarrow\mathrm{OR}$ by setting $f(\xi)=\sup\{k(\xi)\mid k\in R(j|_{V_{\delta}})\}.$ Again, if the theorem fails for $\delta,$ then $f(\xi)<\delta$ for all $\xi<\delta.$ Clearly $f\geq^{*}k|_{\delta}$ for all $k\in R(j|_{V_{\delta}}).$ By elementarity, $j(f)\geq^{*}k|_{\delta}$ for all $k\in j(R(j|_{V_{\delta}}))=R(j(j|_{V_{\delta}}))=R(j|_{V_{\delta}}[j|_{V_{\delta}}]).$ In particular, $j(f)\geq^{*}j|_{\delta},$ contradicting Theorem 2.2 . ∎
+83. The above theorem can be proven for any set $X\subset\mathcal{E}_{\delta},$ satisfying $j|_{V_{\delta}}\in j(X),$ in place of $R(j|_{V_{\delta}}).$
+84. Definition 3.9 .
+85. Given a regular cardinal $\delta>\lambda$ such that $j(\delta)=\delta$ and a set $X\subset\mathcal{E}_{\delta},$ we say that $X$ is $(j,\delta)$ -small iff $j|_{V_{\delta}}\in j(X)$ and $\sup\{k(\xi)\mid k\in X\}<\delta,$ for all $\xi<\delta.$
+86. Thus, we have the following:
+87. Theorem 3.10 .
+88. There is no $(j,\delta)$ -small set for any regular cardinal $\delta>\lambda.$ ∎
+89. We will show in the last section that $\mathrm{AC}$ implies the existence of $(j,\delta)$ -small sets for unboundedly many $\delta,$ which will give us the Kunen inconsistency.
+90. 4 Regular Cardinals
+91. In the context of Choice, it is a basic set theoretic fact that every successor cardinal is regular. In the absence of $\mathrm{AC},$ there is no guarantee that successor cardinals are regular. In fact, Moti Gitik has showed that it is consistent with $\mathrm{ZF}$ that there are no regular uncountable cardinals [ 3 ] .
+92. In $\mathrm{ZF}(j),$ we already know that the $\kappa_{n}$ are regular for all $n\in\omega.$ David Asperó asked whether there are regular cardinals above $\lambda,$ and Goldberg answered this question positively in [ 4 ] . We will need a more detailed account of Goldberg’s result, so let us start by recalling what is necessary from his paper.
+93. Definition 4.1 ( [ 4 ] ) .
+94. A cardinal $\eta$ is said to be $(\gamma,\nu,x)$ -almost supercompact for $\gamma<\eta<\nu$ and $x\in V_{\nu}$ iff there exists $\bar{\nu}<\eta$ and $\bar{x}\in V_{\bar{\nu}}$ for which there is an elementary embedding $k:V_{\bar{\nu}}\rightarrow V_{\nu}$ such that $k(\gamma)=\gamma$ and $k(\bar{x})=x.$ We say that $\eta$ is $<\!\mu$ -almost supercompact iff $\eta$ is $(\gamma,\nu,x)$ -almost supercompact for all $\gamma<\eta<\nu<\mu$ and all $x\in V_{\nu},$ and we simply say that $\eta$ is almost supercompact iff it is $<\!\mu$ -almost supercompact for all $\mu>\eta.$
+95. Definition 4.2 ( [ 4 ] ) .
+96. A cardinal $\eta$ is said to be $(\gamma,\nu)$ -almost extendible for $\gamma<\eta<\nu$ iff there is an elementary embedding $k:V_{\nu}\rightarrow V_{\nu^{\prime}}$ such that $k(\gamma)=\gamma$ and $k(\eta)>\nu.$ We say that $\eta$ is $<\!\mu$ -almost extendible iff $\eta$ is $(\gamma,\nu)$ -almost extendible for all $\gamma<\eta<\nu<\mu,$ and we simply say that $\eta$ is almost extendible iff it is $<\!\mu$ -almost extendible for all $\mu>\eta.$
+97. Notice that a cardinal can be almost supercompact simply by the virtue of being a limit of almost supercompact cardinals, and the same is true for almost extendible cardinals. Thus the two classes of almost supercompact cardinals and almost extendible cardinals are closed.
+98. Proposition 4.3 ( [ 4 ] ) .
+99. If a cardinal $\eta$ is $<\!\mu$ -almost extendible, where $\mu$ is a limit ordinal, then it is also $<\!\mu$ -almost supercompact.∎
+100. Proposition 4.4 ( [ 4 ] ) .
+101. If there is a Reinhardt cardinal, then there is a club proper class of almost extendible cardinals.∎
+102. Goldberg proves that if $\eta$ is almost supercompact, then every successor cardinal greater than $\eta$ has cofinality at least $\eta$ [ 4 , Corollary 2.18] . This, in turn, implies the following proposition, which along with Propositions 4.3 and 4.4 give a proper class of regular cardinals in $\mathrm{ZF}(j).$
+103. Proposition 4.5 ( [ 4 ] ) .
+104. If $\eta$ is almost supercompact, then either $\eta$ or $\eta^{+}$ is a regular cardinal.∎
+105. Let us call an almost supercompact cardinal that is not a limit of almost supercompact cardinals a successor almost supercompact . We will prove that if $\eta$ is a successor almost supercompact cardinal above $\lambda,$ then it cannot be regular. Thus, by Goldberg’s result, we must have $\eta^{+}$ regular for all $\eta>\lambda$ that is a successor almost supercompact cardinal. We will need a few intermediary results first. The following lemma is easy.
+106. Lemma 4.6 .
+107. If $\eta_{0}$ is $<\!\eta_{1}$ -almost supercompact and $\eta_{1}$ is almost supercompact, then $\eta_{0}$ is also almost supercompact.
+108. Proof.
+109. Fix $\gamma<\eta_{0},$ some $\nu\geq\eta_{1},$ and $x\in V_{\nu}.$ Let $\gamma^{\prime}$ code the pair $\langle\gamma,\eta_{0}\rangle$ in the canonical well-ordering of $\mathrm{OR}\times\mathrm{OR}.$ Notice that $\gamma^{\prime}<\eta_{0}<\eta_{1},$ so by almost supercompactness of $\eta_{1},$ we can find an elementary embedding $k:V_{\bar{\nu}+\omega}\rightarrow V_{\nu+\omega}$ such that $\bar{\nu}+\omega<\eta_{1},\ k(\gamma^{\prime})=\gamma^{\prime},\ k(\langle\bar{\gamma},\bar{\eta}_{0}\rangle)=\langle\gamma,\eta_{0}\rangle,$ and $k(\bar{x})=x,$ for some $\langle\bar{\gamma},\bar{\eta}_{0}\rangle,\bar{x}\in V_{\bar{\nu}}.$ Since the canonical well-ordering of $\mathrm{OR}\times\mathrm{OR}$ is $\Delta_{0},$ elementarity of $k$ and the fact that $k(\gamma^{\prime})=\gamma^{\prime}$ imply that $\langle\bar{\gamma},\bar{\eta}_{0}\rangle=\langle\gamma,\eta_{0}\rangle.$ Hence, both $\gamma$ and $\eta_{0}$ are fixed by $k.$ Since $\eta_{0}<\eta_{1}\leq\nu,$ we must also have $\eta_{0}<\bar{\nu}$ by elementarity.
+110. We already know that $\bar{\nu}<\eta_{1},$ so we can now use $<\!\eta_{1}$ -almost supercompactness of $\eta_{0}$ to get another elementary embedding $l:V_{\bar{\bar{\nu}}}\rightarrow V_{\bar{\nu}}$ such that $\bar{\bar{\nu}}<\eta_{0},\ l(\gamma)=\gamma,$ and $l(\bar{\bar{x}})=\bar{x}.$ Finally, the composite elementary embedding $k\circ l:V_{\bar{\bar{\nu}}}\rightarrow V_{\nu}$ fixes $\gamma$ and has $x$ in its range, and is therefore our witness. ∎
+111. Definition 3.1 and Lemma 3.3 also work for $\delta=\mathrm{OR},$ i.e., for elementary embeddings $j:V\rightarrow V.$ Thus, let $j_{n},n<\omega,$ be defined from $j$ as in Definition 3.4 .
+112. Lemma 4.7 ( [ 9 , Lemma 1.3] ) .
+113. For all $\alpha,$ there exists $n$ such that $j_{n}(\alpha)=\alpha.$
+114. Proof.
+115. Suppose this is not the case and fix $\alpha$ as the least counterexample. Let $\gamma>\alpha$ be a limit ordinal fixed by $j,$ and denote $j|_{V_{\gamma}}$ by $j^{\prime}.$ First, consider the sequence $j(\langle j^{\prime}_{1},j^{\prime}_{2},j^{\prime}_{3}\cdots\rangle)=\langle j(j^{\prime}_{1}),j(j^{\prime}_{2}),j(j^{\prime}_{3})\cdots\rangle.$ We know that $j(j^{\prime}_{1})=j^{\prime}_{2}$ by definition, hence, by elementarity of $j,$ we must have $j(j^{\prime}_{2})=j^{\prime}_{2}[j^{\prime}_{2}]=j^{\prime}_{3},j(j^{\prime}_{3})=j^{\prime}_{3}[j^{\prime}_{3}]=j^{\prime}_{4},\ldots$ and so on. Thus, $j(j^{\prime}_{n})=j^{\prime}_{n+1}$ for all $n\geq 1.$
+116. Now, for each $n\geq 1,$ let $A_{n}\subset\alpha$ be the set of ordinals in $\alpha$ that are fixed by $j^{\prime}_{n}.$ By minimality of $\alpha,$ it must be that $\alpha=\bigcup_{n}A_{n}.$ Now, $j(A_{n})$ is the set of ordinals in $j(\alpha)$ that are fixed by $j(j^{\prime}_{n})=j^{\prime}_{n+1},$ and $j(\alpha)=j(\bigcup_{n}A_{n})=\bigcup_{n}j(A_{n}).$ Since, by our assumption, $\alpha\in j(\alpha),$ there must be some $m$ such that $\alpha\in j(A_{m}).$ But, this means that $\alpha$ is a fixed point of $j^{\prime}_{m+1},$ contradicting the choice of $\alpha.$ ∎
+117. Using the lemma above and coding finite sequences of ordinals as single ordinals, we can always find some $n$ such that $j_{n}$ fixes any desired finite set of ordinals. Given an elementary embedding $k:V_{\delta}\rightarrow V_{\delta}$ and $\gamma<\delta,$ let $R^{\gamma}(k)=\{l\in R(k)\mid l(\gamma)=\gamma\}.$
+118. Theorem 4.8 .
+119. Let $\delta>\lambda$ be a regular cardinal, let $\gamma<\delta,$ and let $n$ be such that $j_{n}$ fixes both $\gamma$ and $\delta.$ Then there exists $\alpha<\delta$ such that for all $\beta>\alpha$ there is $k\in R^{\gamma}(j_{n}|_{V_{\delta}})$ such that $k(\alpha)>\beta.$
+120. Proof.
+121. Similar to the proof of Theorem 3.8 using $j_{n}$ in place of $j.$ ∎
+122. Corollary 4.9 .
+123. For any regular limit cardinal $\delta>\lambda,$ $V_{\delta}$ satisfies that there exists a club class of almost extendible cardinals.
+124. Proof.
+125. For each $\gamma<\delta,$ let $\alpha_{\gamma}<\delta$ be the least ordinal $\alpha$ given by Theorem 4.8 . Define $F:\delta\rightarrow\delta$ by setting $F(\xi)=\sup\{\alpha_{\gamma}\mid\gamma<\xi\}.$ This is welldefined by the regularity of $\delta.$ Notice that $F$ is an increasing and continuous function, so the set of fixed points of $F$ form a club $C\subset\delta.$ If $D\subset\delta$ is the club of all cardinals below $\delta,$ then clearly any member of $C\cap D$ is an almost extendible cardinal in $V_{\delta}.$ ∎
+126. We are now ready to prove the main theorem of this section.
+127. Theorem 4.10 .
+128. If $\eta>\lambda$ is a successor almost supercompact cardinal, then it is not regular.
+129. Proof.
+130. Let $\alpha<\eta$ be such that there is no almost supercompact cardinal in the open interval $(\alpha,\eta)$ and assume towards a contradiction that $\eta$ is regular. It is easy to see that any almost supercompact cardinal is a limit cardinal, so Corollary 4.9 applies to $\eta,$ and we can fix a cardinal $\beta\in(\alpha,\eta)$ that is almost extendible in $V_{\eta}.$ This means that $\beta$ is $<\!\eta$ -almost extendible, and hence $<\!\eta$ -almost supercompact by Proposition 4.3 . Now, $\beta$ must be almost supercompact by Proposition 4.6 , a contradiction. ∎
+131. By Goldberg’s result, Proposition 4.5 , we obtain the following:
+132. Corollary 4.11 .
+133. If $\eta>\lambda$ is a successor almost supercompact cardinal, then $\eta^{+}$ is regular.
+134. 5 Small Sets Under $\mathrm{AC}$
+135. In this section we present an alternative proof of the Kunen inconsistency. In particular, we will prove that $\mathrm{AC}$ implies the existence of small sets, which contradicts Theorem 3.10 . The proof is based on the proof of Solovay’s result, given in [ 5 , Theorem 20.8] , showing that the singular cardinal hypothesis holds above a strongly compact cardinal.
+136. Lemma 5.1 ( $\mathrm{AC}$ ) .
+137. There exists an ordinal $\theta$ such that for every singular almost supercompact $\eta>\theta,$ there exists an almost supercompact $\eta^{\prime}<\eta$ and a collection $\{M_{\alpha}\subset\eta^{+}\mid\alpha<\eta^{+}\}$ such that $|M_{\alpha}|<\eta^{\prime}$ and
+138. Proof.
+139. Suppose otherwise and let $\langle\eta_{\xi}\mid\xi\in\mathrm{OR}\rangle$ be an increasing enumeration of singular almost supercompact cardinals above $\lambda$ for which this fails. By Proposition 4.5 , $\eta_{\xi}^{+}$ is regular for every $\xi.$ Notice that
+140. Let $\eta^{\prime}=\eta_{\kappa},\eta=\eta_{\kappa+1},$ and $\sigma=\sup j"\eta_{\kappa+1}^{+}.$ Define the $\kappa$ -complete ultrafilter $D$ on $\eta^{+}$ by setting $X\in D\iff\sigma\in j(X),$ for all $X\subset\eta^{+}.$ Since $\operatorname{cof}(\sigma)=\eta^{+}<j(\eta^{\prime}),$ the set $E=\{\alpha<\eta^{+}\mid\operatorname{cof}(\alpha)<\eta^{\prime}\}$ belongs to $D.$
+141. Using $\mathrm{AC},$ for each $\alpha\in E,$ fix $A_{\alpha}\subset\alpha$ cofinal with $|A_{\alpha}|<\eta^{\prime}.$ If $\alpha<\eta^{+}$ is not in $E,$ then set $A_{\alpha}=\emptyset.$ Let $\langle B_{\alpha}\mid\alpha<j(\eta^{+})\rangle=j(\langle A_{\alpha}\mid\alpha<\eta^{+}\rangle).$ Since $B_{\sigma}$ is cofinal in $\sigma=\sup j"\eta^{+},$ for every $\mu<\eta^{+},$ there is $\mu^{\prime}\in(\mu,\eta^{+})$ such that $[j(\mu),j(\mu^{\prime}))\cap B_{\sigma}\neq\emptyset.$ Define the sequence $\langle\mu_{\zeta}\mid\zeta<\eta^{+}\rangle$ in $\eta^{+}$ recursively by setting $\mu_{0}=0,$ taking limits at limit stages, and at successor stages taking $\mu_{\zeta+1}<\eta^{+}$ to be such that $[j(\mu_{\zeta}),j(\mu_{\zeta+1}))\cap B_{\sigma}\neq\emptyset.$ For $\zeta<\eta^{+},$ set $I_{\zeta}=[\mu_{\zeta},\mu_{\zeta+1}).$ For each $\alpha<\eta^{+},$ define
+142. Now, fix any $\zeta<\eta^{+}.$ By construction $j(I_{\zeta})=[j(\mu_{\zeta}),j(\mu_{\zeta+1}))$ intersects $B_{\sigma}.$ Thus, the set of all $\alpha<\eta^{+}$ such that $\zeta\in M_{\alpha}$ belongs to $D.$
+143. We will show that $\{M_{\alpha}\mid\alpha<\eta^{+}\}$ and $\eta^{\prime}$ witness the conclusion of the lemma for $\eta,$ thereby arriving at a contradiction. First of all, for each $\alpha,$ $|M_{\alpha}|\leq|A_{\alpha}|<\delta$ since the $I_{\zeta}$ are mutually disjoint. Next, fix $x\in[\eta^{+}]^{\omega}.$ For each $\zeta\in x,$ the set of $\alpha$ such that $\zeta\in M_{\alpha}$ is in $D.$ Therefore, by $\kappa$ -completeness of $D,$ $x\subset M_{\alpha}$ for some $\alpha.$ Thus, $x\in[M_{\alpha}]^{\omega},$ and we are done. ∎
+144. Lemma 5.2 ( $\mathrm{AC}$ ) .
+145. There exists an ordinal $\theta$ such that for every singular almost supercompact $\eta>\theta$ with countable cofinality we have $|V_{\eta+1}|=\eta^{+}.$
+146. Proof.
+147. Fix $\theta$ as in the previous lemma. Fix $\eta>\theta,$ and let $\eta^{\prime}<\eta$ and $\{M_{\alpha}\mid\alpha<\eta^{+}\}$ be again as in the previous lemma. Notice that $|V_{\eta}|=\eta.$ We now have
+148. where the last inequality follows from the facts that $\eta^{\prime}$ is a strong limit and that $|M_{\alpha}|<\eta^{\prime}$ for all $\alpha<\eta^{+}.$ ∎
+149. Theorem 5.3 ( $\mathrm{AC}$ ) .
+150. There exists an ordinal $\theta$ such that for every singular almost supercompact $\eta>\theta$ such that $\operatorname{cof}(\eta)=\omega$ and $j(\eta)=\eta,$ there exists a $(j,\eta^{+})$ -small set.
+151. Proof.
+152. Fix $\theta$ as in the previous lemma and let $\eta>\theta$ be any singular almost supercompact such that $\operatorname{cof}(\eta)=\omega$ and $j(\eta)=\eta.$ By the previous lemma, we can fix a surjection $b:\eta^{+}\rightarrow\mathcal{E}_{\eta}\subset V_{\eta+1}.$ Let $\beta<\eta^{+}$ be such that $j|_{V_{\eta}}\in b|_{\beta}).$ Let $X\subset\mathcal{E}_{\eta^{+}}$ consist of all those $k$ such that $k|_{V_{\eta}}\in_{\beta}.$ We will show that $X$ is $(j,\eta^{+})$ -small.
+153. First, since $j|_{V_{\eta}}\in b|_{\beta}),$ we have $j|_{V_{\eta^{+}}}\in j(X).$ Next, we need to show that $\sup\{k(\xi)\mid k\in X\}<\eta^{+},$ for all $\xi<\eta^{+}.$ Notice that, for $k,l\in\mathcal{E}_{\eta^{+}},$ $k|_{V_{\eta}}=l|_{V_{\eta}}$ implies $k|_{V_{\eta+1}}=l|_{V_{\eta+1}}.$ This is because $k(A)=\bigcup_{\alpha<\eta}k(A\cap V_{\alpha}),$ for all $A\subset V_{\eta}$ and all $k\in\mathcal{E}_{\eta^{+}}.$ Also, $k|_{V_{\eta+1}}=l|_{V_{\eta+1}}$ implies $k|_{\eta^{+}}=l|_{\eta^{+}},$ since each $\alpha\in(\eta,\eta^{+})$ corresponds to some wellordering of $\eta.$ Therefore, for each $\xi<\eta^{+},$
+154. The Kunen inconsistency now follows as a corollary of the theorem above and Theorem 3.10 :
+155. Corollary 5.4 (The Kunen inconsistency) .
+156. The theory $\mathrm{ZFC}(j)$ is inconsistent.
+157. References
+158. Instructions for reporting errors
+159. We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the methods listed below:
+160. Tip: You can select the relevant text first, to include it in your report.
+161. Our team has already identified the following issues . We appreciate your time reviewing and reporting rendering errors we may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability should not be a barrier to accessing research. Thank you for your continued support in championing open access for all.
+162. Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a list of packages that need conversion , and welcome developer contributions .

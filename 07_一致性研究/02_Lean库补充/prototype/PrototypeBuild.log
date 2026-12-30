@@ -1,0 +1,7 @@
+'model_implies_semantically_consistent' does not depend on any axioms
+'model_implies_consistent_via_soundness' does not depend on any axioms
+Sentence : Type
+ModelOfZFJ.{u} (P : AxiomPresentation) (M : Type u) [Nonempty M] : Type u
+Embedding.{u} {M : Type u} (A : SetStructure M) : Type u
+Elementary.{u} {M : Type u} [Nonempty M] (A : SetStructure M) (e : Embedding A) : Prop
+CriticalPoint.{u} {M : Type u} (A : SetStructure M) (e : Embedding A) (κ : M) : Prop

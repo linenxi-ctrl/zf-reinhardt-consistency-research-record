@@ -1,0 +1,12 @@
+'RegularCuts.marker' does not depend on any axioms
+'RegularCuts.regular' does not depend on any axioms
+'RegularCuts.club' does not depend on any axioms
+'RegularCuts.avoids' does not depend on any axioms
+'RegularCuts.monotoneTail' depends on axioms: [propext, Quot.sound]
+'RegularCuts.dominates' depends on axioms: [propext, Quot.sound]
+'RegularCuts.indexBeyond' depends on axioms: [propext]
+'RegularCuts.deadline' depends on axioms: [propext, Quot.sound]
+'RegularCuts.project' depends on axioms: [propext, Quot.sound]
+'RegularCuts.allSteps' depends on axioms: [propext, Quot.sound]
+'RegularCuts.unboundedImage' does not depend on any axioms
+'RegularCuts.smallerWidth' does not depend on any axioms

@@ -1,0 +1,12 @@
+'FirstMovement.propagate' does not depend on any axioms
+'FirstMovement.movement' depends on axioms: [propext, Quot.sound]
+'FirstMovement.localConverse' depends on axioms: [propext, Quot.sound]
+'FirstMovement.trans' depends on axioms: [propext, Quot.sound]
+'FirstMovement.often' does not depend on any axioms
+'FirstMovement.hitBound' depends on axioms: [propext, Quot.sound]
+'FirstMovement.divergent' depends on axioms: [propext, Quot.sound]
+'FirstMovement.tail' depends on axioms: [propext, Quot.sound]
+'FirstMovement.table' depends on axioms: [propext, Quot.sound]
+'FirstMovement.missStart' depends on axioms: [propext, Quot.sound]
+'FirstMovement.missRow' depends on axioms: [propext, Quot.sound]
+'FirstMovement.pastStep' depends on axioms: [propext, Quot.sound]

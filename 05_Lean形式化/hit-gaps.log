@@ -1,0 +1,10 @@
+'HitGaps.push' does not depend on any axioms
+'HitGaps.escapeCone' does not depend on any axioms
+'HitGaps.notCofinal' does not depend on any axioms
+'HitGaps.propagate' does not depend on any axioms
+'HitGaps.jointMiss' does not depend on any axioms
+'HitGaps.gap' depends on axioms: [propext, Quot.sound]
+'HitGaps.replay' does not depend on any axioms
+'HitGaps.boundHit' depends on axioms: [propext, Quot.sound]
+'HitGaps.noReverse' depends on axioms: [propext, Quot.sound]
+'HitGaps.consecutive' depends on axioms: [propext, Quot.sound]

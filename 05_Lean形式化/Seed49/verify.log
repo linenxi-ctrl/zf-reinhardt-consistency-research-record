@@ -1,0 +1,16 @@
+D:\SHU\ReinhardtStudy\05_Lean形式化\Seed49\Round49.lean:26:5: warning: Variable name `hinit` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hinit
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\SHU\ReinhardtStudy\05_Lean形式化\Seed49\Round49.lean:36:5: warning: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Bk.Seed49.endpoint_map_of_lower_bound' does not depend on any axioms
+'Bk.Seed49.endpoint_fixed_of_initial' does not depend on any axioms
+'Bk.Seed49.endpoint_interface' does not depend on any axioms
+Seed49 端点有限接口核查通过。

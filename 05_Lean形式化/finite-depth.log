@@ -1,0 +1,11 @@
+'FiniteDepth.skip' does not depend on any axioms
+'FiniteDepth.recordUntil' does not depend on any axioms
+'FiniteDepth.recordUnique' does not depend on any axioms
+'FiniteDepth.compareTails' does not depend on any axioms
+'FiniteDepth.compareRecords' does not depend on any axioms
+'FiniteDepth.earlierIrrefl' does not depend on any axioms
+'FiniteDepth.differentRecords' does not depend on any axioms
+'FiniteDepth.counted' does not depend on any axioms
+'FiniteDepth.countIndependent' does not depend on any axioms
+'FiniteDepth.insideGap' does not depend on any axioms
+'FiniteDepth.noCommonWitness' does not depend on any axioms

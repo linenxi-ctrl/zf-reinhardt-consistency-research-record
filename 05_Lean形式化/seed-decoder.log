@@ -1,0 +1,12 @@
+'SeedDecoder.restart' does not depend on any axioms
+'SeedDecoder.rightIndex' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.marker' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.replay' does not depend on any axioms
+'SeedDecoder.strict' does not depend on any axioms
+'SeedDecoder.commonStage' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.oneLate' does not depend on any axioms
+'SeedDecoder.lowerBound' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.exactDelay' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.hit' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.uniformBound' depends on axioms: [propext, Quot.sound]
+'SeedDecoder.finiteExtras' does not depend on any axioms

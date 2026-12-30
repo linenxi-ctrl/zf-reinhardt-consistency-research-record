@@ -1,0 +1,12 @@
+'SuccessIndices.complement' does not depend on any axioms
+'SuccessIndices.recordLow' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.reindex' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.padded' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.imageBound' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.earlier' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.noFirst' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.tagBound' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.leastAnswer' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.laterIndex' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.noRecord' depends on axioms: [propext, Quot.sound]
+'SuccessIndices.closed' does not depend on any axioms

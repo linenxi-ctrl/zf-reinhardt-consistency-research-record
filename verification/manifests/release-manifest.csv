@@ -1,0 +1,27 @@
+Category,Path,Status,Notes
+public,README.md,include,公开入口
+public,PROJECT_AUDIT.md,include,总审计
+public,RESULTS_CATALOG.md,include,成果目录
+public,CONTRADICTION_LEDGER.md,include,矛盾台账
+public,ROUND_INDEX.md,include,轮次索引
+public,REPRODUCIBILITY.md,include,复现报告
+public,docs/,include,公开导航
+public,reports/,include,阶段和历史索引
+public,src/,include,Lean 源码导航
+public,verification/manifests/,include,公开清单和检查摘要
+archive,01_主线/,retain,原始主线材料
+archive,02_覆盖与正规理想分支/,retain,原始分支材料
+archive,04_审计/,retain,逐轮审计和纠正
+archive,05_Lean形式化/,retain,早期形式化
+archive,07_一致性研究/,retain,来源研究和阶段归档
+archive,08_ZF本身研究/,retain,工具候选和局部形式化
+archive,work/,retain,历史工作记录
+build-logs,07_一致性研究/04_验证与日志/audit-*/summary.log,generated,按复现命令生成
+build-logs,07_一致性研究/04_验证与日志/audit-*/axioms.txt,generated,逐模块公理输出
+build-logs,08_ZF本身研究/05_验证与日志/,generated,独立工具链日志
+excluded,**/*.olean,exclude,Lean 生成物
+excluded,**/.lake/,exclude,缓存和构建生成物
+excluded,work/gpt_log/,exclude,内部工作记录
+excluded,06_文献/*.pdf,review,第三方文献版权
+excluded,work/papers_202612/*.txt,review,文献转换文本
+excluded,含绝对机器路径的历史文件,review,发布前脱敏或排除

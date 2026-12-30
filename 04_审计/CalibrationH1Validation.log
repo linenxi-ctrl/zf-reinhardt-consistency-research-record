@@ -1,0 +1,91 @@
+相对一致性校准第二阶段  文档、有限计算和抽象引理检查
+Python 3.14.5  模式 全项目历史回归
+通过  任务书、原理论和原秩段证明与研究开始时的 SHA-256 相符。
+通过  四列表 28 个单元格与原表逐字相同，7 项全域后果和 47 个名义项目编号齐备。
+通过  两份文档的表格、1235 个数式片段及 29 处本地链接，交接入口已核对。
+通过  arXiv:2006.01077v4 的 5 个锚点和 4 处编号文本定位。未对文献证明作机器验证。
+通过  采用扁平图编码的余量加法。轨道图 3，收集 4，编号表 6，真值表 6，部分表图 9，商序关系 7。
+通过  前缀筛选 20152 次，命中纤维 7035 次，有限单射轨道 566 次，缺口闭包 327616 次。
+有限例子只检查编码与集合运算，有限线序上未假装存在非平凡初等自嵌入。
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Node v24.22.1
+通过  AdaptiveCover.lean
+通过  AtomOracle.lean
+通过  Audit.lean
+'CalibrationH1.noIndexLoop' does not depend on any axioms
+'CalibrationH1.prefixTag' does not depend on any axioms
+'CalibrationH1.unionPointImage' does not depend on any axioms
+'CalibrationH1.imageGap' does not depend on any axioms
+'CalibrationH1.orbitGap' does not depend on any axioms
+'CalibrationH1.sameBound' does not depend on any axioms
+通过  CalibrationH1.lean
+通过  CeilingGaps.lean
+通过  ClubLocalReflection.lean
+通过  ClubPatterns.lean
+通过  ClubRectangles.lean
+通过  CofinalityMerge.lean
+通过  CofinalPrediction.lean
+通过  CofinalTables.lean
+通过  CommonTraces.lean
+通过  CriticalQuotient.lean
+通过  DiscontinuousRead.lean
+通过  ExactRecovery.lean
+通过  FamilyWidth.lean
+通过  Fibre.lean
+通过  FiniteDepth.lean
+通过  FirstMovement.lean
+通过  FixedRanks.lean
+通过  HitGaps.lean
+通过  LeastWidth.lean
+通过  LimitReflection.lean
+通过  LocalRectangles.lean
+通过  LongIntersections.lean
+通过  MinimalEscape.lean
+通过  PredictionClosure.lean
+通过  ProfileOrbits.lean
+通过  QuotientReflection.lean
+通过  RankCones.lean
+通过  RecordTransfer.lean
+通过  RegularCuts.lean
+通过  RegularGaps.lean
+通过  RightMap.lean
+通过  RootEscape.lean
+通过  SeedDecoder.lean
+通过  SeedDisintegration.lean
+通过  SelectorWidth.lean
+通过  ShortSupportLift.lean
+通过  SingularSeed.lean
+通过  StageWords.lean
+通过  StationaryEscape.lean
+通过  SuccessIndices.lean
+通过  TableEscape.lean
+通过  TestChain.lean
+通过  TraceReflection.lean
+通过  TraceSplit.lean
+通过  UniversalTrace.lean
+通过  WellorderedBounds.lean
+通过  WidthBounds.lean
+通过  35_finite_check.cjs
+通过  36_pattern_check.cjs
+通过  37_trace_check.cjs
+通过  38_joint_check.cjs
+通过  39_rectangle_check.cjs
+通过  40_selector_check.cjs
+通过  41_reflection_check.cjs
+通过  42_quotient_check.cjs
+通过  43_seed_check.cjs
+通过  44_support_check.cjs
+通过  45_singular_check.cjs
+通过  46_critical_check.cjs
+通过  47_boundary_check.cjs
+顺序完成 50 个 Lean 文件的严格编译及 13 份 Node 有限回归。只对本轮六条命题逐项检查无公理依赖。
+核心文件 SHA-256
+3475B9DA639ECFBF6BE0473195417859265F38364E70BF679BDFFB8294590D04  04_审计/ConsistencyCalibrationPhase2Task.md
+5ACA6C8A971A91E947AE88234BAEF1C2DDFCADF0CBB7C4B25592CD63A6636A71  04_审计/ConsistencyCalibrationTheory.md
+8884A27EB6642451BF6EFD41666CB4878F25ABE408F87F610C6ACA90CDD7B137  01_主线/CalibrationRankFragments.md
+3C40C0157BF9A12499DCAFC1702A1BBF9C4FCA35A9D7CC9FB0148C7184C3F79C  01_主线/CalibrationH1.md
+BC77813FCF6DF86CA723B7B73D87AFEDA87ECB1CEF2CC8AD9FC2F2230C0BAFE4  04_审计/CalibrationH1Audit.md
+2F0AAA178552CB9B913011CBCC3EDC7E512BF57A11EF11EAB7661DB08C88BFE2  HANDOFF.md
+2C5D711905E0C24AB05B0B34130F2BABCD3D9350B06B12CBAE2553D778F0E1B1  05_Lean形式化/CalibrationH1.lean
+206ED720F6D8E4D045C5502153F5B020C4DDE427F49C539DC37CE74496BBFDC0  work/calibrationH1_check.py
+检查结束。模型存在、秩段绝对性及相对一致性仍属纸面证明。
