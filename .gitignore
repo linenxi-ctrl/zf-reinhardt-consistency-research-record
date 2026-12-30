@@ -9,6 +9,7 @@ work/gpt_log/
 08_ZF本身研究/05_验证与日志/
 06_文献/*.pdf
 work/papers_202612/*.txt
+work/papers_202612/*.pdf
 .DS_Store
 Thumbs.db
 .vscode/
